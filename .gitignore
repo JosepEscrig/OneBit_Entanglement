@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+sample.csv
+recomputed.csv
+!results/sample.csv

@@ -1,0 +1,15 @@
+# The manifest covers the exact bytes of the data and numerical programs.
+data/** -text
+proofs/** -text
+checks/** -text
+results/** -text
+verify.py -text
+requirements.txt -text
+SHA256SUMS text eol=lf
+certificates/** -text
+replay.py -text
+*.md -text
+LICENSE -text
+CITATION.cff -text
+.gitignore -text
+.gitattributes -text

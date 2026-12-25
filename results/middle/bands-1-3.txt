@@ -1,0 +1,237 @@
+Check: bands-1-3
+Group: bands-1
+Exit code: 0
+
+632 huellas correctas
+>>> r771 verificar.py
+Huellas correctas SHA256SUMS 523
+Huellas verificadas 406
+770 verificada en los registros. Cajas, celdas por copia, pasos, (mínimo entero D, caja, pasos) 43 179850000 984 (463249203142, 27, 16)
+769 revisada. Cajas, celdas por copia, pasos, mínimo entero y caja 30 97116000 520 (163838953, 29)
+Ejecutando python -Bu r769/verificar.py --solo-integridad
+Archivos comprobados 292
+Cobertura y registro 30 cajas, celdas por copia, pasos, mínimo entero D 97116000 512 160403475
+Comprobando r768/verificar.py
+Archivos comprobados 220
+Cobertura y registro 50 cajas, celdas por copia, pasos, mínimo entero D 148710000 986 85511600
+Comprobando r767/verificar.py
+Archivos comprobados 167
+Registro de las 25 franjas presente, mínimo entero en D 792491025
+q, oferta y demanda sin normalizar, déficit inferior 0.039999999999999994 0.8967907170033668 0.9032118578798561 0.006421140876489346
+q, oferta y demanda sin normalizar, déficit inferior 0.044 0.8959697887037035 0.9009941857006833 0.005024396996979858
+q, cuota, saldo con o sin armónicos 0.039999999999999994 0.6829384915089106 -0.007000273971626682
+q, cuota, saldo con o sin armónicos 0.044 0.6753483761376305 -0.005571893466549371
+V superior, V inferior, W superior con V libre 0.025536036275435835 0.037794713874374115 0.05370956547904001
+q, beta, máximo de saldo sin normalizar .040 .18064 -1.3467554494663088e-06
+q, beta, máximo de saldo sin normalizar .044 .17531 -5.261238887039324e-07
+m, e superior, argumento, fin del recargo 2.835460457243179 1.8980136487325412 0.5136309771539121 4.232116857544606
+m, e superior, argumento, fin del recargo 5.0 3.077683537175253 0.8562461242411299 2.4
+Cajas de poda, cajas con ambas alturas hasta .19, cotas globales de altura y áreas sobre 336000
+333 143 [0.22933333 0.22533333] [65883 66141]
+Caja de inicio del próximo cálculo (430, 440, 0, 500, 225, 200, 33210, 35381)
+q x 10000 400 405 primer Z pendiente sobre 10000 4250
+q x 10000 405 410 primer Z pendiente sobre 10000 4500
+q x 10000 410 415 primer Z pendiente sobre 10000 5000
+q x 10000 415 420 primer Z pendiente sobre 10000 5500
+q x 10000 420 425 primer Z pendiente sobre 10000 5750
+q x 10000 425 430 primer Z pendiente sobre 10000 6500
+q x 10000 430 435 primer Z pendiente sobre 10000 6833
+q x 10000 435 440 primer Z pendiente sobre 10000 7000
+Registros de áreas y cobertura correctos. No certifican el interior residual.
+>>> r771 comprobar_division.py
+Suplemento uniforme para los productos de centros 5770174995 5.770174995e-07
+Piezas D, N y cruces 33482 35999 1205318518
+D 33482 mínimo en cuotas positivas 7.96121696371892e-05 nulos 0
+N 35999 mínimo en cuotas positivas 1.1954099690627946e-05 nulos 10443
+Celda N 111,1. Pago medio superior discreto 0.016827946796322383
+Comprobación entera correcta para los pesos, puntos y precios auxiliares.
+final.npz D 33482 activas, desviación entera de referencia 0
+final.npz N 25801 activas, desviación entera de referencia 0
+cfinal.npz D 33482 activas, desviación entera de referencia 0
+cfinal.npz N 25803 activas, desviación entera de referencia 0
+Partición y dimensiones de las 20 bandas correctas.
+>>> 772 constantes.py
+92 soportes contenidos en el ecuatorial
+Inclusión verificada b400_405_0_250
+Inclusión verificada b405_410_0_250
+Inclusión verificada b410_420_0_500
+Inclusión verificada b420_430_0_500
+Inclusión verificada b430_440_0_500
+Cotas racionales e intervalos correctos
+>>> 772 lotes.py
+Partición y dimensiones de las 20 bandas correctas.
+01 0.04 0.0401 0.025 Recortes 1 1172 35967
+Menor masa relativa 4.409429656634823e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 2 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 66552 12316 0 0
+Se usa la cota directa en 34 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35967 26773 170736 35603 0 0
+02 0.0401 0.0402 0.025 Recortes 1 1172 35967
+Menor masa relativa 0.00010411124845521694 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 22321 145056 0 0
+Se usa la cota directa en 62 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35967 26845 148968 9468 0 0
+03 0.0402 0.0403 0.025 Recortes 1 1176 35969
+Menor masa relativa 3.0228562613931147e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 80326 144452 0 0
+Se usa la cota directa en 62 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35969 26825 147384 27052 0 0
+04 0.0403 0.0404 0.025 Recortes 1 1176 35969
+Menor masa relativa 4.868290678509828e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 149846 144453 0 0
+Se usa la cota directa en 60 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35969 26809 151846 9963 0 0
+05 0.0404 0.0405 0.025 Recortes 1 1180 35971
+Menor masa relativa 7.535116618266812e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 34500 145501 0 0
+Se usa la cota directa en 60 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35971 26781 157577 15895 0 0
+06 0.0405 0.0406 0.025 Recortes 1 1180 35971
+Menor masa relativa 4.7983606345311604e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 6751 204447 0 0
+Se usa la cota directa en 52 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35971 26735 179751 74078 0 0
+07 0.0406 0.0407 0.025 Recortes 1 1180 35971
+Menor masa relativa 5.711917237275237e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 33889 205959 0 0
+Se usa la cota directa en 50 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35971 26713 211926 76807 0 0
+08 0.0407 0.0408 0.025 Recortes 1 1184 35973
+Menor masa relativa 6.237946816123877e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 62019 206215 0 0
+Se usa la cota directa en 50 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35973 26695 209126 87555 0 0
+09 0.0408 0.0409 0.025 Recortes 1 1188 35975
+Menor masa relativa 3.14462187286711e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 39132 204597 0 0
+Se usa la cota directa en 46 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35975 26663 173452 115968 0 0
+10 0.0409 0.041 0.025 Recortes 1 1188 35975
+Menor masa relativa 5.402254282996648e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 101099 204638 0 0
+Se usa la cota directa en 42 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35975 26649 170708 128768 0 0
+11 0.041 0.0411 0.025 Recortes 1 1188 35975
+Menor masa relativa 0.0001112872214479286 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 192927 167043 0 0
+Se usa la cota directa en 56 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35975 26659 162403 92789 0 0
+12 0.0411 0.0412 0.025 Recortes 1 1192 35977
+Menor masa relativa 7.112438752422555e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 87326 167274 0 0
+Se usa la cota directa en 54 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35977 26629 157489 95451 0 0
+13 0.0412 0.0413 0.025 Recortes 1 1192 35977
+Menor masa relativa 5.0331029889242506e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 86308 164849 0 0
+Se usa la cota directa en 42 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35977 26595 157940 98110 0 0
+14 0.0413 0.0414 0.025 Recortes 1 1196 35979
+Menor masa relativa 8.382683434426488e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 150184 167648 0 0
+Se usa la cota directa en 42 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35979 26587 148273 98124 0 0
+15 0.0414 0.0415 0.025 Recortes 1 1196 35979
+Menor masa relativa 7.452628037753636e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 134704 167783 0 0
+Se usa la cota directa en 42 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35979 26553 141622 101132 0 0
+16 0.0415 0.0416 0.025 Recortes 1 1200 35981
+Menor masa relativa 9.394102202611462e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 337717 167572 0 0
+Se usa la cota directa en 44 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35981 26549 134674 97261 0 0
+17 0.0416 0.0417 0.025 Recortes 1 1204 35983
+Menor masa relativa 3.14528252346191e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 241199 306914 0 0
+Se usa la cota directa en 40 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35983 26489 257726 56584 0 0
+18 0.0417 0.0418 0.025 Recortes 1 1204 35983
+Menor masa relativa 3.14528252346191e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 275768 166721 0 0
+Se usa la cota directa en 44 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35983 26507 119748 63778 0 0
+19 0.0418 0.0419 0.025 Recortes 1 1204 35983
+Menor masa relativa 6.017041799769941e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 149905 166014 0 0
+Se usa la cota directa en 44 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35983 26473 112755 46734 0 0
+20 0.0419 0.042 0.025 Recortes 1 1204 35983
+Menor masa relativa 8.528959164870315e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 188829 165304 0 0
+Se usa la cota directa en 46 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35983 26453 105829 30197 0 0
+>>> 772 bash compilar.sh
+>>> 772 perfiles.py
+Escala, rango rampa, error de anchura 1 -0.005907397710329032 0.012456610507884734 1.0776906514430896e-08
+Escala, rango rampa, error de anchura 2 -0.005904858474045454 0.011801114357628727 2.5870007935142013e-07
+>>> 772 momentos.py
+Recortes 0 544 33482
+Menor masa relativa 0.00047546279266507004 diferencia con 771 9.622080909821307e-12
+Recortes 1 1236 35999
+Menor masa relativa 3.826320950060653e-05 diferencia con 771 5.364708677291219e-12
+>>> 772 pagos.py
+Lado, cuota cero, máximos, reservas, excesos medios sobre el modelo discreto 0 0 0.0794431432722125 0.0002809873043324328 0 -7.993336851776223e-05
+Lado, cuota cero, máximos, reservas, excesos medios sobre el modelo discreto 1 10443 0.0683618604552158 0.00018457955965032913 412 0.0003242468456462824
+>>> 772 precios.py 88 64
+Lado, tiempo, distintos, medias 0 154.6656845839998 16747 [-6.36428399e-04 -3.38376308e-06  1.87345498e-05  6.79805105e-05
+  1.28325068e-04  3.19307494e-04]
+Prueba de mínimo y media, casos sin verificar 638 934 peores -0.0008825953621150673 -9.970856702812281e-05 suma de los saldos negativos -0.15968794478541268 -0.021955091936968686
+Lado, tiempo, distintos, medias 1 316.32197868799994 18012 [-3.10331917e-02  0.00000000e+00  8.68147708e-06  3.77017422e-05
+  1.37079434e-04  1.01268817e-03]
+Prueba de mínimo y media, casos sin verificar 1097 10201 peores -0.0005238513676576917 -0.0013222963036762028 suma de los saldos negativos -0.16079133412253144 -0.30301710645885793
+>>> 772 enteros.py
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 524265 163823 0 0
+Se usa la cota directa en 0 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35999 25801 39405 164180 0 0
+>>> 772 envolvente.py .043998 .001
+ell min 0.043997977999994504
+1 error G 2.1115280056247947e-06 cota rampa 3.782897272455038e-06
+2 error G 2.1115280056247947e-06 cota rampa 5.805792447546171e-06
+>>> 772 -c from banda import job;job(.043998,.001,7.519,112,80,'c',None)
+Recortes 1 1236 35999
+Menor masa relativa 5.128759948428175e-05 diferencia con 771 partición nueva
+Lado, cuota cero, máximos, reservas, excesos medios sobre el modelo discreto 0 0 0.07941069913563682 0.00013100974251858838 3322 0.0006293882010147064
+Lado, cuota cero, máximos, reservas, excesos medios sobre el modelo discreto 1 10198 0.06829964604327855 5.330744634856082e-05 1780 0.030631377265837458
+Tiempos, piezas y medias 225.56691823999972 33482 [0.02883077 0.03612167 0.05558402 0.08818662 0.11186514]
+Tiempos, piezas y medias 256.5723121410001 35999 [0.         0.         0.01800502 0.05899137 0.09297229]
+>>> 772 enteros.py 7.519 c
+Recortes 1 1236 35999
+Menor masa relativa 5.128759948428175e-05 diferencia con 771 partición nueva
+Se usa la cota directa en 0 piezas
+Lado 0 total, activas, márgenes enteros y fallos sobre 10^10 33482 33482 65934 122092 0 0
+Se usa la cota directa en 0 piezas
+Lado 1 total, activas, márgenes enteros y fallos sobre 10^10 35999 25803 95935 114757 0 0
+final.npz D 33482 activas, desviación entera de referencia 0
+final.npz N 25801 activas, desviación entera de referencia 0
+cfinal.npz D 33482 activas, desviación entera de referencia 0
+cfinal.npz N 25803 activas, desviación entera de referencia 0
+Completadas las dos verificaciones físicas de 772.
+
+real	39m31.910s
+user	29m0.015s
+sys	1m25.957s
+
+real	39m32.150s
+user	29m0.032s
+sys	1m26.043s

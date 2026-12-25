@@ -1,0 +1,6 @@
+Celdas iniciales de casquete cubiertas por los dos vértices negativos 8
+Pendiente neta hasta y=1.25 0.0606173636405513
+Pico del perfil, cota por intervalos 0.23893639895487193
+Cargos máximos de las rampas 0.3593788 0.3711813
+Segunda proyección negativa con u positivo 0.1017379
+Lado negativo del contacto 0.0189959

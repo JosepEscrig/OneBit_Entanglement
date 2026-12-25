@@ -1,0 +1,15 @@
+Check: reserves
+Group: cover
+Exit code: 0
+
+Bounds for the stated kernel inputs. Maximum bit lengths for signed 64/128-bit calculations 53 101
+Gauss remainder conditional on the disk estimate, exact value 191581231380566414401/640749931335449218750000000000
+Integrated-side allowance, smallest post-deduction exterior surplus 700000 501591
+Interior surplus minima by side and test, in units of 1e-10 [[19840, 21219], [6342, 64289]]
+Polar minima by side, in units of 1e-10 [28853, 23862]
+Minimum recorded mass overlap in decimal and after binary64 conversion 11161224759181/250000000000000000 6434008021305/144115188075855872
+Selected range, reserve and conversion checks passed.
+
+real	0m0.807s
+user	0m0.293s
+sys	0m0.063s

@@ -1,0 +1,11 @@
+Check: altaD0
+Group: central-index
+Exit code: 0
+
+Directas por doble barrido, θ en [0,π/2], celdas q-θ elementales 471239100
+800 850 actas 2683 nodos 39531 pasadas 229392
+850 1100 actas 9727 nodos 115663 pasadas 643050
+
+real	0m6.392s
+user	0m2.875s
+sys	0m0.022s

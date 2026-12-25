@@ -1,0 +1,10 @@
+Check: independiente
+Group: controls
+Exit code: 0
+
+Cotas y cambio de rama correctos
+Bandas verificadas 128 actas 4943
+
+real	0m0.419s
+user	0m0.147s
+sys	0m0.035s

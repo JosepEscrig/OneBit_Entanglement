@@ -1,0 +1,16 @@
+Check: cover
+Group: cover
+Exit code: 0
+
+All 15 endpoints and 14 midpoints agree with the archived selector.
+Radial engine matches the independent archived copy. 1dca538d0822de4587ad15df8f0dda4a80dd8bd3551e8c753dbb3a3be7aa0447
+234 rectangles cover all 100 strips through Z = 0.75.
+All 481 original interior witnesses match their row hashes.
+The two witness lists are disjoint and cover all 3,223 files.
+All 5,748 panels cover their ten strips. Distinct local references 2896
+2,290 mass overlaps. Minimum computed from the recorded decimals 11161224759181/250000000000000000
+The three Fourier tables, band factors and all 66 profile rows agree.
+
+real	0m4.790s
+user	0m1.225s
+sys	0m0.179s

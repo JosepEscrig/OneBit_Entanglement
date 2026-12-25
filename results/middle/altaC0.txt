@@ -1,0 +1,12 @@
+Check: altaC0
+Group: central-index
+Exit code: 0
+
+u_a75 C850 800 850 unión completa, actas, nodos y pasadas 304 6336 34318
+u_a75 C1080 850 1080 unión completa, actas, nodos y pasadas 304 5636 30737
+u_a75 C1100 1080 1100 unión completa, actas, nodos y pasadas 304 4416 24192
+Sólo lectura y unión de las actas.
+
+real	0m1.062s
+user	0m0.408s
+sys	0m0.067s

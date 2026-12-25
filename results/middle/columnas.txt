@@ -1,0 +1,21 @@
+Check: columnas
+Group: controls
+Exit code: 0
+
+Caja 180000 180500 0 16 216 128 3 precios directos y complementarios 416 33
+Caja 180250 180500 13408 13424 144 128 5 precios directos y complementarios 268 44
+Caja 182125 182250 14424 14432 216 128 5 precios directos y complementarios 270 37
+Caja 187000 187500 0 16 216 128 3 precios directos y complementarios 419 37
+Caja 187250 187375 14232 14240 216 128 5 precios directos y complementarios 234 37
+Caja 187000 187500 15360 15376 144 128 5 precios directos y complementarios 231 46
+Caja 188000 188250 14032 14048 144 128 5 precios directos y complementarios 171 44
+Caja 190000 191000 18432 18496 144 128 4 precios directos y complementarios 28 55
+Caja 194000 195000 2048 2080 144 128 4 precios directos y complementarios 155 47
+Caja 200000 202000 10240 10368 144 128 3 precios directos y complementarios 63 74
+Caja 206000 208000 24576 24704 144 128 3 precios directos y complementarios 25 34
+Caja 212000 214000 30976 31104 144 128 3 precios directos y complementarios 25 26
+Contraste correcto en 12 cajas con 2305 precios directos y 514 complementarios
+
+real	0m12.299s
+user	0m4.978s
+sys	0m0.437s

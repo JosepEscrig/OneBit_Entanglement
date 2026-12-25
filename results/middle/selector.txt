@@ -1,0 +1,25 @@
+Check: selector
+Group: cover
+Exit code: 0
+
+(17, 17, 16)
+(14, 14, 13)
+1/2 Discos y pentágono 763
+257/500 Discos y pentágono 764
+103/200 Discos y pentágono 766
+517/1000 Discos y pentágono 767
+259/500 Discos y pentágono 768
+519/1000 Discos y pentágono 774/776
+261/500 K8
+209/400 K16
+523/1000 u_b462
+43/80 u_a75
+111/200 Ventana reparada
+29/50 732 continua
+619/1000 Intercambio 742
+81/100 Sectores
+selector (17, 17, 16) (14, 14, 13) coeficientes comparables 501
+
+real	0m0.760s
+user	0m0.217s
+sys	0m0.120s

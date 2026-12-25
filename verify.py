@@ -50,7 +50,7 @@ def supplement():
                 'Replay receipt ' + file.name)
     require(set(p.name for p in records.glob('*.txt')) == {r['transcript'] for r in runs},
             'Unexpected run transcript')
-    print(f'{len(runs)} recorded successful invocations match the run index. See VERIFICATION.md for scope.')
+    print(f'{len(runs)} successful check records match the run index. See VERIFICATION.md for scope.')
     directory = root / 'certificates'
     with (directory / 'files.tsv').open(encoding='utf-8', newline='') as f:
         inventory = list(csv.DictReader(f,delimiter='\t'))
@@ -64,6 +64,23 @@ def supplement():
                 'Source digest ' + row['path'])
         if row['path'].endswith(('.npy','.npz','.csv','.jsonl')):
             require(row['edition']=='original','Edited numerical array ' + row['path'])
+    witnesses={r['path'][len('r807/datos/'):]:r['sha256'] for r in inventory
+               if r['path'].startswith('r807/datos/') and r['path'].endswith('.npz')}
+    seen=set()
+    for part,size in [('panels-first',1914),('panels-last',1309)]:
+        with (records / (part+'.csv')).open(encoding='utf-8',newline='') as f:
+            checked=list(csv.DictReader(f))
+        require(len(checked)==size,'Panel list size')
+        for i,r in enumerate(checked):
+            name=r['file']
+            require(r['result']=='Verificado' and name not in seen and r['position']==str(i)
+                    and witnesses.get(name)==r['sha256'],'Panel ledger '+name)
+            seen.add(name)
+        transcript=(records/(part+'.txt')).read_text(encoding='utf-8')
+        require(re.findall(r'^Verificado (\S+\.npz)$',transcript,re.M)==[r['file'] for r in checked],
+                'Reconciled transcript '+part)
+    require(set(witnesses)==seen and len(seen)==3223,'Replayed panel files')
+    print('Both witness ledgers agree with the source digests for 3,223 distinct files.')
     print(f'{len(names)} archives list {len(inventory):,} files. Run replay.py cover for member checks.')
 
 

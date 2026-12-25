@@ -1,0 +1,11 @@
+Check: q750p
+Group: central-5
+Exit code: 0
+
+u_a75 polo.csv 86 actas, 3066 nodos, 13318 pasadas. Orientación 0 hasta 8/16 entre 0 70000 microrradianes, q en 750 800 diezmilésimas
+Perfil 1 t0 0.11678554190000003 signo 0.003958443247320526 pico 0.9156403128840044 activacion (np.float64(0.0075187953856263225), np.float64(0.0075222122855877266))
+Reintegradas 86 polo.csv
+
+real	0m8.398s
+user	0m6.156s
+sys	0m1.206s

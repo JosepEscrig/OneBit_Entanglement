@@ -1,0 +1,29 @@
+Check: contraste813
+Group: controls
+Exit code: 0
+
+Perfil 1 t0 0.11678554190000003 signo 0.003979786508581518 pico 0.9156397880631044 activacion (np.float64(0.007520023619982967), np.float64(0.007521019049241664))
+Motor D
+u_a75 m,w 306758759/320000000 505202903/600000000 9+9 marginales y 243 coeficientes iguales
+Guardas Q=.110. Cotas de 1-r, h, 1-h 0.00039507625130344107 0.02661500977596422 0.019536809371378625
+Perfil 1, intervalos P y estructura de la tabla de precios 0.007520023619982967 0.007521019049241664 (18, 200000, 7)
+Argumentos en polo, oblicua y ecuador. B, q y punteros de K y perfil correctos.
+u_a75 D m = 12 n,f = 144 192 controles por bolas 50625
+u_a75 D m = 16 n,f = 224 288 controles por bolas 88209
+u_a75 D m = 24 n,f = 240 288 controles por bolas 194481
+Suma de controles en D 333315
+Perfil 1 t0 0.11678554190000003 signo 0.003958443247320526 pico 0.9156403128840044 activacion (np.float64(0.0075187953856263225), np.float64(0.0075222122855877266))
+Motor C
+u_a75 m,w 306758759/320000000 505202903/600000000 9+9 marginales y 243 coeficientes iguales
+Guardas Q=.110. Cotas de 1-r, h, 1-h 0.00039507625130344107 0.02661500977596422 0.019536809371378625
+Perfil 1 t0 0.11678554190000003 signo 0.003958443247320526 pico 0.9156403128840044 activacion (np.float64(0.0075187953856263225), np.float64(0.0075222122855877266))
+Perfil 1, intervalos P y estructura de la tabla de precios 0.0075187953856263225 0.0075222122855877266 (16, 50000, 6)
+Argumentos en polo, oblicua y ecuador. B, q y punteros de K y perfil correctos.
+u_a75 C m = 12 n,f = 300 360 controles por bolas 50625
+u_a75 C m = 16 n,f = 360 400 controles por bolas 88209
+u_a75 C m = 24 n,f = 360 384 controles por bolas 194481
+Suma de controles en C 333315
+
+real	0m43.304s
+user	0m17.835s
+sys	0m0.775s

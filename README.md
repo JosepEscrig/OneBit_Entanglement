@@ -2,7 +2,7 @@
 
 Computational supplement to [Josep Escrig](https://orcid.org/0000-0002-0918-8148), *One bit suffices to simulate all local projective measurements on any pure two-qubit state*.
 
-The state is written as `√p |00⟩ + √(1−p) |11⟩`, with `1/2 ≤ p ≤ 1`. The paper gives a construction for every value of p under the numerical enclosures and arithmetic assumptions in Sections 5–8. The [interval map](INTERVALS.md) identifies the construction at each boundary. This repository supplies the numerical witnesses, programs and reference results. The [verification record](VERIFICATION.md) distinguishes repeated computations from checks of stored evidence.
+The state is written as `√p |00⟩ + √(1−p) |11⟩`, with `1/2 ≤ p ≤ 1`. The paper gives a construction for every value of p under the numerical enclosures and arithmetic assumptions in Sections 5–8. The [interval map](INTERVALS.md) identifies the construction at each boundary. This repository supplies the numerical witnesses, programs and reference results. The [verification record](VERIFICATION.md) reports all 98 checks for rows 2–12, including the two witness reconciliations. It distinguishes repeated computations from checks of stored evidence.
 
 ## Check the data
 

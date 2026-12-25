@@ -1,0 +1,15 @@
+Check: lowrad0
+Group: central-index
+Exit code: 0
+
+Q 4/25 p entre 29/50 y 47/80 alturas [0,1] 15796 cajas 5414989065 nodos 2905720 cortes
+Q 4/25 p entre 47/80 y 36/61 alturas [0,1] 4964 cajas 1823644194 nodos 642740 cortes
+Q 9/50 p entre 59/100 y 76/125 alturas [0,1] 5348 cajas 976041417 nodos 418946 cortes
+Cajas 26108 nodos 8214674676 cortes 3967406 máxima profundidad 30
+Mallas [((216, 256, 3, 0), 2304), ((216, 256, 4, 0), 5395), ((216, 512, 4, 0), 8), ((252, 256, 4, 0), 400), ((252, 512, 4, 0), 4487), ((288, 128, 0, 1), 6881), ((288, 512, 4, 0), 2960), ((324, 512, 4, 0), 267), ((324, 512, 5, 0), 73), ((360, 128, 0, 1), 3307), ((432, 256, 0, 1), 26)]
+Cajas recalculadas 75 de 26108
+Tiempo de la repetición 35.6
+
+real	0m36.247s
+user	0m13.204s
+sys	0m1.919s

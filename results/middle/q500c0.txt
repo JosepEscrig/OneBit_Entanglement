@@ -1,0 +1,11 @@
+Check: q500c0
+Group: central-index
+Exit code: 0
+
+u_b462 C 500 540 unión completa, actas, nodos y pasadas 304 6890 34258
+u_b462 C57 540 570 unión completa, actas, nodos y pasadas 304 6614 32615
+Sólo lectura y unión de las actas.
+
+real	0m0.507s
+user	0m0.184s
+sys	0m0.035s

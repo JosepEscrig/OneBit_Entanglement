@@ -1,0 +1,30 @@
+Check: complementary
+Group: complementary
+Exit code: 0
+
+u_b462 C 500 540 unión completa, actas, nodos y pasadas 304 6890 34258
+u_b462 C57 540 570 unión completa, actas, nodos y pasadas 304 6614 32615
+u_b462 piso 1-r,1-h, zeta mínima y máxima, piso y tamaño de K 0.00014216692586832555 0.028999993325528377 0.9002955353116541 1.0576745856073724 0.010639303536064003 4.738322718198773
+Perfil 0 t0 0.08361859190000004 signo 0.003962819854223582 pico 0.9144420609520509 activacion (np.float64(0.012034897474129612), np.float64(0.012038494740932888))
+Perfil 0 t0 0.08361859190000004 signo 0.00398180064295039 pico 0.914415500870569 activacion (np.float64(0.012036061514648352), np.float64(0.012037375609770421))
+u_b462 C reintegradas 304 actas, dos extremos, modo todo
+u_b462 C57 reintegradas 304 actas, dos extremos, modo todo
+u_b462 C75x 570 750 unión completa, actas, nodos y pasadas 304 6324 30639
+u_b462 piso 1-r,1-h, zeta mínima y máxima, piso y tamaño de K 0.00014216692586832555 0.028999993325528377 0.9002955353116541 1.0576745856073724 0.010639303536064003 4.738322718198773
+Perfil 0 t0 0.08361859190000004 signo 0.003962819854223582 pico 0.9144420609520509 activacion (np.float64(0.012034897474129612), np.float64(0.012038494740932888))
+Perfil 0 t0 0.08361859190000004 signo 0.00398180064295039 pico 0.914415500870569 activacion (np.float64(0.012036061514648352), np.float64(0.012037375609770421))
+u_b462 C75x reintegradas 304 actas, dos extremos, modo todo
+u_a75 C850 800 850 unión completa, actas, nodos y pasadas 304 6336 34318
+u_a75 C1080 850 1080 unión completa, actas, nodos y pasadas 304 5636 30737
+u_a75 C1100 1080 1100 unión completa, actas, nodos y pasadas 304 4416 24192
+Perfil 1 t0 0.11678554190000003 signo 0.003958443247320526 pico 0.9156403128840044 activacion (np.float64(0.0075187953856263225), np.float64(0.0075222122855877266))
+u_a75 C850 reintegradas 304 actas, dos extremos, modo todo
+u_a75 C1080 reintegradas 304 actas, dos extremos, modo todo
+u_a75 C1100 reintegradas 304 actas, dos extremos, modo todo
+ventana C1600 1100 1600 unión completa, actas, nodos y pasadas 304 5932 33134
+Perfil 1 t0 0.17026081490000003 signo 0.006843889865820277 pico 0.9510819470451907 activacion (np.float64(0.0033660635983185014), np.float64(0.003368059427196191))
+ventana C1600 reintegradas 304 actas, dos extremos, modo todo
+
+real	9m51.350s
+user	6m27.723s
+sys	1m50.705s

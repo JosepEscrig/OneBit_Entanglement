@@ -1,0 +1,485 @@
+Check: bands-1-1
+Group: bands-1
+Exit code: 0
+
+Huellas verificadas 406
+770 verificada en los registros. Cajas, celdas por copia, pasos, (mínimo entero D, caja, pasos) 43 179850000 984 (463249203142, 27, 16)
+769 revisada. Cajas, celdas por copia, pasos, mínimo entero y caja 30 97116000 520 (163838953, 29)
+Ejecutando python -Bu r769/verificar.py --solo-integridad
+Archivos comprobados 292
+Cobertura y registro 30 cajas, celdas por copia, pasos, mínimo entero D 97116000 512 160403475
+Comprobando r768/verificar.py
+Archivos comprobados 220
+Cobertura y registro 50 cajas, celdas por copia, pasos, mínimo entero D 148710000 986 85511600
+Comprobando r767/verificar.py
+Archivos comprobados 167
+Registro de las 25 franjas presente, mínimo entero en D 792491025
+Ejecutando g++ -O3 -std=c++17 -fPIC -shared -o motor.so motor.cpp
+Ejecutando python -Bu cajas.py
+Pico del perfil, cota por intervalos 0.23893639895487193
+Caja 0 3212 0 60 998 1000 800 1000 10 1 0 256 12
+Tasa de casquete y total, partes por diez millones 319754 1243254
+Descuentos angulares máximos por millón 66000 88000
+Cotas Z,H, celdas por copia y mínimo D 1000 60 9600000 0.6508256 0.751875042832667
+Búsqueda 10 -110 552
+Reparto válido, pasos y cotas enteras N y D 12 0 73610023895796992
+Caja 1 3212 60 130 991 999 725 1000 10 1 0 256 12
+Descuentos angulares máximos por millón 65000 88000
+Cotas Z,H, celdas por copia y mínimo D 999 130 8700000 0.650166 0.7515810394060537
+Búsqueda 10 -122 354
+Reparto válido, pasos y cotas enteras N y D 12 0 58343047343525120
+Caja 2 3212 130 200 978 992 640 500 10 1 0 256 12
+Descuentos angulares máximos por millón 65000 87000
+Cotas Z,H, celdas por copia y mínimo D 992 200 3840000 0.6493329 0.7350946531791908
+Búsqueda 10 -132 98
+Reparto válido, pasos y cotas enteras N y D 12 0 18812583791982474
+Caja 3 3200 195 230 971 981 640 500 10 1 0 256 12
+Descuentos angulares máximos por millón 65000 87000
+Cotas Z,H, celdas por copia y mínimo D 981 230 3840000 0.6468045 0.7281944246489206
+Búsqueda 10 -130 -1
+Reparto válido, pasos y cotas enteras N y D 13 0 19359517919845632
+Caja 4 3200 230 320 944 974 450 500 10 1 0 256 12
+Descuentos angulares máximos por millón 64000 86000
+Cotas Z,H, celdas por copia y mínimo D 974 320 2700000 0.6459423 0.6806643493249066
+Búsqueda 10 -112 -112
+Reparto válido, pasos y cotas enteras N y D 13 0 5969058536874752
+Caja 5 3200 320 400 911 948 450 500 10 1 0 256 12
+Descuentos angulares máximos por millón 63000 84000
+Cotas Z,H, celdas por copia y mínimo D 948 400 2700000 0.6459635 0.6483147249190938
+Búsqueda 10 -285 -285
+Búsqueda 20 -19 -18
+Reparto válido, pasos y cotas enteras N y D 23 0 2192681576241920
+Caja 6 3200 400 441 891 917 520 500 11 1 0 128 12
+Descuentos angulares máximos por millón 62000 83000
+Cotas Z,H, celdas por copia y mínimo D 917 441 3120000 0.6456598 0.6835397474967349
+Búsqueda 10 -173 -172
+Búsqueda 20 -38 -37
+Búsqueda 30 -9 -9
+Reparto válido, pasos y cotas enteras N y D 39 0 155926423426944
+Caja 7 3200 441 475 873 898 520 500 11 1 0 128 12
+Descuentos angulares máximos por millón 61000 81000
+Cotas Z,H, celdas por copia y mínimo D 898 475 3120000 0.6456811 0.6844601435406699
+Búsqueda 10 -162 -162
+Búsqueda 20 -21 -21
+Reparto válido, pasos y cotas enteras N y D 26 0 284468757958016
+Caja 8 3200 475 500 858 880 450 500 10 1 0 256 12
+Descuentos angulares máximos por millón 61000 80000
+Cotas Z,H, celdas por copia y mínimo D 880 500 2700000 0.6460501 0.6799806326304106
+Búsqueda 10 -256 -256
+Búsqueda 20 0 114
+Reparto válido, pasos y cotas enteras N y D 20 0 3164329228537600
+Caja 9 3200 500 535 835 867 540 500 11 1 0 128 12
+Descuentos angulares máximos por millón 60000 80000
+Cotas Z,H, celdas por copia y mínimo D 867 535 3240000 0.6465824 0.6704483941208492
+Búsqueda 10 -136 -136
+Búsqueda 20 -8 -8
+Reparto válido, pasos y cotas enteras N y D 22 0 128656702499840
+Caja 10 3200 535 570 811 846 540 500 11 1 0 128 12
+Descuentos angulares máximos por millón 59000 84000
+Cotas Z,H, celdas por copia y mínimo D 846 570 3240000 0.6466026 0.6627432827102804
+Búsqueda 10 -132 -132
+Búsqueda 20 -2 -2
+Reparto válido, pasos y cotas enteras N y D 21 0 605614675182592
+Caja 11 3200 570 600 788 822 540 500 11 1 0 128 12
+Descuentos angulares máximos por millón 58000 87000
+Cotas Z,H, celdas por copia y mínimo D 822 600 3240000 0.6466317 0.6587968812877264
+Búsqueda 10 -124 -124
+Reparto válido, pasos y cotas enteras N y D 19 0 729495214866432
+Caja 12 3200 600 650 745 800 520 500 12 1 0 128 12
+Descuentos angulares máximos por millón 57000 89000
+Cotas Z,H, celdas por copia y mínimo D 800 650 3120000 0.6457801 0.6342949180327869
+Búsqueda 10 -176 -176
+Búsqueda 20 -36 -35
+Búsqueda 30 -6 -6
+Reparto válido, pasos y cotas enteras N y D 35 0 123889604246656
+Caja 13 3200 650 700 696 760 520 500 12 1 0 128 12
+Descuentos angulares máximos por millón 55000 80000
+Cotas Z,H, celdas por copia y mínimo D 760 700 3120000 0.6458353 0.6253991109530583
+Búsqueda 10 -178 -178
+Búsqueda 20 -30 -29
+Reparto válido, pasos y cotas enteras N y D 29 0 452964378663168
+Caja 14 3200 700 740 650 715 540 500 10 1 0 128 12
+Descuentos angulares máximos por millón 56000 71000
+Cotas Z,H, celdas por copia y mínimo D 715 740 3240000 0.6467421 0.6337332949308756
+Búsqueda 10 -129 -129
+Búsqueda 20 0 49
+Reparto válido, pasos y cotas enteras N y D 20 0 1088693743432960
+Caja 15 3200 740 780 599 673 560 500 10 1 0 128 12
+Descuentos angulares máximos por millón 65000 72000
+Cotas Z,H, celdas por copia y mínimo D 673 780 3360000 0.6465654 0.6268287408013082
+Búsqueda 10 -116 -115
+Reparto válido, pasos y cotas enteras N y D 17 0 809855376099968
+Caja 16 3200 780 815 546 626 570 500 10 1 0 128 12
+Descuentos angulares máximos por millón 65000 73000
+Cotas Z,H, celdas por copia y mínimo D 626 815 3420000 0.6465416 0.6193462651727357
+Búsqueda 10 -115 -114
+Reparto válido, pasos y cotas enteras N y D 17 0 1346603533240064
+Caja 17 3200 815 835 516 580 580 500 10 1 0 128 12
+Descuentos angulares máximos por millón 64000 73000
+Cotas Z,H, celdas por copia y mínimo D 580 835 3480000 0.6465364 0.6119981499513145
+Búsqueda 10 -92 -92
+Reparto válido, pasos y cotas enteras N y D 15 0 1754912828297856
+Caja 18 3200 835 860 471 551 580 500 11 1 0 128 12
+Descuentos angulares máximos por millón 71000 74000
+Cotas Z,H, celdas por copia y mínimo D 551 860 1740000 0.6465159 0.6005125124131082
+Búsqueda 10 -114 -113
+Reparto válido, pasos y cotas enteras N y D 17 0 1791597252289408
+Caja 19 3200 860 880 430 511 580 500 11 1 0 128 12
+Descuentos angulares máximos por millón 75000 74000
+Cotas Z,H, celdas por copia y mínimo D 511 880 1740000 0.6465359 0.5965411588411589
+Búsqueda 10 -144 -113
+Reparto válido, pasos y cotas enteras N y D 17 0 510490727370880
+Caja 20 3200 880 900 384 475 580 500 10 1 0 256 12
+Descuentos angulares máximos por millón 74000 72000
+Cotas Z,H, celdas por copia y mínimo D 475 900 1740000 0.6465851 0.5985301198801198
+Búsqueda 10 -278 -227
+Búsqueda 20 0 20
+Reparto válido, pasos y cotas enteras N y D 20 0 1155454326744832
+Caja 21 3200 900 915 345 436 580 1000 10 0 0 256 12
+Descuentos angulares máximos por millón 65000 68000
+Cotas Z,H, celdas por copia y mínimo D 436 915 3480000 0.6385294 0.6021747903563941
+Búsqueda 10 -311 -231
+Búsqueda 20 -11 -11
+Reparto válido, pasos y cotas enteras N y D 22 0 5723389018585344
+Caja 22 3200 915 928 306 404 680 1000 10 0 0 256 12
+Descuentos angulares máximos por millón 59000 63000
+Cotas Z,H, celdas por copia y mínimo D 404 928 4080000 0.6386545 0.5989343434343435
+Búsqueda 10 -307 -232
+Búsqueda 20 -22 -21
+Reparto válido, pasos y cotas enteras N y D 23 0 1600006651788544
+Caja 23 3200 928 940 265 373 680 1000 10 0 0 256 12
+Descuentos angulares máximos por millón 54000 58000
+Cotas Z,H, celdas por copia y mínimo D 373 940 4080000 0.6387333 0.5961256465517242
+Búsqueda 10 -292 -240
+Búsqueda 20 -40 -40
+Búsqueda 30 -10 44
+Reparto válido, pasos y cotas enteras N y D 32 0 193956778435404
+Caja 24 3200 940 950 224 342 680 1000 9 0 0 256 5
+Descuentos angulares máximos por millón 53000 56000
+Cotas Z,H, celdas por copia y mínimo D 342 950 4080000 0.6387799 0.5950379684953829
+Búsqueda 10 -223 -8081
+Reparto válido, pasos y cotas enteras N y D 17 0 1503005950771085
+Caja 25 3200 950 960 174 313 730 1000 10 0 1 128 12
+Descuentos angulares máximos por millón 29660 29764
+Cotas Z,H, celdas por copia y mínimo D 313 960 4380000 0.639317 0.5949350356946732
+Búsqueda 10 -124 -115
+Búsqueda 20 -23 -23
+Búsqueda 30 -10 -2
+Reparto válido, pasos y cotas enteras N y D 38 0 16379541969068
+Caja 26 3200 960 968 119 199 770 1000 9 0 0 256 5
+Descuentos angulares máximos por millón 47000 44000
+Cotas Z,H, celdas por copia y mínimo D 199 968 4620000 0.6390638 0.5938016120066704
+Búsqueda 10 -217 -7785
+Reparto válido, pasos y cotas enteras N y D 15 0 5236055043950504
+Caja 27 3200 960 968 199 280 770 1000 9 0 0 256 5
+Descuentos angulares máximos por millón 53000 52000
+Cotas Z,H, celdas por copia y mínimo D 280 968 4620000 0.6388834 0.5916659051970302
+Búsqueda 10 -224 -8056
+Reparto válido, pasos y cotas enteras N y D 16 0 463249203142
+Caja 28 3200 968 975 0 125 770 1000 9 0 0 256 5
+Descuentos angulares máximos por millón 37000 28000
+Cotas Z,H, celdas por copia y mínimo D 125 975 4620000 0.6392651 0.5926659371492705
+Búsqueda 10 -218 -7771
+Reparto válido, pasos y cotas enteras N y D 14 0 3962073931307306
+Caja 29 3200 968 975 125 251 875 1000 11 0 1 128 12
+Descuentos angulares máximos por millón 28942 26502
+Cotas Z,H, celdas por copia y mínimo D 251 975 5250000 0.6394472 0.591589434608795
+Búsqueda 10 -121 -120
+Búsqueda 20 -38 -26
+Búsqueda 30 -17 -7
+Búsqueda 40 -6 -2
+Búsqueda 50 -2 1
+Reparto válido, pasos y cotas enteras N y D 54 0 3101467860612
+Caja 30 3200 975 981 0 111 770 1000 9 0 0 256 5
+Descuentos angulares máximos por millón 36000 27000
+Cotas Z,H, celdas por copia y mínimo D 111 981 4620000 0.6392914 0.5920960696238069
+Búsqueda 10 -219 -7769
+Reparto válido, pasos y cotas enteras N y D 14 0 2670480191741797
+Caja 31 3200 975 981 111 168 810 1000 9 0 1 128 12
+Descuentos angulares máximos por millón 26846 23037
+Cotas Z,H, celdas por copia y mínimo D 168 981 4860000 0.6395598 0.5928336379211879
+Búsqueda 10 -80 -80
+Búsqueda 20 -23 -2
+Reparto válido, pasos y cotas enteras N y D 27 0 36266552371318
+Caja 32 3200 975 981 168 223 830 1000 9 0 1 128 12
+Descuentos angulares máximos por millón 29854 26932
+Cotas Z,H, celdas por copia y mínimo D 223 981 4980000 0.6394803 0.5906307472903594
+Búsqueda 10 -89 -88
+Búsqueda 20 -24 -11
+Búsqueda 30 -4 13
+Reparto válido, pasos y cotas enteras N y D 32 0 26887356369776
+Caja 33 3200 981 985 0 97 770 1000 9 0 0 256 5
+Descuentos angulares máximos por millón 34000 25000
+Cotas Z,H, celdas por copia y mínimo D 97 985 4620000 0.6393292 0.5923184727681078
+Búsqueda 10 -220 -7753
+Reparto válido, pasos y cotas enteras N y D 14 0 3452188936852467
+Caja 34 3200 981 985 97 195 840 1000 9 1 1 128 12
+Descuentos angulares máximos por millón 27298 23554
+Cotas Z,H, celdas por copia y mínimo D 195 985 5040000 0.649919 0.5906375214163335
+Búsqueda 10 -80 -80
+Búsqueda 20 -25 -12
+Búsqueda 30 -7 -1
+Reparto válido, pasos y cotas enteras N y D 38 0 994750316319
+Caja 35 3200 985 990 0 86 835 1000 9 0 0 256 5
+Descuentos angulares máximos por millón 33000 24000
+Cotas Z,H, celdas por copia y mínimo D 86 990 5010000 0.6393677 0.5921962521294719
+Búsqueda 10 -221 -7756
+Reparto válido, pasos y cotas enteras N y D 14 0 1538844543098160
+Caja 36 3200 985 990 86 130 860 1000 9 0 1 128 12
+Descuentos angulares máximos por millón 24303 20318
+Cotas Z,H, celdas por copia y mínimo D 130 990 5160000 0.6396286 0.5918418046830383
+Búsqueda 10 -79 -78
+Búsqueda 20 -29 -5
+Reparto válido, pasos y cotas enteras N y D 28 0 15700131563120
+Caja 37 3200 985 990 130 173 860 1000 9 0 1 128 12
+Descuentos angulares máximos por millón 27479 23885
+Cotas Z,H, celdas por copia y mínimo D 173 990 5160000 0.6395631 0.5902332952598515
+Búsqueda 10 -86 -85
+Búsqueda 20 -31 -13
+Búsqueda 30 -7 8
+Reparto válido, pasos y cotas enteras N y D 34 0 11558802484914
+Caja 38 3200 990 994 0 71 835 1000 9 0 0 256 5
+Descuentos angulares máximos por millón 31000 21000
+Cotas Z,H, celdas por copia y mínimo D 71 994 5010000 0.6394073 0.5923019417475728
+Búsqueda 10 -216 -7528
+Reparto válido, pasos y cotas enteras N y D 14 0 440405452672434
+Caja 39 3200 990 994 71 142 900 1000 11 0 1 128 12
+Descuentos angulares máximos por millón 24093 20184
+Cotas Z,H, celdas por copia y mínimo D 142 994 5400000 0.6396184 0.590724957167333
+Búsqueda 10 -105 -105
+Búsqueda 20 -47 -21
+Búsqueda 30 -13 -6
+Búsqueda 40 -4 -1
+Búsqueda 50 -1 1
+Reparto válido, pasos y cotas enteras N y D 52 0 866940961096
+Caja 40 3200 994 998 0 55 835 1000 9 0 0 256 5
+Descuentos angulares máximos por millón 29000 19000
+Cotas Z,H, celdas por copia y mínimo D 55 998 5010000 0.6394488 0.592425985151342
+Búsqueda 10 -217 -7521
+Reparto válido, pasos y cotas enteras N y D 14 0 1394870822642108
+Caja 41 3200 994 998 55 110 895 1000 9 1 1 128 12
+Descuentos angulares máximos por millón 21925 17749
+Cotas Z,H, celdas por copia y mínimo D 110 998 5370000 0.6497918 0.5914576813249571
+Búsqueda 10 -73 -71
+Búsqueda 20 -28 -10
+Búsqueda 30 -5 -1
+Reparto válido, pasos y cotas enteras N y D 38 0 2180171614398
+Caja 42 3200 998 1000 0 64 900 1000 9 0 0 256 5
+Descuentos angulares máximos por millón 30000 20000
+Cotas Z,H, celdas por copia y mínimo D 64 1000 5400000 0.6394374 0.5919844089091948
+Búsqueda 10 -217 -7526
+Reparto válido, pasos y cotas enteras N y D 15 0 553103867105396
+Ejecutando python -Bu revision769/ecuador769.py
+Pico del perfil, cota por intervalos 0.23893639895487193
+Caja 0 100 994 1000 525 1000 180
+Tasa de casquete y total, partes por diez millones 287938 1155147
+Descuentos por las orientaciones 64 85
+Cotas Z,H, celdas por copia y mínimo D 1000 100 6300000 0.6446284 0.7650296402055968
+Búsqueda 10 -1 10480 6445000
+Reparto válido, pasos, grupos y holguras enteras N y D 11 6049025 5918137 (0, 1681) (2476180109471, 0)
+Caja 100 200 978 995 500 500 155
+Descuentos por las orientaciones 64 85
+Cotas Z,H, celdas por copia y mínimo D 995 200 3000000 0.6444505 0.7457303119956966
+Búsqueda 10 -2 9960 6480000
+Reparto válido, pasos, grupos y holguras enteras N y D 12 2869593 2812633 (0, 1604) (722440707614, 0)
+Caja 200 300 951 980 440 500 148
+Descuentos por las orientaciones 63 83
+Cotas Z,H, celdas por copia y mínimo D 980 300 2640000 0.6444014 0.7006081236616702
+Búsqueda 10 -4 8760 6485000
+Reparto válido, pasos, grupos y holguras enteras N y D 12 2432277 2427492 (0, 1414) (783688729068, 0)
+Caja 300 400 911 954 440 500 148
+Descuentos por las orientaciones 62 82
+Cotas Z,H, celdas por copia y mínimo D 954 400 2640000 0.6443983 0.6588007321428572
+Búsqueda 10 -7 8740 6545000
+Reparto válido, pasos, grupos y holguras enteras N y D 13 2424730 2380592 (0, 1416) (1302035581004, 0)
+Caja 400 475 873 917 440 500 148
+Descuentos por las orientaciones 61 79
+Cotas Z,H, celdas por copia y mínimo D 917 475 2640000 0.6444155 0.6413579233783195
+Búsqueda 10 -8 8720 6600000
+Reparto válido, pasos, grupos y holguras enteras N y D 13 847093 971324 (0, 1417) (1585570187489, 0)
+Caja 475 500 858 880 440 500 148
+Descuentos por las orientaciones 60 77
+Cotas Z,H, celdas por copia y mínimo D 880 500 2640000 0.6444582 0.6899921198668146
+Búsqueda 10 -4 8760 6490000
+Reparto válido, pasos, grupos y holguras enteras N y D 11 762398 881517 (0, 1416) (122743653244, 0)
+Caja 500 600 787 867 440 500 125
+Descuentos por las orientaciones 59 87
+Cotas Z,H, celdas por copia y mínimo D 867 600 2640000 0.6444172 0.6012551070840197
+Búsqueda 10 -7 8740 6590000
+Reparto válido, pasos, grupos y holguras enteras N y D 13 780747 926691 (0, 1423) (920617809092, 0)
+Caja 600 690 706 800 440 500 125
+Descuentos por las orientaciones 55 84
+Cotas Z,H, celdas por copia y mínimo D 800 690 2640000 0.644467 0.5968225764476253
+Búsqueda 10 -7 8740 6570000
+Reparto válido, pasos, grupos y holguras enteras N y D 13 755811 840923 (0, 1424) (608343893923, 0)
+Caja 690 760 625 724 440 500 125
+Descuentos por las orientaciones 61 73
+Cotas Z,H, celdas por copia y mínimo D 724 760 2640000 0.6444897 0.6191144687264506
+Búsqueda 10 -8 8720 6615000
+Reparto válido, pasos, grupos y holguras enteras N y D 14 737293 771952 (0, 1421) (1322005470795, 0)
+Caja 760 835 515 650 440 500 125
+Descuentos por las orientaciones 65 74
+Cotas Z,H, celdas por copia y mínimo D 650 835 2640000 0.6444985 0.6052158862876255
+Búsqueda 10 -13 8780 6495000
+Búsqueda 20 -2 8780 6440000
+Reparto válido, pasos, grupos y holguras enteras N y D 26 697434 744869 (0, 1424) (1599097067, 0)
+Caja 835 880 429 551 440 500 125
+Descuentos por las orientaciones 76 74
+Cotas Z,H, celdas por copia y mínimo D 551 880 1320000 0.64451 0.6060656343656343
+Búsqueda 10 -11 6076 6740000
+Búsqueda 20 -2 6146 6460000
+Reparto válido, pasos, grupos y holguras enteras N y D 23 648866 690957 (0, 1419) (776564020, 0)
+Caja 880 900 383 475 480 500 103
+Descuentos por las orientaciones 73 71
+Cotas Z,H, celdas por copia y mínimo D 475 900 1440000 0.6446444 0.6118913586413587
+Búsqueda 10 -6 6664 6595000
+Reparto válido, pasos, grupos y holguras enteras N y D 15 690890 733989 (0, 1542) (39160639914, 0)
+Caja 900 915 343 436 500 500 103
+Descuentos por las orientaciones 65 67
+Cotas Z,H, celdas por copia y mínimo D 436 915 1500000 0.6447584 0.6134254201680672
+Búsqueda 10 -6 6930 6640000
+Reparto válido, pasos, grupos y holguras enteras N y D 15 716511 756534 (0, 1602) (39720824980, 0)
+Caja 915 928 304 404 520 500 103
+Descuentos por las orientaciones 58 62
+Cotas Z,H, celdas por copia y mínimo D 404 928 1560000 0.644859 0.6101421725239616
+Búsqueda 10 -7 7224 6590000
+Reparto válido, pasos, grupos y holguras enteras N y D 16 740731 787539 (0, 1660) (17637216652, 0)
+Caja 928 940 263 373 565 1000 103
+Descuentos por las orientaciones 53 57
+Cotas Z,H, celdas por copia y mínimo D 373 940 3390000 0.645101 0.6079491644204852
+Búsqueda 10 -7 7854 6595000
+Reparto válido, pasos, grupos y holguras enteras N y D 16 1133499 1281865 (0, 1799) (37412709090, 0)
+Caja 940 950 222 342 556 1000 103
+Descuentos por las orientaciones 52 54
+Cotas Z,H, celdas por copia y mínimo D 342 950 3336000 0.6451398 0.6068216348773842
+Búsqueda 10 -7 7714 6635000
+Reparto válido, pasos, grupos y holguras enteras N y D 17 1130288 1253973 (0, 1766) (23922352732, 0)
+Caja 950 960 171 313 580 1000 103
+Descuentos por las orientaciones 51 51
+Cotas Z,H, celdas por copia y mínimo D 313 960 3480000 0.6451907 0.6045786659316428
+Búsqueda 10 -8 8036 6675000
+Reparto válido, pasos, grupos y holguras enteras N y D 20 1167079 1292634 (0, 1837) (3780172699, 0)
+Caja 960 968 114 280 600 1000 103
+Descuentos por las orientaciones 50 48
+Cotas Z,H, celdas por copia y mínimo D 280 968 3600000 0.6452468 0.6028136590782899
+Búsqueda 10 -8 8302 6720000
+Búsqueda 20 -2 8386 6460000
+Reparto válido, pasos, grupos y holguras enteras N y D 25 1193058 1318988 (0, 1895) (652216347, 0)
+Caja 968 975 0 125 630 1000 103
+Descuentos por las orientaciones 37 28
+Cotas Z,H, celdas por copia y mínimo D 125 975 3780000 0.645589 0.6040712682379349
+Búsqueda 10 -6 8750 6640000
+Reparto válido, pasos, grupos y holguras enteras N y D 16 1210993 1349655 (0, 1951) (20808954805, 0)
+Caja 968 975 125 251 630 1000 103
+Descuentos por las orientaciones 51 47
+Cotas Z,H, celdas por copia y mínimo D 251 975 3780000 0.645283 0.6012288977727013
+Búsqueda 10 -8 8722 6710000
+Búsqueda 20 -1 8806 6450000
+Reparto válido, pasos, grupos y holguras enteras N y D 23 1247272 1368070 (0, 1985) (845635142, 0)
+Caja 975 981 0 111 625 1000 103
+Descuentos por las orientaciones 36 26
+Cotas Z,H, celdas por copia y mínimo D 111 981 3750000 0.6456117 0.6034529808773903
+Búsqueda 10 -6 8680 6635000
+Reparto válido, pasos, grupos y holguras enteras N y D 16 1195366 1321258 (0, 1931) (20435228750, 0)
+Caja 975 981 111 223 625 1000 105
+Descuentos por las orientaciones 50 45
+Cotas Z,H, celdas por copia y mínimo D 223 981 3750000 0.6453238 0.6002087278950371
+Búsqueda 10 -8 8652 6705000
+Búsqueda 20 -1 8736 6450000
+Reparto válido, pasos, grupos y holguras enteras N y D 24 1228583 1338688 (0, 1965) (723137299, 0)
+Caja 980 985 0 100 630 1000 105
+Descuentos por las orientaciones 34 25
+Cotas Z,H, celdas por copia y mínimo D 100 985 3780000 0.6456448 0.6035449747332959
+Búsqueda 10 -6 8750 6635000
+Reparto válido, pasos, grupos y holguras enteras N y D 16 1201003 1320366 (0, 1944) (19816381293, 0)
+Caja 981 985 97 195 635 1000 103
+Descuentos por las orientaciones 48 42
+Cotas Z,H, celdas por copia y mínimo D 195 985 3810000 0.6453817 0.6002070245573957
+Búsqueda 10 -7 8806 6680000
+Búsqueda 20 -1 8876 6450000
+Reparto válido, pasos, grupos y holguras enteras N y D 21 1239369 1345278 (0, 1990) (1662766024, 0)
+Caja 985 990 0 86 665 1000 103
+Descuentos por las orientaciones 32 23
+Cotas Z,H, celdas por copia y mínimo D 86 990 3990000 0.645692 0.6035277683134582
+Búsqueda 10 -6 9240 6635000
+Reparto válido, pasos, grupos y holguras enteras N y D 17 1264393 1381160 (0, 2047) (9610960856, 0)
+Caja 985 990 86 173 665 1000 103
+Descuentos por las orientaciones 46 40
+Cotas Z,H, celdas por copia y mínimo D 173 990 3990000 0.6454371 0.5997301541976013
+Búsqueda 10 -7 9212 6690000
+Búsqueda 20 -1 9296 6450000
+Reparto válido, pasos, grupos y holguras enteras N y D 23 1293835 1394962 (0, 2080) (411447192, 0)
+Caja 990 993 70 142 700 1000 103
+Descuentos por las orientaciones 43 36
+Cotas Z,H, celdas por copia y mínimo D 142 993 4200000 0.6455173 0.6004935465448316
+Búsqueda 10 -7 9716 6665000
+Reparto válido, pasos, grupos y holguras enteras N y D 19 1353725 1456479 (0, 2180) (2913095718, 0)
+Caja 990 996 0 70 675 1000 100
+Descuentos por las orientaciones 30 21
+Cotas Z,H, celdas por copia y mínimo D 70 996 4050000 0.6457328 0.603169560251285
+Búsqueda 10 -6 9366 6650000
+Reparto válido, pasos, grupos y holguras enteras N y D 18 1279183 1386611 (0, 2072) (3470422529, 0)
+Caja 993 996 70 119 690 1000 103
+Descuentos por las orientaciones 41 34
+Cotas Z,H, celdas por copia y mínimo D 119 996 4140000 0.6455631 0.6010372358652198
+Búsqueda 10 -6 9576 6645000
+Reparto válido, pasos, grupos y holguras enteras N y D 18 1327388 1423826 (0, 2142) (6038019116, 0)
+Caja 996 1000 0 90 675 1000 100
+Descuentos por las orientaciones 33 24
+Cotas Z,H, celdas por copia y mínimo D 90 1000 4050000 0.6456734 0.6019924614505997
+Búsqueda 10 -7 9366 6665000
+Búsqueda 20 -1 9436 6455000
+Reparto válido, pasos, grupos y holguras enteras N y D 24 1279446 1377043 (0, 2079) (163838953, 0)
+Ejecutando bash resto.sh
+770 verificada en los registros. Cajas, celdas por copia, pasos, (mínimo entero D, caja, pasos) 43 179850000 984 (463249203142, 27, 16)
+769 revisada. Cajas, celdas por copia, pasos, mínimo entero y caja 30 97116000 520 (163838953, 29)
+Ejecutando python -Bu contraste770.py
+Control de la ley continua, integrales, sorteos y diferencia 62 1240 8.881784197001252e-15
+Lecturas locales frente al recorrido completo, activaciones con contacto y máximo 1200 [55, 64] 0.9858150559098587
+Pruebas en todos los ejes de la escala 2 con dos orientaciones y ambos signos 424
+Interfaz, 576 partidas con resolución finita y doce valores de p
+Ejecutando python -Bu momentos770.py
+Identidad entera, 125 vectores. Nueve comparaciones de filas, error máximo 3.885780586188048e-15
+160 iteraciones para p=0,5200. Diferencia máxima entre potenciales 1.1546319456101628e-14
+Ejecutando python -Bu explorar/oferta522.py
+En .522, pares cercanos y grupos 237 79
+241 Q .044 escala 1 cocientes 1.780 1.985 radio requerido < 0.08292586 semiseparación > .083991 pares comprobados 6072
+Escala, peso suficiente acotado, peso reservado 1 0.01581511749446317 .01582
+88 Q .044 escala 2 cocientes 1.490 1.618 radio requerido < 0.1371841 semiseparación > .137247 pares comprobados 1363
+Escala, peso suficiente acotado, peso reservado 2 0.03512727467553002 .03513
+Cota para la suma 0.05094239216999319
+Ejecutando python -Bu explorar/test522.py
+r, separación, q mínimo, W, V, eta, polar, cota de pendiente en 1.25 .47 .45 .044 0.0569 0.024603067484662573 0.03761814113482283 0.00024999999999999995 0.010922144542750555
+r, separación, q mínimo, W, V, eta, polar, cota de pendiente en 1.25 .47 .45 .042 0.0569 0.025216564417177914 0.03593222604685359 0.00024999999999999995 0.009494902597660271
+r, separación, q mínimo, W, V, eta, polar, cota de pendiente en 1.25 .47 .45 .040 0.0569 0.02583006134969325 0.03424405578035648 0.00024999999999999995 0.008067660652569987
+r, separación, q mínimo, W, V, eta, polar, cota de pendiente en 1.25 .47 .5 .044 0.0569 0.024603067484662573 0.03761814113482283 0.00024999999999999995 0.015698873614922074
+r, separación, q mínimo, W, V, eta, polar, cota de pendiente en 1.25 .47 .5 .042 0.0569 0.025216564417177914 0.03593222604685359 0.00024999999999999995 0.01427163166983179
+r, separación, q mínimo, W, V, eta, polar, cota de pendiente en 1.25 .47 .5 .040 0.0569 0.02583006134969325 0.03424405578035648 0.00024999999999999995 0.012844389724741508
+Ejecutando python -Bu explorar/signos522.py
+Cotas escala 1 0.10933999999999999 0.1309 1.0073529456770838 0.47711157184837627 1.1515233818074362 1.1454625613629192 0.47906742653131584 0.4789288332946515
+Rampa 1 0.3572711
+Cotas escala 2 0.186384 0.22950399999999999 1.0230010032396464 0.476782231830832 1.1560825851598266 1.131973991578312 0.47906742653131584 0.4789288332946515
+Rampa 2 0.4225808
+Tasa central 0.13811831363548313 0.11303051579430987 1.4970859346316812
+Pendiente, tasas 1.25 y 2.5, tasas de casquetes 0.007525097077061861 0.11314365945376363 0.13825657020568882 0.22589060769448194
+Pico del perfil, cota por intervalos 0.23893639895487193
+Segunda proyección negativa con u positivo 0.1740686
+Lado negativo del contacto 0.0009543
+Ejecutando python -Bu explorar/cuna522.py
+Numeradores sobre 400, holgura sobre 10^7, índice sobre 512 (-10, 5) 25664 0
+Numeradores sobre 400, holgura sobre 10^7, índice sobre 512 (-5, 0) 30139 0
+Numeradores sobre 400, holgura sobre 10^7, índice sobre 512 (-8, 0) 28064 0
+Numeradores sobre 400, holgura sobre 10^7, índice sobre 512 (-12, 8) 23666 0
+Numeradores sobre 400, holgura sobre 10^7, índice sobre 512 (-10, 0) 26680 0
+Numeradores sobre 400, holgura sobre 10^7, índice sobre 512 (-8, 4) 27251 0
+Ejecutando python -Bu -c from contacto import polar; polar()
+Contacto exacto. Carga, demanda mínima de amplitud con R=.10 y q=.040 0.010982307735554487 0.32197123957992424
+Recálculo terminado con aserciones activas.
+
+real	25m32.566s
+user	17m40.265s
+sys	1m25.213s
+
+real	25m32.653s
+user	17m40.279s
+sys	1m25.235s

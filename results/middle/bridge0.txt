@@ -1,0 +1,12 @@
+Check: bridge0
+Group: disks-index
+Exit code: 0
+
+25 máscaras, máximos 249 y 243. Exteriores 41 mínimo por 10^-10 501591
+380 390 33 intervalos contiguos de Z
+390 400 32 intervalos contiguos de Z
+Piezas y activas [[2761873, 2761873], [2771293, 2336081]] saldos mínimos por 10^-10 [[19840, 21219], [6342, 64289]]
+
+real	0m1.990s
+user	0m0.717s
+sys	0m0.154s

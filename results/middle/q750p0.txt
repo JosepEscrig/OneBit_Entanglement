@@ -1,0 +1,9 @@
+Check: q750p0
+Group: central-index
+Exit code: 0
+
+u_a75 polo.csv 86 actas, 3066 nodos, 13318 pasadas. Orientación 0 hasta 8/16 entre 0 70000 microrradianes, q en 750 800 diezmilésimas
+
+real	0m0.593s
+user	0m0.229s
+sys	0m0.030s

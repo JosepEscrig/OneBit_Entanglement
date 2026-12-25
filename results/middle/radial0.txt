@@ -1,0 +1,11 @@
+Check: radial0
+Group: central-index
+Exit code: 0
+
+q de .180 a .214. Ángulo de 0 a pi/2. Bandas 272 intervalos distintos de q 159 fronteras angulares 1211
+Cajas 33780 aportaciones 5049572361 nodos de corte 3410934 profundidad máxima 33
+Mallas [((144, 128, 3), 3195), ((144, 128, 4), 10202), ((144, 128, 5), 5574), ((216, 128, 3), 2604), ((216, 128, 4), 224), ((216, 128, 5), 9095), ((216, 256, 5), 2886)]
+
+real	0m2.108s
+user	0m0.861s
+sys	0m0.075s

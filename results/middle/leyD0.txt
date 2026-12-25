@@ -1,0 +1,11 @@
+Check: leyD0
+Group: central-index
+Exit code: 0
+
+Directas por doble barrido, θ en [0,π/2], celdas q-θ elementales 282743460
+570 600 actas 6595 nodos 103183 pasadas 606329
+600 750 actas 20521 nodos 238183 pasadas 1357640
+
+real	0m10.574s
+user	0m4.653s
+sys	0m0.072s

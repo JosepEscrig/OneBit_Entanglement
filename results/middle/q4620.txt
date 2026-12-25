@@ -1,0 +1,10 @@
+Check: q4620
+Group: central-index
+Exit code: 0
+
+u_b462 D cajas, nodos y pasadas 18536 445442 2527016 462 500 completa
+u_b462 C cajas, nodos y pasadas 502 13300 67069 462 500 completa
+
+real	0m3.512s
+user	0m1.520s
+sys	0m0.032s

@@ -1,0 +1,523 @@
+Check: bands-2-3
+Group: bands-2
+Exit code: 0
+
+1714 huellas válidas
+>>> r775 verificar.py
+1511 huellas válidas
+>>> r774 verificar.py
+1158 huellas de la entrega 774 correctas
+>>> r773 verificar.py
+991 huellas correctas de 773
+>>> r772 verificar.py
+632 huellas correctas
+>>> r771 verificar.py
+Huellas correctas SHA256SUMS 523
+Huellas verificadas 406
+770 verificada en los registros. Cajas, celdas por copia, pasos, (mínimo entero D, caja, pasos) 43 179850000 984 (463249203142, 27, 16)
+769 revisada. Cajas, celdas por copia, pasos, mínimo entero y caja 30 97116000 520 (163838953, 29)
+Ejecutando python -Bu r769/verificar.py --solo-integridad
+Archivos comprobados 292
+Cobertura y registro 30 cajas, celdas por copia, pasos, mínimo entero D 97116000 512 160403475
+Comprobando r768/verificar.py
+Archivos comprobados 220
+Cobertura y registro 50 cajas, celdas por copia, pasos, mínimo entero D 148710000 986 85511600
+Comprobando r767/verificar.py
+Archivos comprobados 167
+Registro de las 25 franjas presente, mínimo entero en D 792491025
+q, oferta y demanda sin normalizar, déficit inferior 0.039999999999999994 0.8967907170033668 0.9032118578798561 0.006421140876489346
+q, oferta y demanda sin normalizar, déficit inferior 0.044 0.8959697887037035 0.9009941857006833 0.005024396996979858
+q, cuota, saldo con o sin armónicos 0.039999999999999994 0.6829384915089106 -0.007000273971626682
+q, cuota, saldo con o sin armónicos 0.044 0.6753483761376305 -0.005571893466549371
+V superior, V inferior, W superior con V libre 0.025536036275435835 0.037794713874374115 0.05370956547904001
+q, beta, máximo de saldo sin normalizar .040 .18064 -1.3467554494663088e-06
+q, beta, máximo de saldo sin normalizar .044 .17531 -5.261238887039324e-07
+m, e superior, argumento, fin del recargo 2.835460457243179 1.8980136487325412 0.5136309771539121 4.232116857544606
+m, e superior, argumento, fin del recargo 5.0 3.077683537175253 0.8562461242411299 2.4
+Cajas de poda, cajas con ambas alturas hasta .19, cotas globales de altura y áreas sobre 336000
+333 143 [0.22933333 0.22533333] [65883 66141]
+Caja de inicio del próximo cálculo (430, 440, 0, 500, 225, 200, 33210, 35381)
+q x 10000 400 405 primer Z pendiente sobre 10000 4250
+q x 10000 405 410 primer Z pendiente sobre 10000 4500
+q x 10000 410 415 primer Z pendiente sobre 10000 5000
+q x 10000 415 420 primer Z pendiente sobre 10000 5500
+q x 10000 420 425 primer Z pendiente sobre 10000 5750
+q x 10000 425 430 primer Z pendiente sobre 10000 6500
+q x 10000 430 435 primer Z pendiente sobre 10000 6833
+q x 10000 435 440 primer Z pendiente sobre 10000 7000
+Registros de áreas y cobertura correctos. No certifican el interior residual.
+>>> r771 comprobar_division.py
+Suplemento uniforme para los productos de centros 5770174995 5.770174995e-07
+Piezas D, N y cruces 33482 35999 1205318518
+D 33482 mínimo en cuotas positivas 7.96121696371892e-05 nulos 0
+N 35999 mínimo en cuotas positivas 1.1954099690627946e-05 nulos 10443
+Celda N 111,1. Pago medio superior discreto 0.016827946796322383
+Comprobación entera correcta para los pesos, puntos y precios auxiliares.
+final.npz D 33482 activas, desviación entera de referencia 0
+final.npz N 25801 activas, desviación entera de referencia 0
+cfinal.npz D 33482 activas, desviación entera de referencia 0
+cfinal.npz N 25803 activas, desviación entera de referencia 0
+Partición y dimensiones de las 20 bandas correctas.
+>>> r772 constantes.py
+92 soportes contenidos en el ecuatorial
+Inclusión verificada b400_405_0_250
+Inclusión verificada b405_410_0_250
+Inclusión verificada b410_420_0_500
+Inclusión verificada b420_430_0_500
+Inclusión verificada b430_440_0_500
+Cotas racionales e intervalos correctos
+>>> r773 cotas.py
+Controles de escala, perfiles, grados y reservas correctos.
+14 13 D y N 0.6915784370869702 0.7934920479479304 cargos 0.6685714285714285 0.7753846153846153
+6 6 D y N 0.7363027342405473 0.7226481031936456 cargos 0.71 0.71
+>>> r773 cobertura.py
+{"ronda": 773, "paquete_772": "64b7f58829c8935f37489d68aa6690a5e1db0eb1924f8efbb74c73f5df139f04", "global_antes_y_despues": [[0.5, 0.52], [0.563044, 1]], "pendiente_abierto": [0.52, 0.563044], "porcentaje_cerrado": 0, "regiones_p_Z": [[0.52, 0.521, 0.0, 0.6], [0.521, 0.5216, 0.0, 0.05], [0.521995, 0.522, 0.0, 0.004]], "polos_heredados": [0.52, 0.522], "mascaras_antes": {"completas": 2, "incluidas": 2, "fuera": 0}, "mascaras_ahora": {"completas": 88, "incluidas": 61, "fuera": 27}, "regiones_de_772": 20, "pruebas_nuevas": {"fija": {"cajas": 20, "D_adicionales": 0, "D": {"piezas": 669640, "activas": 669640, "margen_minimo": 51355}, "N": {"piezas": 719495, "activas": 533158, "margen_minimo": 128181}}, "movil": {"cajas": 65, "D_adicionales": 44, "D": {"piezas": 2176330, "activas": 2176330, "margen_minimo": 13632}, "N": {"piezas": 2337810, "activas": 1753612, "margen_minimo": 20287}}, "alta": {"cajas": 32, "D_adicionales": 12, "D": {"piezas": 1071424, "activas": 1071424, "margen_minimo": 54371}, "N": {"piezas": 1149426, "activas": 899951, "margen_minimo": 49198}}}, "exteriores": 39, "margen_exterior_minimo": 946663, "pares_residuales_max": 1071799876, "area_pZ": 0.00063002}
+Verificación finalizada correctamente.
+>>> r774 contacto.py
+retención 1.5239532168891923
+retención 1.863651781247699
+Cota D, pendiente, cuña 0.6392224565907895 0.7079698457080573 0.6384956329107174
+Holgura N 0.003500451777171825 (0.03, np.float64(0.782))
+>>> r774 cotas774.py
+.025 arcos 0.10945553011146511
+.055 arcos 0.11303051579430987
+.093 arcos 0.12470953989634988
+Carga polar ampliada 0.7214693919842571
+>>> r774 banda.py
+14 13 D y N 0.6899404180120184 0.7904475536070699 cargos 0.6704285714285714 0.7775384615384615
+>>> r774 union.py
+a6000_6333_400_410sol [[31399, 31399, 2936949, 94473, 0], [31559, 24550, 64845, 88012, 0]]
+a6333_6667_400_410sol [[30732, 30732, 2659371, 94473, 0], [31245, 24481, 68079, 86950, 0]]
+a6667_6833_400_410sol [[30534, 30534, 2718758, 94478, 0], [30967, 24367, 59011, 89354, 0]]
+a6833_7000_400_410sol [[30515, 30515, 2574406, 94479, 0], [30856, 24387, 68096, 88079, 0]]
+a7000_7167_400_410sol [[30512, 30512, 2376084, 94481, 0], [30785, 24463, 64386, 85730, 0]]
+a7167_7333_400_410sol [[30512, 30512, 2084427, 94481, 0], [30727, 24551, 60527, 85043, 0]]
+a7333_7500_400_410sol [[30512, 30512, 1666745, 94481, 0], [30702, 24680, 58919, 85311, 0]]
+a7500_7667_400_410sol [[30512, 30512, 1241126, 94484, 0], [30695, 24845, 72844, 86973, 0]]
+a7667_7833_400_410sol [[30512, 30512, 822897, 94483, 0], [30687, 25011, 60420, 83403, 0]]
+a7833_8000_400_410sol [[30512, 30512, 498270, 94484, 0], [30680, 25187, 60121, 83421, 0]]
+a8000_8125_400_410sol [[30512, 30512, 774401, 89602, 0], [30673, 25342, 67528, 83735, 0]]
+a8125_8250_400_410sol [[30512, 30512, 533805, 94486, 0], [30667, 25489, 57341, 81962, 0]]
+a8250_8375_400_410sol [[30512, 30512, 277865, 94487, 0], [30661, 25641, 61172, 81183, 0]]
+a8375_8500_400_410sol [[30512, 30512, 116953, 87010, 0], [30658, 25813, 60472, 81372, 0]]
+a8500_8563_400_410sol [[30512, 30512, 398248, 94486, 0], [30681, 25935, 62467, 83752, 0]]
+a8563_8625_400_410sol [[30512, 30512, 162772, 88822, 0], [30678, 26020, 50779, 78407, 0]]
+a8625_8661_400_410sol [[30512, 30512, 222464, 89757, 0], [30750, 26147, 60537, 79675, 0]]
+a6000_6333_410_420sol [[31399, 31399, 3110459, 85578, 0], [31566, 24393, 58702, 89962, 0]]
+a6333_6667_410_420sol [[30732, 30732, 2781774, 94475, 0], [31253, 24327, 72170, 89622, 0]]
+a6667_6833_410_420sol [[30534, 30534, 2857170, 94477, 0], [30973, 24206, 67285, 89257, 0]]
+a6833_7000_410_420sol [[30515, 30515, 2716268, 94478, 0], [30863, 24243, 64800, 88891, 0]]
+a7000_7167_410_420sol [[30512, 30512, 2532435, 94480, 0], [30791, 24316, 73536, 88965, 0]]
+a7167_7333_410_420sol [[30512, 30512, 2117926, 94480, 0], [30733, 24412, 63894, 84732, 0]]
+a7333_7500_410_420sol [[30512, 30512, 1674221, 94481, 0], [30708, 24544, 56600, 86796, 0]]
+a7500_7667_410_420sol [[30512, 30512, 1242563, 94481, 0], [30701, 24710, 61050, 88315, 0]]
+a7667_7833_410_420sol [[30512, 30512, 866140, 94483, 0], [30693, 24883, 64664, 86419, 0]]
+a7833_8000_410_420sol [[30512, 30512, 729434, 94482, 0], [30685, 25069, 61675, 84581, 0]]
+a8000_8125_410_420sol [[30512, 30512, 172474, 94485, 0], [30679, 25222, 58343, 83654, 0]]
+a8125_8250_410_420sol [[30512, 30512, 605913, 89493, 0], [30673, 25373, 66894, 85140, 0]]
+a8250_8375_410_420sol [[30512, 30512, 323795, 89304, 0], [30665, 25531, 59370, 78670, 0]]
+a8375_8500_410_420sol [[30512, 30512, 239236, 89448, 0], [30663, 25704, 59223, 82682, 0]]
+a8500_8563_410_420sol [[30512, 30512, 532908, 83609, 0], [30686, 25836, 58756, 82919, 0]]
+a8563_8625_410_420sol [[30512, 30512, 262467, 91728, 0], [30682, 25919, 61477, 83176, 0]]
+a8625_8661_410_420sol [[30512, 30512, 366953, 94487, 0], [30755, 26053, 60452, 79194, 0]]
+q1sol [[52416, 52416, 153899, 69486, 0], [52416, 46939, 47989, 63754, 0]]
+q2sol [[67200, 67200, 165004, 54414, 0], [67200, 62626, 35583, 47139, 0]]
+q4sol [[112896, 112896, 549456, 51897, 0], [112896, 107454, 30082, 47501, 0]]
+q5sol [[52416, 52416, 50789, 55070, 0], [52416, 46944, 41267, 55227, 0]]
+q6sol [[80640, 80640, 558878, 61612, 0], [80640, 75173, 34202, 55233, 0]]
+q7sol [[112896, 112896, 419786, 48118, 0], [112896, 107451, 32313, 49662, 0]]
+q0sol [[48384, 48384, 435015, 68229, 0], [48384, 42948, 45600, 67833, 0]]
+Exteriores 39 946663
+Exteriores 14 1000371
+Principal 37 [1272184, 1279952] [[116953, 51897], [30082, 47139]]
+Adicional 3 [245952, 245952] [[50789, 48118], [32313, 49662]]
+Total 41 [1566520, 1574288] [[50789, 48118], [30082, 47139]]
+Pendiente 10511/250000 fracción cerrada 250/10761 porcentaje 2.3232041631818605
+p=.522 fracción polar 0.13410981795838706
+Comprobación 774 terminada
+>>> r775 constantes.py
+Error de interpolación bilineal menor que 1.4996885052028251e-06
+>>> r775 contacto.py
+retención 1.5239532168891923
+retención 1.863651781247699
+Cota D, pendiente, cuña 0.639205203410323 0.7079030375597499 0.6384956329107174
+Holgura N 0.003466298877720698 (0.03, np.float64(0.782))
+>>> r775 positiva.py
+Pico del perfil, cota por intervalos 0.23893639895487193
+Mínimo antes de normalizar, en unidades de ell, y milésimas 0.1134804 (np.int64(0), np.int64(899))
+>>> r775 dominio.py
+420.0 434.0 [[0.0, 10000.0]]
+434.0 436.0 [[0.0, 125.0], [2500.0, 10000.0]]
+436.0 439.0 [[2500.0, 10000.0]]
+439.0 440.0 [[0.0, 50.0], [2500.0, 10000.0]]
+Cobertura hasta cada altura
+0.0 50.0 [[420.0, 436.0], [439.0, 440.0]]
+50.0 125.0 [[420.0, 436.0]]
+125.0 2500.0 [[420.0, 434.0]]
+2500.0 10000.0 [[420.0, 440.0]]
+Final 0.5217 175/10511 1.6649224621824754
+Piezas y activas [[3371286, 3371286], [3497885, 2665445]] márgenes [[6202, 14330], [6513, 16261]]
+Verificación de 775 terminada.
+>>> 776 positiva776.py
+Pico del perfil, cota por intervalos 0.23893639895487193
+Mínimo antes de normalizar, en unidades de ell, y milésimas 0.1134804 (np.int64(0), np.int64(899))
+>>> 776 dominio.py
+[[420, 440, [[0, 10000]]]] global 0.522 avance 0.7256191950464397 %
+normal 13 piezas/activas [[435498, 435498], [466599, 343900]] márgenes [[7491, 26968], [7411, 10410]]
+penta 6 piezas/activas [[201000, 201000], [215680, 158496]] márgenes [[6057, 4749], [4480, 4480]]
+adapt 14 piezas/activas [[469108, 469108], [502859, 369443]] márgenes [[6099, 4864], [6179, 5405]]
+lpenta 1 piezas/activas [[66918, 66918], [71144, 52556]] márgenes [[7127, 5250], [6299, 9602]]
+total 34 piezas/activas [[1172524, 1172524], [1256282, 924395]] márgenes [[6057, 4749], [4480, 4480]]
+Cobertura y controles correctos.
+>>> 776 selector776.py
+Selector verificado en 3151 productos de puntos e intervalos abiertos, incluidas todas las fronteras.
+>>> calc bash compilarTodo.sh
+>>> calc bash tabla.sh 2201 2080
+2200
+2180
+2160
+2140
+2120
+2100
+2080
+>>> calc bash control776.sh
+120000 marcos [0. 0. 0. 0.] [2.30337838e-04 6.39418991e-07 3.70401421e-04 4.95245154e-06] [0 0 0 0]
+>>> ronda776 regenerar.py
+Se reproducen las máscaras, las dos reducciones, el puente y los cortes espectrales.
+>>> ronda776 releer.py normal 1
+Recortes 0 544 33489
+min 0.00047546279266507004 31 69 7.57936
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1230 35996
+min 5.407613398125239e-05 36 171 7.62681
+Menor masa relativa 5.407613398125239e-05 diferencia con 771 partición nueva
+Resultado D 33489 33489 8709 28486 0 []
+Resultado N 35996 26480 12724 15326 0 []
+Reproducido q434_436_125_250.npz
+Recortes 0 544 33489
+min 0.00047546279266507004 31 69 7.57936
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1230 35996
+min 5.407613398125239e-05 36 171 7.62681
+Menor masa relativa 5.407613398125239e-05 diferencia con 771 partición nueva
+Resultado D 33489 33489 9201 28294 0 []
+Resultado N 35996 26483 7411 17972 0 []
+Reproducido q434_436_250_375.npz
+Recortes 0 544 33489
+min 0.00047546279266507004 31 69 7.57936
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1230 35996
+min 5.407613398125239e-05 36 171 7.62681
+Menor masa relativa 5.407613398125239e-05 diferencia con 771 partición nueva
+Resultado D 33489 33489 13855 28466 0 []
+Resultado N 35996 26490 10735 10410 0 []
+Reproducido q434_436_375_500.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.57936
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1230 35967
+min 5.407613398125239e-05 36 171 7.62681
+Menor masa relativa 5.407613398125239e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 10008 28357 0 []
+Resultado N 35967 26467 11510 17994 0 []
+Reproducido q434_436_500_625.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.61679
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1228 35966
+min 5.407613398125239e-05 36 171 7.62681
+Menor masa relativa 5.407613398125239e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 10347 28557 0 []
+Resultado N 35966 26472 12805 17028 0 []
+Reproducido q434_436_625_750.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.61919
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1224 35964
+min 5.2344091743579394e-05 66 118 7.61919
+Menor masa relativa 5.2344091743579394e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 12134 28595 0 []
+Resultado N 35964 26480 11661 17504 0 []
+Reproducido q434_436_750_900.npz
+Recortes 0 544 33526
+min 0.00047546279266507004 31 69 7.61919
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1224 35964
+min 5.2344091743579394e-05 66 118 7.61919
+Menor masa relativa 5.2344091743579394e-05 diferencia con 771 partición nueva
+Resultado D 33526 33526 12215 28237 0 []
+Resultado N 35964 26497 11177 17694 0 []
+Reproducido q434_436_900_1050.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.62681
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1222 35893
+min 5.407613398125239e-05 36 171 7.62681
+Menor masa relativa 5.407613398125239e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 7491 27089 0 []
+Resultado N 35893 26442 10518 17516 0 []
+Reproducido q434_436_1050_1250.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.62681
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1222 35893
+min 5.33807644656771e-05 41 162 7.72413
+Menor masa relativa 5.33807644656771e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 16824 27953 0 []
+Resultado N 35893 26469 9802 17643 0 []
+Reproducido q434_436_1250_1450.npz
+Recortes 0 544 33516
+min 0.00047546279266507004 31 69 7.6654
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1218 35891
+min 5.1861390822782784e-05 77 91 7.75462
+Menor masa relativa 5.1861390822782784e-05 diferencia con 771 partición nueva
+Resultado D 33516 33516 11906 28725 0 []
+Resultado N 35891 26485 12865 17954 0 []
+Reproducido q434_436_1450_1650.npz
+Recortes 0 544 33498
+min 0.00047546279266507004 31 69 7.68914
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1214 35753
+min 5.279372214604272e-05 54 139 7.80713
+Menor masa relativa 5.279372214604272e-05 diferencia con 771 partición nueva
+Resultado D 33498 33498 14609 28255 0 []
+Resultado N 35753 26388 11589 17956 0 []
+Reproducido q434_436_1650_1900.npz
+Recortes 0 544 33499
+min 0.00047546279266507004 31 69 7.72413
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1210 35751
+min 5.33807644656771e-05 41 162 7.72413
+Menor masa relativa 5.33807644656771e-05 diferencia con 771 partición nueva
+Resultado D 33499 33499 13439 26968 0 []
+Resultado N 35751 26433 13574 17951 0 []
+Reproducido q434_436_1900_2200.npz
+Recortes 0 544 33457
+min 0.00047546279266507004 31 69 7.75462
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1204 35569
+min 5.1861390822782784e-05 77 91 7.75462
+Menor masa relativa 5.1861390822782784e-05 diferencia con 771 partición nueva
+Resultado D 33457 33457 15108 27413 0 []
+Resultado N 35569 26314 11219 17967 0 []
+Reproducido q434_436_2200_2500.npz
+13 verificados normal
+>>> ronda776 releer.py penta 1
+Recortes 0 544 33491
+min 0.00047546279266507004 31 69 7.571
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1232 35997
+min 5.781108121620594e-05 86 67 7.571
+Menor masa relativa 5.781108121620594e-05 diferencia con 771 partición nueva
+Resultado D 33491 33491 6942 5027 0 []
+Resultado N 35997 26423 7100 11018 0 []
+Reproducido p436_438_0_250_14_11.npz
+Recortes 0 544 33491
+min 0.00047546279266507004 31 69 7.56683
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1232 35997
+min 5.2545711019257176e-05 65 121 7.56683
+Menor masa relativa 5.2545711019257176e-05 diferencia con 771 partición nueva
+Resultado D 33491 33491 6313 5181 0 []
+Resultado N 35997 26431 4480 4480 0 []
+Reproducido p436_438_250_500_14_11.npz
+Recortes 0 544 33510
+min 0.00047546279266507004 31 69 7.57292
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1232 35968
+min 5.390877810558316e-05 33 176 7.57292
+Menor masa relativa 5.390877810558316e-05 diferencia con 771 partición nueva
+Resultado D 33510 33510 6067 5132 0 []
+Resultado N 35968 26419 7012 6167 0 []
+Reproducido p436_438_500_750_14_11.npz
+Recortes 0 544 33510
+min 0.00047546279266507004 31 69 7.57936
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1230 35967
+min 5.407613398125239e-05 36 171 7.62681
+Menor masa relativa 5.407613398125239e-05 diferencia con 771 partición nueva
+Resultado D 33510 33510 6448 4749 0 []
+Resultado N 35967 26437 6282 9057 0 []
+Reproducido p436_438_750_1000_13_10.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.69031
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1212 35752
+min 5.200636738569314e-05 64 119 7.83337
+Menor masa relativa 5.200636738569314e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 6133 4878 0 []
+Resultado N 35752 26397 6255 5600 0 []
+Reproducido p436_440_1950_2200_11_9.npz
+Recortes 0 544 33491
+min 0.00047546279266507004 31 69 7.53717
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1236 35999
+min 5.1155256473730024e-05 103 25 7.54726
+Menor masa relativa 5.1155256473730024e-05 diferencia con 771 partición nueva
+Resultado D 33491 33491 6057 8602 0 []
+Resultado N 35999 26389 6335 4948 0 []
+Reproducido p438_440_0_125_14_11.npz
+6 verificados penta
+>>> ronda776 releer.py adapt 1
+Recortes 0 544 33510
+min 0.00047546279266507004 31 69 7.57936
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1226 35895
+min 5.511510397609336e-05 32 175 7.66935
+Menor masa relativa 5.511510397609336e-05 diferencia con 771 partición nueva
+Resultado D 33510 33510 9863 5616 0 []
+Resultado N 35895 26408 6328 8149 0 []
+Reproducido a436_438_1000_1300_18_14.npz
+Recortes 0 544 33518
+min 0.00047546279266507004 31 69 7.61844
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1222 35893
+min 5.180245488624767e-05 69 110 7.71233
+Menor masa relativa 5.180245488624767e-05 diferencia con 771 partición nueva
+Resultado D 33518 33518 6212 4982 0 []
+Resultado N 35893 26428 6179 9075 0 []
+Reproducido a436_438_1300_1600_12_9.npz
+Recortes 0 544 33506
+min 0.00047546279266507004 31 69 7.62681
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1220 35756
+min 5.407613398125239e-05 36 171 7.62681
+Menor masa relativa 5.407613398125239e-05 diferencia con 771 partición nueva
+Resultado D 33506 33506 6568 5229 0 []
+Resultado N 35756 26330 6210 5405 0 []
+Reproducido a436_440_1575_1750_15_12.npz
+Recortes 0 544 33506
+min 0.00047546279266507004 31 69 7.62681
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1220 35756
+min 5.407613398125239e-05 36 171 7.62681
+Menor masa relativa 5.407613398125239e-05 diferencia con 771 partición nueva
+Resultado D 33506 33506 6229 4911 0 []
+Resultado N 35756 26366 6428 10244 0 []
+Reproducido a436_440_1750_1950_14_11.npz
+Recortes 0 544 33491
+min 0.00047546279266507004 31 69 7.53717
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1236 35999
+min 5.1155256473730024e-05 103 25 7.54726
+Menor masa relativa 5.1155256473730024e-05 diferencia con 771 partición nueva
+Resultado D 33491 33491 7707 5008 0 []
+Resultado N 35999 26398 6620 10965 0 []
+Reproducido a438_440_125_250_17_13.npz
+Recortes 0 544 33491
+min 0.00047546279266507004 31 69 7.53717
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1234 35998
+min 5.771363094696996e-05 15 193 7.53717
+Menor masa relativa 5.771363094696996e-05 diferencia con 771 partición nueva
+Resultado D 33491 33491 6360 4928 0 []
+Resultado N 35998 26400 6484 8544 0 []
+Reproducido a438_440_250_375_17_13.npz
+Recortes 0 544 33491
+min 0.00047546279266507004 31 69 7.53717
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1234 35998
+min 5.382365217583787e-05 52 147 7.57124
+Menor masa relativa 5.382365217583787e-05 diferencia con 771 partición nueva
+Resultado D 33491 33491 6799 4961 0 []
+Resultado N 35998 26404 6189 6820 0 []
+Reproducido a438_440_375_500_17_13.npz
+Recortes 0 544 33510
+min 0.00047546279266507004 31 69 7.53717
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1234 35969
+min 5.771363094696996e-05 15 193 7.53717
+Menor masa relativa 5.771363094696996e-05 diferencia con 771 partición nueva
+Resultado D 33510 33510 6319 4864 0 []
+Resultado N 35969 26382 6453 8450 0 []
+Reproducido a438_440_500_625_17_13.npz
+Recortes 0 544 33510
+min 0.00047546279266507004 31 69 7.53717
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1234 35969
+min 5.771363094696996e-05 15 193 7.53717
+Menor masa relativa 5.771363094696996e-05 diferencia con 771 partición nueva
+Resultado D 33510 33510 6099 5543 0 []
+Resultado N 35969 26385 6368 8773 0 []
+Reproducido a438_440_625_750_16_12.npz
+Recortes 0 544 33510
+min 0.00047546279266507004 31 69 7.54726
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1234 35969
+min 5.1155256473730024e-05 103 25 7.54726
+Menor masa relativa 5.1155256473730024e-05 diferencia con 771 partición nueva
+Resultado D 33510 33510 6363 5142 0 []
+Resultado N 35969 26397 6445 7355 0 []
+Reproducido a438_440_750_900_16_12.npz
+Recortes 0 544 33527
+min 0.00047546279266507004 31 69 7.54726
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1232 35968
+min 5.1155256473730024e-05 103 25 7.54726
+Menor masa relativa 5.1155256473730024e-05 diferencia con 771 partición nueva
+Resultado D 33527 33527 6604 5538 0 []
+Resultado N 35968 26410 6420 10363 0 []
+Reproducido a438_440_900_1050_16_12.npz
+Recortes 0 544 33510
+min 0.00047546279266507004 31 69 7.56151
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1230 35897
+min 5.314596313062868e-05 51 149 7.56151
+Menor masa relativa 5.314596313062868e-05 diferencia con 771 partición nueva
+Resultado D 33510 33510 10976 5945 0 []
+Resultado N 35897 26359 6204 9739 0 []
+Reproducido a438_440_1050_1225_16_12.npz
+Recortes 0 544 33510
+min 0.00047546279266507004 31 69 7.57292
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1230 35897
+min 5.390877810558316e-05 33 176 7.57292
+Menor masa relativa 5.390877810558316e-05 diferencia con 771 partición nueva
+Resultado D 33510 33510 12258 5179 0 []
+Resultado N 35897 26376 6474 10936 0 []
+Reproducido a438_440_1225_1400_16_12.npz
+Recortes 0 544 33518
+min 0.00047546279266507004 31 69 7.57936
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1226 35895
+min 5.293642384481333e-05 46 155 7.69031
+Menor masa relativa 5.293642384481333e-05 diferencia con 771 partición nueva
+Resultado D 33518 33518 10221 7311 0 []
+Resultado N 35895 26400 6289 10889 0 []
+Reproducido a438_440_1400_1575_15_12.npz
+14 verificados adapt
+>>> ronda776 releer.py lpenta 1
+Recortes 0 544 33459
+min 0.00047546279266507004 31 69 7.72413
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1210 35572
+min 5.33807644656771e-05 41 162 7.72413
+Menor masa relativa 5.33807644656771e-05 diferencia con 771 partición nueva
+Tramo 0.0436 0.0438 1.0 16.22
+Tramo 0.0438 0.044 1.0045871559633028 24.98
+Diferencias de medias 0 8.000000000013552e-05
+Diferencias de medias 1 8.000000000009388e-05
+Resultado D 33459 33459 7127 5250 0 []
+Resultado N 35572 26278 6299 9713 0 []
+Resultado D 33459 33459 7269 6829 0 []
+Resultado N 35572 26278 6590 9602 0 []
+Reproducido c436_440_2200_2500_10_8_2.npz
+1 verificados lpenta
+>>> ronda776 dominio.py
+[[420, 440, [[0, 10000]]]] global 0.522 avance 0.7256191950464397 %
+normal 13 piezas/activas [[435498, 435498], [466599, 343900]] márgenes [[7491, 26968], [7411, 10410]]
+penta 6 piezas/activas [[201000, 201000], [215680, 158496]] márgenes [[6057, 4749], [4480, 4480]]
+adapt 14 piezas/activas [[469108, 469108], [502859, 369443]] márgenes [[6099, 4864], [6179, 5405]]
+lpenta 1 piezas/activas [[66918, 66918], [71144, 52556]] márgenes [[7127, 5250], [6299, 9602]]
+total 34 piezas/activas [[1172524, 1172524], [1256282, 924395]] márgenes [[6057, 4749], [4480, 4480]]
+Cobertura y controles correctos.
+Verificación de 776 terminada.
+
+real	10m53.085s
+user	8m56.686s
+sys	0m12.955s
+
+real	10m54.090s
+user	8m56.707s
+sys	0m13.376s

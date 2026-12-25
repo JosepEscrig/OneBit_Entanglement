@@ -1,0 +1,17 @@
+Check: eq
+Group: disks-index
+Exit code: 0
+
+763 cajas 11 celdas por copia 21120000 mínimo D 356757082
+764 cajas 15 celdas por copia 37320000 mínimo D 144995341603
+765 cajas 23 celdas por copia 73200000 mínimo D 470461786
+766 cajas 23 celdas por copia 73200000 mínimo D 1107613211
+767 cajas 25 celdas por copia 71280000 mínimo D 792491025
+768 cajas 50 celdas por copia 148710000 mínimo D 85511600
+768 cajas del plan 50 cobertura completa de Z para E=qH/Q
+769 cajas del plan 30 cobertura completa de Z para E=qH/Q
+770 cajas del plan 43 cobertura completa de Z para E=qH/Q
+
+real	0m0.543s
+user	0m0.165s
+sys	0m0.080s

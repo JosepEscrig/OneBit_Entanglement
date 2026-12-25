@@ -1,0 +1,12 @@
+Check: polos
+Group: controls
+Exit code: 0
+
+q en millonésimas 180000 polo 732 [1, 71256, 230, 11, 0, 0, 0, 0, 0, 0] caja adyacente 732 [0, 71256, 76, 34, 16678912, 16687104, 524288, 589824, -1572864, -1540096]
+q hasta 180030 y alturas desde 1-2^-17 cubiertas por 6 cajas aceptadas y recalculadas de 816
+q en millonésimas 187300 polo 732 [1, 71256, 214, 10, 0, 0, 0, 0, 0, 0] caja adyacente 732 [0, 71256, 77, 34, 16695296, 16703488, 13107200, 13172736, -2031616, -1998848]
+q hasta 187330 y alturas desde 1-2^-17 cubiertas por 6 cajas aceptadas y recalculadas de 816
+
+real	0m16.674s
+user	0m6.875s
+sys	0m0.419s

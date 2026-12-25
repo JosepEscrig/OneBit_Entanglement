@@ -1,0 +1,73 @@
+Check: radial-3
+Group: radial-3
+Exit code: 0
+
+bands 1 15 3.3
+bands 3 50 4.1
+bands 5 83 5.0
+bands 7 113 5.7
+bands 9 140 6.4
+bands 11 165 7.3
+bands 13 189 8.0
+bands 15 213 8.7
+bands 17 237 9.3
+bands 19 261 10.0
+bands 21 285 10.8
+bands 23 309 11.3
+bands 25 333 12.0
+bands 27 363 12.8
+bands 29 393 13.8
+bands 31 424 14.7
+bands 33 477 16.7
+bands 35 533 18.8
+bands 37 592 21.0
+bands 39 666 24.0
+bands 41 745 27.4
+bands 43 827 30.6
+bands 45 909 33.8
+bands 47 993 37.7
+bands 49 1077 41.4
+bands 51 1162 45.0
+bands 53 1248 49.0
+bands 55 1339 53.3
+bands 57 1435 58.1
+bands 59 1531 63.3
+bands 61 1627 68.0
+bands 63 1723 72.6
+bands 65 1819 76.8
+bands 67 1915 81.8
+bands 69 2011 86.8
+bands 71 2107 91.8
+bands 73 2203 97.1
+bands 75 2295 101.9
+bands 77 2387 106.6
+bands 79 2477 111.2
+bands 81 2568 115.9
+bands 83 2663 120.8
+bands 85 2759 126.1
+bands 87 2855 131.3
+bands 89 2951 136.8
+bands 91 3047 142.1
+bands 93 3143 147.6
+bands 95 3239 153.4
+bands 97 3335 159.1
+bands 99 3431 164.5
+bands 101 3527 169.9
+bands 103 3623 175.7
+bands 105 3719 181.5
+bands 107 3815 187.4
+bands 109 3911 192.7
+bands 111 4007 197.4
+bands 113 4103 203.5
+bands 115 4199 208.8
+bands 117 4295 214.8
+bands 119 4391 221.2
+bands 121 4488 227.7
+bands 123 4589 234.2
+bands 125 4697 241.3
+bands 127 4813 249.3
+COMPLETE finish
+
+real	4m20.760s
+user	2m42.233s
+sys	1m15.374s

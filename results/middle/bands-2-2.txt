@@ -1,0 +1,1168 @@
+Check: bands-2-2
+Group: bands-2
+Exit code: 0
+
+1511 huellas válidas
+>>> r774 verificar.py
+1158 huellas de la entrega 774 correctas
+>>> r773 verificar.py
+991 huellas correctas de 773
+>>> r772 verificar.py
+632 huellas correctas
+>>> r771 verificar.py
+Huellas correctas SHA256SUMS 523
+Huellas verificadas 406
+770 verificada en los registros. Cajas, celdas por copia, pasos, (mínimo entero D, caja, pasos) 43 179850000 984 (463249203142, 27, 16)
+769 revisada. Cajas, celdas por copia, pasos, mínimo entero y caja 30 97116000 520 (163838953, 29)
+Ejecutando python -Bu r769/verificar.py --solo-integridad
+Archivos comprobados 292
+Cobertura y registro 30 cajas, celdas por copia, pasos, mínimo entero D 97116000 512 160403475
+Comprobando r768/verificar.py
+Archivos comprobados 220
+Cobertura y registro 50 cajas, celdas por copia, pasos, mínimo entero D 148710000 986 85511600
+Comprobando r767/verificar.py
+Archivos comprobados 167
+Registro de las 25 franjas presente, mínimo entero en D 792491025
+q, oferta y demanda sin normalizar, déficit inferior 0.039999999999999994 0.8967907170033668 0.9032118578798561 0.006421140876489346
+q, oferta y demanda sin normalizar, déficit inferior 0.044 0.8959697887037035 0.9009941857006833 0.005024396996979858
+q, cuota, saldo con o sin armónicos 0.039999999999999994 0.6829384915089106 -0.007000273971626682
+q, cuota, saldo con o sin armónicos 0.044 0.6753483761376305 -0.005571893466549371
+V superior, V inferior, W superior con V libre 0.025536036275435835 0.037794713874374115 0.05370956547904001
+q, beta, máximo de saldo sin normalizar .040 .18064 -1.3467554494663088e-06
+q, beta, máximo de saldo sin normalizar .044 .17531 -5.261238887039324e-07
+m, e superior, argumento, fin del recargo 2.835460457243179 1.8980136487325412 0.5136309771539121 4.232116857544606
+m, e superior, argumento, fin del recargo 5.0 3.077683537175253 0.8562461242411299 2.4
+Cajas de poda, cajas con ambas alturas hasta .19, cotas globales de altura y áreas sobre 336000
+333 143 [0.22933333 0.22533333] [65883 66141]
+Caja de inicio del próximo cálculo (430, 440, 0, 500, 225, 200, 33210, 35381)
+q x 10000 400 405 primer Z pendiente sobre 10000 4250
+q x 10000 405 410 primer Z pendiente sobre 10000 4500
+q x 10000 410 415 primer Z pendiente sobre 10000 5000
+q x 10000 415 420 primer Z pendiente sobre 10000 5500
+q x 10000 420 425 primer Z pendiente sobre 10000 5750
+q x 10000 425 430 primer Z pendiente sobre 10000 6500
+q x 10000 430 435 primer Z pendiente sobre 10000 6833
+q x 10000 435 440 primer Z pendiente sobre 10000 7000
+Registros de áreas y cobertura correctos. No certifican el interior residual.
+>>> r771 comprobar_division.py
+Suplemento uniforme para los productos de centros 5770174995 5.770174995e-07
+Piezas D, N y cruces 33482 35999 1205318518
+D 33482 mínimo en cuotas positivas 7.96121696371892e-05 nulos 0
+N 35999 mínimo en cuotas positivas 1.1954099690627946e-05 nulos 10443
+Celda N 111,1. Pago medio superior discreto 0.016827946796322383
+Comprobación entera correcta para los pesos, puntos y precios auxiliares.
+final.npz D 33482 activas, desviación entera de referencia 0
+final.npz N 25801 activas, desviación entera de referencia 0
+cfinal.npz D 33482 activas, desviación entera de referencia 0
+cfinal.npz N 25803 activas, desviación entera de referencia 0
+Partición y dimensiones de las 20 bandas correctas.
+>>> r772 constantes.py
+92 soportes contenidos en el ecuatorial
+Inclusión verificada b400_405_0_250
+Inclusión verificada b405_410_0_250
+Inclusión verificada b410_420_0_500
+Inclusión verificada b420_430_0_500
+Inclusión verificada b430_440_0_500
+Cotas racionales e intervalos correctos
+>>> r773 cotas.py
+Controles de escala, perfiles, grados y reservas correctos.
+14 13 D y N 0.6915784370869702 0.7934920479479304 cargos 0.6685714285714285 0.7753846153846153
+6 6 D y N 0.7363027342405473 0.7226481031936456 cargos 0.71 0.71
+>>> r773 cobertura.py
+{"ronda": 773, "paquete_772": "64b7f58829c8935f37489d68aa6690a5e1db0eb1924f8efbb74c73f5df139f04", "global_antes_y_despues": [[0.5, 0.52], [0.563044, 1]], "pendiente_abierto": [0.52, 0.563044], "porcentaje_cerrado": 0, "regiones_p_Z": [[0.52, 0.521, 0.0, 0.6], [0.521, 0.5216, 0.0, 0.05], [0.521995, 0.522, 0.0, 0.004]], "polos_heredados": [0.52, 0.522], "mascaras_antes": {"completas": 2, "incluidas": 2, "fuera": 0}, "mascaras_ahora": {"completas": 88, "incluidas": 61, "fuera": 27}, "regiones_de_772": 20, "pruebas_nuevas": {"fija": {"cajas": 20, "D_adicionales": 0, "D": {"piezas": 669640, "activas": 669640, "margen_minimo": 51355}, "N": {"piezas": 719495, "activas": 533158, "margen_minimo": 128181}}, "movil": {"cajas": 65, "D_adicionales": 44, "D": {"piezas": 2176330, "activas": 2176330, "margen_minimo": 13632}, "N": {"piezas": 2337810, "activas": 1753612, "margen_minimo": 20287}}, "alta": {"cajas": 32, "D_adicionales": 12, "D": {"piezas": 1071424, "activas": 1071424, "margen_minimo": 54371}, "N": {"piezas": 1149426, "activas": 899951, "margen_minimo": 49198}}}, "exteriores": 39, "margen_exterior_minimo": 946663, "pares_residuales_max": 1071799876, "area_pZ": 0.00063002}
+Verificación finalizada correctamente.
+>>> r774 contacto.py
+retención 1.5239532168891923
+retención 1.863651781247699
+Cota D, pendiente, cuña 0.6392224565907895 0.7079698457080573 0.6384956329107174
+Holgura N 0.003500451777171825 (0.03, np.float64(0.782))
+>>> r774 cotas774.py
+.025 arcos 0.10945553011146511
+.055 arcos 0.11303051579430987
+.093 arcos 0.12470953989634988
+Carga polar ampliada 0.7214693919842571
+>>> r774 banda.py
+14 13 D y N 0.6899404180120184 0.7904475536070699 cargos 0.6704285714285714 0.7775384615384615
+>>> r774 union.py
+a6000_6333_400_410sol [[31399, 31399, 2936949, 94473, 0], [31559, 24550, 64845, 88012, 0]]
+a6333_6667_400_410sol [[30732, 30732, 2659371, 94473, 0], [31245, 24481, 68079, 86950, 0]]
+a6667_6833_400_410sol [[30534, 30534, 2718758, 94478, 0], [30967, 24367, 59011, 89354, 0]]
+a6833_7000_400_410sol [[30515, 30515, 2574406, 94479, 0], [30856, 24387, 68096, 88079, 0]]
+a7000_7167_400_410sol [[30512, 30512, 2376084, 94481, 0], [30785, 24463, 64386, 85730, 0]]
+a7167_7333_400_410sol [[30512, 30512, 2084427, 94481, 0], [30727, 24551, 60527, 85043, 0]]
+a7333_7500_400_410sol [[30512, 30512, 1666745, 94481, 0], [30702, 24680, 58919, 85311, 0]]
+a7500_7667_400_410sol [[30512, 30512, 1241126, 94484, 0], [30695, 24845, 72844, 86973, 0]]
+a7667_7833_400_410sol [[30512, 30512, 822897, 94483, 0], [30687, 25011, 60420, 83403, 0]]
+a7833_8000_400_410sol [[30512, 30512, 498270, 94484, 0], [30680, 25187, 60121, 83421, 0]]
+a8000_8125_400_410sol [[30512, 30512, 774401, 89602, 0], [30673, 25342, 67528, 83735, 0]]
+a8125_8250_400_410sol [[30512, 30512, 533805, 94486, 0], [30667, 25489, 57341, 81962, 0]]
+a8250_8375_400_410sol [[30512, 30512, 277865, 94487, 0], [30661, 25641, 61172, 81183, 0]]
+a8375_8500_400_410sol [[30512, 30512, 116953, 87010, 0], [30658, 25813, 60472, 81372, 0]]
+a8500_8563_400_410sol [[30512, 30512, 398248, 94486, 0], [30681, 25935, 62467, 83752, 0]]
+a8563_8625_400_410sol [[30512, 30512, 162772, 88822, 0], [30678, 26020, 50779, 78407, 0]]
+a8625_8661_400_410sol [[30512, 30512, 222464, 89757, 0], [30750, 26147, 60537, 79675, 0]]
+a6000_6333_410_420sol [[31399, 31399, 3110459, 85578, 0], [31566, 24393, 58702, 89962, 0]]
+a6333_6667_410_420sol [[30732, 30732, 2781774, 94475, 0], [31253, 24327, 72170, 89622, 0]]
+a6667_6833_410_420sol [[30534, 30534, 2857170, 94477, 0], [30973, 24206, 67285, 89257, 0]]
+a6833_7000_410_420sol [[30515, 30515, 2716268, 94478, 0], [30863, 24243, 64800, 88891, 0]]
+a7000_7167_410_420sol [[30512, 30512, 2532435, 94480, 0], [30791, 24316, 73536, 88965, 0]]
+a7167_7333_410_420sol [[30512, 30512, 2117926, 94480, 0], [30733, 24412, 63894, 84732, 0]]
+a7333_7500_410_420sol [[30512, 30512, 1674221, 94481, 0], [30708, 24544, 56600, 86796, 0]]
+a7500_7667_410_420sol [[30512, 30512, 1242563, 94481, 0], [30701, 24710, 61050, 88315, 0]]
+a7667_7833_410_420sol [[30512, 30512, 866140, 94483, 0], [30693, 24883, 64664, 86419, 0]]
+a7833_8000_410_420sol [[30512, 30512, 729434, 94482, 0], [30685, 25069, 61675, 84581, 0]]
+a8000_8125_410_420sol [[30512, 30512, 172474, 94485, 0], [30679, 25222, 58343, 83654, 0]]
+a8125_8250_410_420sol [[30512, 30512, 605913, 89493, 0], [30673, 25373, 66894, 85140, 0]]
+a8250_8375_410_420sol [[30512, 30512, 323795, 89304, 0], [30665, 25531, 59370, 78670, 0]]
+a8375_8500_410_420sol [[30512, 30512, 239236, 89448, 0], [30663, 25704, 59223, 82682, 0]]
+a8500_8563_410_420sol [[30512, 30512, 532908, 83609, 0], [30686, 25836, 58756, 82919, 0]]
+a8563_8625_410_420sol [[30512, 30512, 262467, 91728, 0], [30682, 25919, 61477, 83176, 0]]
+a8625_8661_410_420sol [[30512, 30512, 366953, 94487, 0], [30755, 26053, 60452, 79194, 0]]
+q1sol [[52416, 52416, 153899, 69486, 0], [52416, 46939, 47989, 63754, 0]]
+q2sol [[67200, 67200, 165004, 54414, 0], [67200, 62626, 35583, 47139, 0]]
+q4sol [[112896, 112896, 549456, 51897, 0], [112896, 107454, 30082, 47501, 0]]
+q5sol [[52416, 52416, 50789, 55070, 0], [52416, 46944, 41267, 55227, 0]]
+q6sol [[80640, 80640, 558878, 61612, 0], [80640, 75173, 34202, 55233, 0]]
+q7sol [[112896, 112896, 419786, 48118, 0], [112896, 107451, 32313, 49662, 0]]
+q0sol [[48384, 48384, 435015, 68229, 0], [48384, 42948, 45600, 67833, 0]]
+Exteriores 39 946663
+Exteriores 14 1000371
+Principal 37 [1272184, 1279952] [[116953, 51897], [30082, 47139]]
+Adicional 3 [245952, 245952] [[50789, 48118], [32313, 49662]]
+Total 41 [1566520, 1574288] [[50789, 48118], [30082, 47139]]
+Pendiente 10511/250000 fracción cerrada 250/10761 porcentaje 2.3232041631818605
+p=.522 fracción polar 0.13410981795838706
+Comprobación 774 terminada
+>>> 775 constantes.py
+Error de interpolación bilineal menor que 1.4996885052028251e-06
+>>> 775 contacto.py
+retención 1.5239532168891923
+retención 1.863651781247699
+Cota D, pendiente, cuña 0.639205203410323 0.7079030375597499 0.6384956329107174
+Holgura N 0.003466298877720698 (0.03, np.float64(0.782))
+>>> 775 positiva.py
+Pico del perfil, cota por intervalos 0.23893639895487193
+Mínimo antes de normalizar, en unidades de ell, y milésimas 0.1134804 (np.int64(0), np.int64(899))
+>>> 775 dominio.py
+420.0 434.0 [[0.0, 10000.0]]
+434.0 436.0 [[0.0, 125.0], [2500.0, 10000.0]]
+436.0 439.0 [[2500.0, 10000.0]]
+439.0 440.0 [[0.0, 50.0], [2500.0, 10000.0]]
+Cobertura hasta cada altura
+0.0 50.0 [[420.0, 436.0], [439.0, 440.0]]
+50.0 125.0 [[420.0, 436.0]]
+125.0 2500.0 [[420.0, 434.0]]
+2500.0 10000.0 [[420.0, 440.0]]
+Final 0.5217 175/10511 1.6649224621824754
+Piezas y activas [[3371286, 3371286], [3497885, 2665445]] márgenes [[6202, 14330], [6513, 16261]]
+>>> calc bash compilar775.sh
+>>> calc bash tabla.sh
+2200
+2180
+2160
+2140
+2120
+2100
+2080
+2060
+2040
+2020
+2000
+1980
+1960
+1940
+1920
+1900
+1880
+1860
+1840
+1820
+1800
+1780
+1760
+>>> ronda775 exterior/certificar.py 1
+Pico del perfil, cota por intervalos 0.23893639895487193
+420_440_5000_5250_2_1 [1009516, 1673235] [6, 0]
+420_440_5250_5500_2_1 [1003901, 1586685] [1, 0]
+420_440_5500_5750_2_1 [1041600, 1459541] [0, 0]
+420_440_5750_6000_2_1 [1026997, 1345187] [0, 0]
+420_440_6000_6167_2_1 [991501, 1287879] [0, 0]
+420_440_6167_6333_2_1 [995360, 1219221] [0, 0]
+420_440_6333_6500_2_1 [996324, 1147772] [0, 0]
+420_440_6500_6667_2_1 [994971, 1094741] [0, 0]
+420_440_6667_6833_2_1 [1019333, 1100429] [0, 0]
+420_440_6833_7000_2_1 [1035447, 1141247] [0, 0]
+420_440_7000_7167_2_1 [990654, 1183436] [0, 0]
+420_440_7167_7333_2_1 [1000127, 1207138] [0, 0]
+420_440_7333_7500_2_1 [1352258, 1239994] [0, 0]
+420_440_7500_7667_2_1 [1638060, 1263718] [0, 0]
+420_440_7667_7833_2_1 [1676767, 1303375] [0, 0]
+420_440_7833_8000_2_1 [1715984, 1351033] [0, 0]
+420_440_8000_8125_2_1 [1799960, 1449349] [0, 0]
+420_440_8125_8250_2_1 [1845486, 1503275] [0, 0]
+420_440_8250_8375_2_1 [1892725, 1558780] [0, 0]
+420_440_8375_8500_2_1 [1949599, 1625475] [0, 0]
+420_440_8500_8580_2_1 [2047069, 1731772] [0, 0]
+420_440_8580_8661_2_1 [2049297, 1033023] [0, 0]
+22 certificados exteriores completos
+>>> ronda775 releer.py clasica 1
+Recortes 0 544 32844
+min 0.00047546279266507004 31 69 9.03683
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1092 33245
+min 5.175002470038385e-05 92 44 9.43032
+Menor masa relativa 5.175002470038385e-05 diferencia con 771 partición nueva
+Resultado D 32844 32844 953292 74337 0 []
+Resultado N 33245 25202 49159 68789 0 []
+Reproducido q420_430_5000_5250.npz
+Recortes 0 544 32723
+min 0.00047546279266507004 31 69 9.2022
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1080 32976
+min 6.120956639042684e-05 59 110 9.2022
+Menor masa relativa 6.120956639042684e-05 diferencia con 771 partición nueva
+Resultado D 32723 32723 3993297 74466 0 []
+Resultado N 32976 25075 61297 68707 0 []
+Reproducido q420_430_5250_5500.npz
+Recortes 0 544 32564
+min 0.00047546279266507004 31 69 9.38349
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1066 32693
+min 5.1883666362873576e-05 73 83 9.38349
+Menor masa relativa 5.1883666362873576e-05 diferencia con 771 partición nueva
+Resultado D 32564 32564 3812491 74472 0 []
+Resultado N 32693 24950 11379 65987 0 []
+Reproducido q420_430_5500_5750.npz
+Recortes 0 544 32307
+min 0.00047546279266507004 31 69 9.58372
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1054 32409
+min 5.158547062222171e-05 98 29 10.08394
+Menor masa relativa 5.158547062222171e-05 diferencia con 771 partición nueva
+Resultado D 32307 32307 3577416 74472 0 []
+Resultado N 32409 24827 53157 68742 0 []
+Reproducido q420_430_5750_6000.npz
+Recortes 0 544 31995
+min 0.00047546279266507004 31 69 9.86718
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1036 32106
+min 5.551468213295811e-05 30 131 10.41102
+Menor masa relativa 5.551468213295811e-05 diferencia con 771 partición nueva
+Resultado D 31995 31995 3189805 74474 0 []
+Resultado N 32106 24744 44301 68798 0 []
+Reproducido q420_430_6000_6333.npz
+Recortes 0 544 31455
+min 0.00047546279266507004 31 69 10.25493
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1012 31712
+min 5.7589827980615047e-05 18 141 10.25493
+Menor masa relativa 5.7589827980615047e-05 diferencia con 771 partición nueva
+Resultado D 31455 31455 2857952 74475 0 []
+Resultado N 31712 24607 51545 68825 0 []
+Reproducido q420_430_6333_6667.npz
+Recortes 0 544 30731
+min 0.00047546279266507004 31 69 10.41102
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1002 31336
+min 5.233636074925683e-05 75 67 11.09001
+Menor masa relativa 5.233636074925683e-05 diferencia con 771 partición nueva
+Resultado D 30731 30731 3588571 74480 0 []
+Resultado N 31336 24396 52083 68120 0 []
+Reproducido q420_430_6667_6833.npz
+Recortes 0 544 30664
+min 0.00047546279266507004 31 69 10.70654
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 988 31162
+min 5.380672916485631e-05 48 103 11.35779
+Menor masa relativa 5.380672916485631e-05 diferencia con 771 partición nueva
+Resultado D 30664 30664 3418637 74480 0 []
+Resultado N 31162 24368 52189 67869 0 []
+Reproducido q420_430_6833_7000.npz
+Recortes 0 544 30551
+min 0.00047546279266507004 31 69 10.95369
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 976 31001
+min 5.175362218808572e-05 87 47 10.95369
+Menor masa relativa 5.175362218808572e-05 diferencia con 771 partición nueva
+Resultado D 30551 30551 2588207 74480 0 []
+Resultado N 31001 24353 52032 68297 0 []
+Reproducido q420_430_7000_7167.npz
+Recortes 0 544 30522
+min 0.00047546279266507004 31 69 11.23241
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 964 30874
+min 5.232141841427116e-05 79 56 11.94812
+Menor masa relativa 5.232141841427116e-05 diferencia con 771 partición nueva
+Resultado D 30522 30522 2373470 74482 0 []
+Resultado N 30874 24388 39987 67114 0 []
+Reproducido q420_430_7167_7333.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 11.50119
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 948 30785
+min 5.245884236970699e-05 62 84 11.50119
+Menor masa relativa 5.245884236970699e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 2323651 74483 0 []
+Resultado N 30785 24467 48729 65312 0 []
+Reproducido q420_430_7333_7500.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 11.87264
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 932 30720
+min 5.745250189428175e-05 20 121 11.87264
+Menor masa relativa 5.745250189428175e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 1857098 74485 0 []
+Resultado N 30720 24573 56012 68573 0 []
+Reproducido q420_430_7500_7667.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 12.23714
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 920 30700
+min 5.3043214515775376e-05 55 82 13.09366
+Menor masa relativa 5.3043214515775376e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 1646472 74486 0 []
+Resultado N 30700 24738 48304 68046 0 []
+Reproducido q420_430_7667_7833.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 12.69459
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 902 30691
+min 5.210387332774227e-05 88 39 12.69459
+Menor masa relativa 5.210387332774227e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 1519785 68280 0 []
+Resultado N 30691 24921 49883 63051 0 []
+Reproducido q420_430_7833_8000.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 13.06931
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 890 30685
+min 5.4959022345971285e-05 72 61 13.06931
+Menor masa relativa 5.4959022345971285e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 636677 74487 0 []
+Resultado N 30685 25079 48743 65840 0 []
+Reproducido q420_430_8000_8125.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 13.47384
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 876 30678
+min 5.234272206668853e-05 86 37 14.44857
+Menor masa relativa 5.234272206668853e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 1188185 68675 0 []
+Resultado N 30678 25232 53116 62242 0 []
+Reproducido q420_430_8125_8250.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 13.89443
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 862 30671
+min 5.303435706170079e-05 68 58 14.9516
+Menor masa relativa 5.303435706170079e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 866400 74488 0 []
+Resultado N 30671 25401 48377 67458 0 []
+Reproducido q420_430_8250_8375.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 14.44271
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 846 30663
+min 5.4521991171244894e-05 41 87 14.44271
+Menor masa relativa 5.4521991171244894e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 923307 74488 0 []
+Resultado N 30663 25565 51064 66872 0 []
+Reproducido q420_430_8375_8500.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 14.73679
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 838 30659
+min 5.254848589214151e-05 85 35 15.83434
+Menor masa relativa 5.254848589214151e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 421069 74490 0 []
+Resultado N 30659 25682 7838 64092 0 []
+Reproducido q420_430_8500_8563.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 14.964
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 832 30715
+min 5.218567112535048e-05 102 14 14.964
+Menor masa relativa 5.218567112535048e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 846105 57626 0 []
+Resultado N 30715 25834 46437 62191 0 []
+Reproducido q420_430_8563_8625.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 15.22449
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 826 30712
+min 5.314276840712566e-05 67 54 16.37653
+Menor masa relativa 5.314276840712566e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 859754 54079 0 []
+Resultado N 30712 25891 48295 58781 0 []
+Reproducido q420_430_8625_8661.npz
+Recortes 0 544 32844
+min 0.00047546279266507004 31 69 8.81909
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1108 33253
+min 5.2062784139587955e-05 69 92 9.22863
+Menor masa relativa 5.2062784139587955e-05 diferencia con 771 partición nueva
+Resultado D 32844 32844 1134181 84361 0 []
+Resultado N 33253 25051 22138 76094 0 []
+Reproducido q430_440_5000_5250.npz
+Recortes 0 544 32723
+min 0.00047546279266507004 31 69 8.97786
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1096 32984
+min 5.2837166737943936e-05 54 121 8.97786
+Menor masa relativa 5.2837166737943936e-05 diferencia con 771 partición nueva
+Resultado D 32723 32723 776710 74421 0 []
+Resultado N 32984 24907 49751 68662 0 []
+Reproducido q430_440_5250_5500.npz
+Recortes 0 544 32564
+min 0.00047546279266507004 31 69 9.15439
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1082 32701
+min 5.20240373981295e-05 80 71 9.15439
+Menor masa relativa 5.20240373981295e-05 diferencia con 771 partición nueva
+Resultado D 32564 32564 705969 74458 0 []
+Resultado N 32701 24776 44538 68808 0 []
+Reproducido q430_440_5500_5750.npz
+Recortes 0 544 32307
+min 0.00047546279266507004 31 69 9.31406
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1070 32417
+min 5.2327340007427306e-05 68 93 9.31406
+Menor masa relativa 5.2327340007427306e-05 diferencia con 771 partición nueva
+Resultado D 32307 32307 3740243 74472 0 []
+Resultado N 32417 24666 62714 63697 0 []
+Reproducido q430_440_5750_6000.npz
+Recortes 0 544 31995
+min 0.00047546279266507004 31 69 9.64557
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1048 32112
+min 5.279859046681114e-05 65 90 10.18785
+Menor masa relativa 5.279859046681114e-05 diferencia con 771 partición nueva
+Resultado D 31995 31995 2277073 74470 0 []
+Resultado N 32112 24584 51158 68736 0 []
+Reproducido q430_440_6000_6333.npz
+Recortes 0 544 31455
+min 0.00047546279266507004 31 69 10.00819
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1026 31719
+min 5.611831365789788e-05 27 131 10.5978
+Menor masa relativa 5.611831365789788e-05 diferencia con 771 partición nueva
+Resultado D 31455 31455 3033201 74474 0 []
+Resultado N 31719 24456 59051 68766 0 []
+Reproducido q430_440_6333_6667.npz
+Recortes 0 544 30731
+min 0.00047546279266507004 31 69 10.22092
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1014 31342
+min 5.466889219406098e-05 83 58 10.22092
+Menor masa relativa 5.466889219406098e-05 diferencia con 771 partición nueva
+Resultado D 30731 30731 3741456 74479 0 []
+Resultado N 31342 24240 51598 68653 0 []
+Reproducido q430_440_6667_6833.npz
+Recortes 0 544 30664
+min 0.00047546279266507004 31 69 10.41102
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1002 31169
+min 5.233636074925683e-05 75 67 11.09001
+Menor masa relativa 5.233636074925683e-05 diferencia con 771 partición nueva
+Resultado D 30664 30664 3590337 74479 0 []
+Resultado N 31169 24216 55398 67968 0 []
+Reproducido q430_440_6833_7000.npz
+Recortes 0 544 30551
+min 0.00047546279266507004 31 69 10.68907
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 988 31007
+min 5.191828014261354e-05 90 40 11.37998
+Menor masa relativa 5.191828014261354e-05 diferencia con 771 partición nueva
+Resultado D 30551 30551 3195591 74481 0 []
+Resultado N 31007 24208 49880 68580 0 []
+Reproducido q430_440_7000_7167.npz
+Recortes 0 544 30522
+min 0.00047546279266507004 31 69 10.96191
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 976 30880
+min 5.28851349092319e-05 101 17 11.65726
+Menor masa relativa 5.28851349092319e-05 diferencia con 771 partición nueva
+Resultado D 30522 30522 2516925 74482 0 []
+Resultado N 30880 24242 49845 61669 0 []
+Reproducido q430_440_7167_7333.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 11.24248
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 962 30792
+min 5.232141841427116e-05 79 56 11.94812
+Menor masa relativa 5.232141841427116e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 2259114 74482 0 []
+Resultado N 30792 24328 41717 59775 0 []
+Reproducido q430_440_7333_7500.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 11.58978
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 944 30726
+min 5.1912059070267544e-05 89 41 11.58978
+Menor masa relativa 5.1912059070267544e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 2044839 74484 0 []
+Resultado N 30726 24440 57250 66052 0 []
+Reproducido q430_440_7500_7667.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 11.94812
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 930 30705
+min 5.232141841427116e-05 79 56 11.94812
+Menor masa relativa 5.232141841427116e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 1896820 74485 0 []
+Resultado N 30705 24606 52086 65221 0 []
+Reproducido q430_440_7667_7833.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 12.3701
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 912 30696
+min 5.2330795116378725e-05 73 63 12.3701
+Menor masa relativa 5.2330795116378725e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 1587923 74484 0 []
+Resultado N 30696 24795 50626 65592 0 []
+Reproducido q430_440_7833_8000.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 12.71461
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 900 30690
+min 5.191310592894455e-05 98 23 12.71461
+Menor masa relativa 5.191310592894455e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 772312 74487 0 []
+Resultado N 30690 24958 47726 60962 0 []
+Reproducido q430_440_8000_8125.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 13.09366
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 886 30683
+min 5.3043214515775376e-05 55 82 13.09366
+Menor masa relativa 5.3043214515775376e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 1394665 74488 0 []
+Resultado N 30683 25116 49640 68282 0 []
+Reproducido q430_440_8125_8250.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 13.57673
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 872 30676
+min 5.2202012984136186e-05 93 27 14.62066
+Menor masa relativa 5.2202012984136186e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 1060342 67503 0 []
+Resultado N 30676 25280 44132 63831 0 []
+Reproducido q430_440_8250_8375.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 14.09223
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 856 30668
+min 5.23195111041675e-05 96 22 15.16205
+Menor masa relativa 5.23195111041675e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 1072243 74488 0 []
+Resultado N 30668 25453 49701 62882 0 []
+Reproducido q430_440_8375_8500.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 14.38066
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 848 30664
+min 5.640869451424476e-05 50 72 15.49568
+Menor masa relativa 5.640869451424476e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 522802 74490 0 []
+Resultado N 30664 25568 53237 65227 0 []
+Reproducido q430_440_8500_8563.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 14.66561
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 842 30720
+min 5.2329790649800344e-05 100 16 15.69128
+Menor masa relativa 5.2329790649800344e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 1081458 63797 0 []
+Resultado N 30720 25722 55918 37487 0 []
+Reproducido q430_440_8563_8625.npz
+Recortes 0 544 30512
+min 0.00047546279266507004 31 69 14.85009
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 834 30716
+min 5.243382671728268e-05 86 36 14.85009
+Menor masa relativa 5.243382671728268e-05 diferencia con 771 partición nueva
+Resultado D 30512 30512 850859 66442 0 []
+Resultado N 30716 25795 61373 79728 0 []
+Reproducido q430_440_8625_8661.npz
+42 verificados clasica
+>>> ronda775 releer.py normal 1
+Recortes 0 544 33394
+min 0.00047546279266507004 31 69 7.86067
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1200 35400
+min 5.567441827446607e-05 27 174 7.95541
+Menor masa relativa 5.567441827446607e-05 diferencia con 771 partición nueva
+Resultado D 33394 33394 44985 64284 0 []
+Resultado N 35400 26223 60284 63692 0 []
+Reproducido q420_425_1000_1250.npz
+Recortes 0 544 33392
+min 0.00047546279266507004 31 69 7.86067
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1204 35474
+min 6.221743456107186e-05 35 165 7.86067
+Menor masa relativa 6.221743456107186e-05 diferencia con 771 partición nueva
+Resultado D 33392 33392 14427 55688 0 []
+Resultado N 35474 26249 56991 36317 0 []
+Reproducido q420_425_500_750.npz
+Recortes 0 544 33392
+min 0.00047546279266507004 31 69 7.86067
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1200 35472
+min 5.344236675533174e-05 55 135 7.933
+Menor masa relativa 5.344236675533174e-05 diferencia con 771 partición nueva
+Resultado D 33392 33392 46901 64227 0 []
+Resultado N 35472 26263 57981 63642 0 []
+Reproducido q420_425_750_1000.npz
+Recortes 0 544 33394
+min 0.00047546279266507004 31 69 7.86067
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1200 35400
+min 5.567441827446607e-05 27 174 7.95541
+Menor masa relativa 5.567441827446607e-05 diferencia con 771 partición nueva
+Resultado D 33394 33394 25875 59950 0 []
+Resultado N 35400 26198 67934 62897 0 []
+Reproducido q420_426_1000_1250.npz
+Recortes 0 544 33394
+min 0.00047546279266507004 31 69 7.86067
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1198 35399
+min 5.120905972691461e-05 104 21 7.99045
+Menor masa relativa 5.120905972691461e-05 diferencia con 771 partición nueva
+Resultado D 33394 33394 89404 60805 0 []
+Resultado N 35399 26229 56974 62902 0 []
+Reproducido q420_426_1250_1500.npz
+Recortes 0 544 33383
+min 0.00047546279266507004 31 69 7.933
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1192 35269
+min 5.179807723118207e-05 77 88 8.01992
+Menor masa relativa 5.179807723118207e-05 diferencia con 771 partición nueva
+Resultado D 33383 33383 32282 60910 0 []
+Resultado N 35269 26145 48104 59767 0 []
+Reproducido q420_426_1500_1800.npz
+Recortes 0 544 33383
+min 0.00047546279266507004 31 69 7.95541
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1188 35267
+min 5.2823958107674774e-05 86 66 8.09522
+Menor masa relativa 5.2823958107674774e-05 diferencia con 771 partición nueva
+Resultado D 33383 33383 56556 49326 0 []
+Resultado N 35267 26195 57451 62912 0 []
+Reproducido q420_426_1800_2100.npz
+Recortes 0 544 33355
+min 0.00047546279266507004 31 69 8.01992
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1180 35089
+min 5.179807723118207e-05 77 88 8.01992
+Menor masa relativa 5.179807723118207e-05 diferencia con 771 partición nueva
+Resultado D 33355 33355 57540 51515 0 []
+Resultado N 35089 26108 55687 63655 0 []
+Reproducido q420_426_2100_2450.npz
+Recortes 0 544 33362
+min 0.00047546279266507004 31 69 8.09522
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1172 35085
+min 5.2823958107674774e-05 86 66 8.09522
+Menor masa relativa 5.2823958107674774e-05 diferencia con 771 partición nueva
+Resultado D 33362 33362 76094 21076 0 []
+Resultado N 35085 26162 39937 60345 0 []
+Reproducido q420_426_2450_2850.npz
+Recortes 0 544 33309
+min 0.00047546279266507004 31 69 8.20309
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1164 34861
+min 5.316351347890743e-05 40 154 8.20309
+Menor masa relativa 5.316351347890743e-05 diferencia con 771 partición nueva
+Resultado D 33309 33309 366100 21707 0 []
+Resultado N 34861 26065 42542 61046 0 []
+Reproducido q420_426_2850_3300.npz
+Recortes 0 544 33072
+min 0.00047546279266507004 31 69 8.31904
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1152 34348
+min 5.246412861528839e-05 66 105 8.568
+Menor masa relativa 5.246412861528839e-05 diferencia con 771 partición nueva
+Resultado D 33072 33072 73597 59081 0 []
+Resultado N 34348 25705 48254 61595 0 []
+Reproducido q420_426_3300_3750.npz
+Recortes 0 544 32977
+min 0.00047546279266507004 31 69 8.49306
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1136 33985
+min 5.134363610069039e-05 99 32 8.49306
+Menor masa relativa 5.134363610069039e-05 diferencia con 771 partición nueva
+Resultado D 32977 32977 1856780 54761 0 []
+Resultado N 33985 25516 46444 61604 0 []
+Reproducido q420_426_3750_4200.npz
+Recortes 0 544 32917
+min 0.00047546279266507004 31 69 8.69307
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1118 33784
+min 5.3048877913367326e-05 56 117 9.03683
+Menor masa relativa 5.3048877913367326e-05 diferencia con 771 partición nueva
+Resultado D 32917 32917 1368034 64459 0 []
+Resultado N 33784 25519 6513 59587 0 []
+Reproducido q420_426_4200_4650.npz
+Recortes 0 544 32764
+min 0.00047546279266507004 31 69 8.88686
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1104 33356
+min 5.203213302604713e-05 81 71 8.88686
+Menor masa relativa 5.203213302604713e-05 diferencia con 771 partición nueva
+Resultado D 32764 32764 4780497 60775 0 []
+Resultado N 33356 25267 45014 61658 0 []
+Reproducido q420_426_4650_5000.npz
+Recortes 0 544 33392
+min 0.00047546279266507004 31 69 7.75462
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1210 35477
+min 5.1861390822782784e-05 77 91 7.75462
+Menor masa relativa 5.1861390822782784e-05 diferencia con 771 partición nueva
+Resultado D 33392 33392 29903 61866 0 []
+Resultado N 35477 26130 56397 62847 0 []
+Reproducido q425_426_500_750.npz
+Recortes 0 544 33392
+min 0.00047546279266507004 31 69 7.78165
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1208 35476
+min 5.282302302433467e-05 63 121 7.83779
+Menor masa relativa 5.282302302433467e-05 diferencia con 771 partición nueva
+Resultado D 33392 33392 26533 64016 0 []
+Resultado N 35476 26146 58497 62905 0 []
+Reproducido q425_426_750_1000.npz
+Recortes 0 544 33394
+min 0.00047546279266507004 31 69 7.75462
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1208 35404
+min 5.1861390822782784e-05 77 91 7.75462
+Menor masa relativa 5.1861390822782784e-05 diferencia con 771 partición nueva
+Resultado D 33394 33394 34264 53275 0 []
+Resultado N 35404 26101 33990 53882 0 []
+Reproducido q426_430_1000_1250.npz
+Recortes 0 544 33394
+min 0.00047546279266507004 31 69 7.79191
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1206 35403
+min 5.303169477146667e-05 46 153 7.79191
+Menor masa relativa 5.303169477146667e-05 diferencia con 771 partición nueva
+Resultado D 33394 33394 47303 53606 0 []
+Resultado N 35403 26133 55559 53883 0 []
+Reproducido q426_430_1250_1500.npz
+Recortes 0 544 33383
+min 0.00047546279266507004 31 69 7.81794
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1202 35274
+min 5.204915496673877e-05 77 89 7.9295
+Menor masa relativa 5.204915496673877e-05 diferencia con 771 partición nueva
+Resultado D 33383 33383 36669 54061 0 []
+Resultado N 35274 26036 49678 53626 0 []
+Reproducido q426_430_1500_1750.npz
+Recortes 0 544 33383
+min 0.00047546279266507004 31 69 7.83779
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1200 35273
+min 5.282302302433467e-05 63 121 7.83779
+Menor masa relativa 5.282302302433467e-05 diferencia con 771 partición nueva
+Resultado D 33383 33383 31373 40042 0 []
+Resultado N 35273 26077 48866 53516 0 []
+Reproducido q426_430_1750_2000.npz
+Recortes 0 544 33355
+min 0.00047546279266507004 31 69 7.86067
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1196 35097
+min 5.179807723118207e-05 77 88 8.01992
+Menor masa relativa 5.179807723118207e-05 diferencia con 771 partición nueva
+Resultado D 33355 33355 39762 41692 0 []
+Resultado N 35097 25945 36336 53146 0 []
+Reproducido q426_430_2000_2300.npz
+Recortes 0 544 33362
+min 0.00047546279266507004 31 69 7.93787
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1188 35093
+min 5.2823958107674774e-05 86 66 8.09522
+Menor masa relativa 5.2823958107674774e-05 diferencia con 771 partición nueva
+Resultado D 33362 33362 50315 52812 0 []
+Resultado N 35093 26005 49386 53196 0 []
+Reproducido q426_430_2300_2600.npz
+Recortes 0 544 33309
+min 0.00047546279266507004 31 69 7.99045
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1182 34870
+min 5.120905972691461e-05 104 21 7.99045
+Menor masa relativa 5.120905972691461e-05 diferencia con 771 partición nueva
+Resultado D 33309 33309 51221 52783 0 []
+Resultado N 34870 25889 39501 53195 0 []
+Reproducido q426_430_2600_3000.npz
+Recortes 0 544 33104
+min 0.00047546279266507004 31 69 8.13448
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1170 34507
+min 5.346708643095747e-05 49 138 8.36586
+Menor masa relativa 5.346708643095747e-05 diferencia con 771 partición nueva
+Resultado D 33104 33104 5191295 54175 0 []
+Resultado N 34507 25680 46246 53195 0 []
+Reproducido q426_430_3000_3500.npz
+Recortes 0 544 33028
+min 0.00047546279266507004 31 69 8.29782
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1152 34171
+min 5.1520212435344965e-05 92 50 8.29782
+Menor masa relativa 5.1520212435344965e-05 diferencia con 771 partición nueva
+Resultado D 33028 33028 46057 54357 0 []
+Resultado N 34171 25530 19842 53037 0 []
+Reproducido q426_430_3500_4000.npz
+Recortes 0 544 33392
+min 0.00047546279266507004 31 69 7.75342
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1210 35477
+min 5.384333100330903e-05 49 148 7.79562
+Menor masa relativa 5.384333100330903e-05 diferencia con 771 partición nueva
+Resultado D 33392 33392 47565 52399 0 []
+Resultado N 35477 26130 58661 53845 0 []
+Reproducido q426_430_500_750.npz
+Recortes 0 544 33392
+min 0.00047546279266507004 31 69 7.75462
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1210 35477
+min 5.1861390822782784e-05 77 91 7.75462
+Menor masa relativa 5.1861390822782784e-05 diferencia con 771 partición nueva
+Resultado D 33392 33392 19359 51818 0 []
+Resultado N 35477 26148 30951 53443 0 []
+Reproducido q426_430_750_1000.npz
+Recortes 0 544 33026
+min 0.00047546279266507004 31 69 8.38044
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1144 34199
+min 5.2968816850550984e-05 55 123 8.71295
+Menor masa relativa 5.2968816850550984e-05 diferencia con 771 partición nueva
+Resultado D 33026 33026 611618 47673 0 []
+Resultado N 34199 25639 57249 61654 0 []
+Reproducido q426_440_4000_4250.npz
+Recortes 0 544 32957
+min 0.00047546279266507004 31 69 8.49306
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1136 33976
+min 5.134363610069039e-05 99 32 8.49306
+Menor masa relativa 5.134363610069039e-05 diferencia con 771 partición nueva
+Resultado D 32957 32957 140151 14330 0 []
+Resultado N 33976 25528 10439 59667 0 []
+Reproducido q426_440_4250_4500.npz
+Recortes 0 544 32888
+min 0.00047546279266507004 31 69 8.62622
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1124 33745
+min 5.2837166737943936e-05 54 121 8.97786
+Menor masa relativa 5.2837166737943936e-05 diferencia con 771 partición nueva
+Resultado D 32888 32888 112246 15451 0 []
+Resultado N 33745 25415 48401 61606 0 []
+Reproducido q426_440_4500_4750.npz
+Recortes 0 544 32788
+min 0.00047546279266507004 31 69 8.72363
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1114 33499
+min 5.1457735378361455e-05 87 59 8.72363
+Menor masa relativa 5.1457735378361455e-05 diferencia con 771 partición nueva
+Resultado D 32788 32788 3381707 16288 0 []
+Resultado N 33499 25294 11904 61233 0 []
+Reproducido q426_440_4750_5000.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.69031
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1216 35890
+min 5.1861390822782784e-05 77 91 7.75462
+Menor masa relativa 5.1861390822782784e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 33079 52805 0 []
+Resultado N 35890 26499 49638 53876 0 []
+Reproducido q430_432_1000_1250.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.71233
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1212 35888
+min 5.180245488624767e-05 69 110 7.71233
+Menor masa relativa 5.180245488624767e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 24267 52945 0 []
+Resultado N 35888 26526 39178 53804 0 []
+Reproducido q430_432_1250_1500.npz
+Recortes 0 544 33498
+min 0.00047546279266507004 31 69 7.72413
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1210 35751
+min 5.282302302433467e-05 63 121 7.83779
+Menor masa relativa 5.282302302433467e-05 diferencia con 771 partición nueva
+Resultado D 33498 33498 12693 48163 0 []
+Resultado N 35751 26431 39910 53851 0 []
+Reproducido q430_432_1500_1750.npz
+Recortes 0 544 33498
+min 0.00047546279266507004 31 69 7.75462
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1208 35750
+min 5.1861390822782784e-05 77 91 7.75462
+Menor masa relativa 5.1861390822782784e-05 diferencia con 771 partición nueva
+Resultado D 33498 33498 49931 45517 0 []
+Resultado N 35750 26474 50448 52765 0 []
+Reproducido q430_432_1750_2000.npz
+Recortes 0 544 33457
+min 0.00047546279266507004 31 69 7.80713
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1202 35568
+min 5.279372214604272e-05 54 139 7.80713
+Menor masa relativa 5.279372214604272e-05 diferencia con 771 partición nueva
+Resultado D 33457 33457 29857 54121 0 []
+Resultado N 35568 26333 48440 53190 0 []
+Reproducido q430_432_2000_2300.npz
+Recortes 0 544 33465
+min 0.00047546279266507004 31 69 7.86067
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1196 35565
+min 5.179807723118207e-05 77 88 8.01992
+Menor masa relativa 5.179807723118207e-05 diferencia con 771 partición nueva
+Resultado D 33465 33465 17946 54376 0 []
+Resultado N 35565 26396 48776 53154 0 []
+Reproducido q430_432_2300_2600.npz
+Recortes 0 544 33419
+min 0.00047546279266507004 31 69 7.94098
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1188 35320
+min 5.1362247084174776e-05 96 42 7.94098
+Menor masa relativa 5.1362247084174776e-05 diferencia con 771 partición nueva
+Resultado D 33419 33419 26668 43872 0 []
+Resultado N 35320 26256 49622 53170 0 []
+Reproducido q430_432_2600_3000.npz
+Recortes 0 544 33348
+min 0.00047546279266507004 31 69 8.01992
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1176 35031
+min 5.179807723118207e-05 77 88 8.01992
+Menor masa relativa 5.179807723118207e-05 diferencia con 771 partición nueva
+Resultado D 33348 33348 5932795 43551 0 []
+Resultado N 35031 26127 50296 52976 0 []
+Reproducido q430_432_3000_3500.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.67504
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1218 35961
+min 5.180245488624767e-05 69 110 7.71233
+Menor masa relativa 5.180245488624767e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 25874 51808 0 []
+Resultado N 35961 26521 50211 53819 0 []
+Reproducido q430_432_500_750.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.68914
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1218 35961
+min 5.33807644656771e-05 41 162 7.72413
+Menor masa relativa 5.33807644656771e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 46984 53609 0 []
+Resultado N 35961 26542 54445 53889 0 []
+Reproducido q430_432_750_1000.npz
+Recortes 0 544 33348
+min 0.00047546279266507004 31 69 7.99045
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1182 35034
+min 5.120905972691461e-05 104 21 7.99045
+Menor masa relativa 5.120905972691461e-05 diferencia con 771 partición nueva
+Resultado D 33348 33348 19906 34125 0 []
+Resultado N 35034 26052 46818 53117 0 []
+Reproducido q430_435_3000_3250.npz
+Recortes 0 544 33348
+min 0.00047546279266507004 31 69 8.07338
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1174 35030
+min 5.5057185800696936e-05 23 175 8.07338
+Menor masa relativa 5.5057185800696936e-05 diferencia con 771 partición nueva
+Resultado D 33348 33348 11840 36479 0 []
+Resultado N 35030 26142 7695 23878 0 []
+Reproducido q430_440_3250_3500.npz
+Recortes 0 544 33278
+min 0.00047546279266507004 31 69 8.14459
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1166 34676
+min 5.386878318230753e-05 85 68 8.14459
+Menor masa relativa 5.386878318230753e-05 diferencia con 771 partición nueva
+Resultado D 33278 33278 20000 37245 0 []
+Resultado N 34676 25880 16939 23959 0 []
+Reproducido q430_440_3500_3750.npz
+Recortes 0 544 33278
+min 0.00047546279266507004 31 69 8.22001
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1158 34672
+min 5.158917438294344e-05 86 65 8.22001
+Menor masa relativa 5.158917438294344e-05 diferencia con 771 partición nueva
+Resultado D 33278 33278 9793 34502 0 []
+Resultado N 34672 25968 7584 23954 0 []
+Reproducido q430_440_3750_4000.npz
+Recortes 0 544 33489
+min 0.00047546279266507004 31 69 7.62681
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1228 35995
+min 5.407613398125239e-05 36 171 7.62681
+Menor masa relativa 5.407613398125239e-05 diferencia con 771 partición nueva
+Resultado D 33489 33489 19315 42440 0 []
+Resultado N 35995 26508 48640 44215 0 []
+Reproducido q432_434_0_250.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.6654
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1220 35892
+min 5.33206131837461e-05 51 147 7.6654
+Menor masa relativa 5.33206131837461e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 16228 27636 0 []
+Resultado N 35892 26469 13161 16555 0 []
+Reproducido q432_434_1000_1250.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.67504
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1216 35890
+min 5.1861390822782784e-05 77 91 7.75462
+Menor masa relativa 5.1861390822782784e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 11304 42084 0 []
+Resultado N 35890 26492 19107 43495 0 []
+Reproducido q432_434_1250_1500.npz
+Recortes 0 544 33498
+min 0.00047546279266507004 31 69 7.70812
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1212 35752
+min 5.566812913866543e-05 29 175 7.81794
+Menor masa relativa 5.566812913866543e-05 diferencia con 771 partición nueva
+Resultado D 33498 33498 6202 42976 0 []
+Resultado N 35752 26390 41825 44020 0 []
+Reproducido q432_434_1500_1750.npz
+Recortes 0 544 33498
+min 0.00047546279266507004 31 69 7.72413
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1210 35751
+min 5.33807644656771e-05 41 162 7.72413
+Menor masa relativa 5.33807644656771e-05 diferencia con 771 partición nueva
+Resultado D 33498 33498 25126 42829 0 []
+Resultado N 35751 26418 41252 43758 0 []
+Reproducido q432_434_1750_2000.npz
+Recortes 0 544 33457
+min 0.00047546279266507004 31 69 7.75462
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1204 35569
+min 5.1861390822782784e-05 77 91 7.75462
+Menor masa relativa 5.1861390822782784e-05 diferencia con 771 partición nueva
+Resultado D 33457 33457 25193 44211 0 []
+Resultado N 35569 26296 35289 43759 0 []
+Reproducido q432_434_2000_2250.npz
+Recortes 0 544 33457
+min 0.00047546279266507004 31 69 7.80713
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1202 35568
+min 5.279372214604272e-05 54 139 7.80713
+Menor masa relativa 5.279372214604272e-05 diferencia con 771 partición nueva
+Resultado D 33457 33457 37193 37892 0 []
+Resultado N 35568 26347 33550 43784 0 []
+Reproducido q432_434_2250_2500.npz
+Recortes 0 544 33489
+min 0.00047546279266507004 31 69 7.62681
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1226 35994
+min 5.33206131837461e-05 51 147 7.6654
+Menor masa relativa 5.33206131837461e-05 diferencia con 771 partición nueva
+Resultado D 33489 33489 10803 28295 0 []
+Resultado N 35994 26525 9409 17880 0 []
+Reproducido q432_434_250_500.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.62681
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1224 35964
+min 5.3916500782265547e-05 48 152 7.67504
+Menor masa relativa 5.3916500782265547e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 15326 28167 0 []
+Resultado N 35964 26515 10148 16493 0 []
+Reproducido q432_434_500_750.npz
+Recortes 0 544 33507
+min 0.00047546279266507004 31 69 7.62681
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1222 35963
+min 5.407613398125239e-05 36 171 7.62681
+Menor masa relativa 5.407613398125239e-05 diferencia con 771 partición nueva
+Resultado D 33507 33507 21480 42190 0 []
+Resultado N 35963 26518 40581 44239 0 []
+Reproducido q432_434_750_1000.npz
+Recortes 0 544 33419
+min 0.00047546279266507004 31 69 7.83779
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1196 35324
+min 5.179807723118207e-05 77 88 8.01992
+Menor masa relativa 5.179807723118207e-05 diferencia con 771 partición nueva
+Resultado D 33419 33419 42419 53936 0 []
+Resultado N 35324 26153 47551 53195 0 []
+Reproducido q432_436_2500_2750.npz
+Recortes 0 544 33419
+min 0.00047546279266507004 31 69 7.86067
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1192 35322
+min 5.190008049564718e-05 77 87 8.11241
+Menor masa relativa 5.190008049564718e-05 diferencia con 771 partición nueva
+Resultado D 33419 33419 31213 51042 0 []
+Resultado N 35322 26222 47121 52316 0 []
+Reproducido q432_436_2750_3000.npz
+Recortes 0 544 33489
+min 0.00047546279266507004 31 69 7.61679
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1228 35995
+min 5.2344091743579394e-05 66 118 7.61919
+Menor masa relativa 5.2344091743579394e-05 diferencia con 771 partición nueva
+Resultado D 33489 33489 12911 28496 0 []
+Resultado N 35995 26477 13469 16261 0 []
+Reproducido q434_436_0_125.npz
+Recortes 0 544 33348
+min 0.00047546279266507004 31 69 7.9157
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1190 35038
+min 5.49375595432072e-05 33 164 8.13448
+Menor masa relativa 5.49375595432072e-05 diferencia con 771 partición nueva
+Resultado D 33348 33348 83691 36825 0 []
+Resultado N 35038 25962 35132 53577 0 []
+Reproducido q435_440_3000_3250.npz
+Recortes 0 544 33419
+min 0.00047546279266507004 31 69 7.78165
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1204 35328
+min 5.567441827446607e-05 27 174 7.95541
+Menor masa relativa 5.567441827446607e-05 diferencia con 771 partición nueva
+Resultado D 33419 33419 15305 51900 0 []
+Resultado N 35328 26090 33187 42997 0 []
+Reproducido q436_440_2500_2750.npz
+Recortes 0 544 33419
+min 0.00047546279266507004 31 69 7.83779
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1196 35324
+min 5.179807723118207e-05 77 88 8.01992
+Menor masa relativa 5.179807723118207e-05 diferencia con 771 partición nueva
+Resultado D 33419 33419 99671 43141 0 []
+Resultado N 35324 26148 42946 53535 0 []
+Reproducido q436_440_2750_3000.npz
+Recortes 0 544 33489
+min 0.00047546279266507004 31 69 7.53102
+Menor masa relativa 0.00047546279266507004 diferencia con 771 partición nueva
+Recortes 1 1236 35999
+min 5.1548864154548587e-05 95 47 7.53102
+Menor masa relativa 5.1548864154548587e-05 diferencia con 771 partición nueva
+Resultado D 33489 33489 11082 29774 0 []
+Resultado N 35999 26398 11383 17501 0 []
+Reproducido q439_440_0_50.npz
+62 verificados normal
+>>> ronda775 dominio.py
+420.0 434.0 [[0.0, 10000.0]]
+434.0 436.0 [[0.0, 125.0], [2500.0, 10000.0]]
+436.0 439.0 [[2500.0, 10000.0]]
+439.0 440.0 [[0.0, 50.0], [2500.0, 10000.0]]
+Cobertura hasta cada altura
+0.0 50.0 [[420.0, 436.0], [439.0, 440.0]]
+50.0 125.0 [[420.0, 436.0]]
+125.0 2500.0 [[420.0, 434.0]]
+2500.0 10000.0 [[420.0, 440.0]]
+Final 0.5217 175/10511 1.6649224621824754
+Piezas y activas [[3371286, 3371286], [3497885, 2665445]] márgenes [[6202, 14330], [6513, 16261]]
+Verificación de 775 terminada.
+
+real	18m11.901s
+user	13m12.500s
+sys	0m22.103s
+
+real	18m12.803s
+user	13m12.525s
+sys	0m22.482s

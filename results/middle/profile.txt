@@ -1,0 +1,12 @@
+Check: profile
+Group: controls
+Exit code: 0
+
+u_b462 piso 1-r,1-h, zeta mínima y máxima, piso y tamaño de K 0.00014216692586832555 0.028999993325528377 0.9002955353116541 1.0576745856073724 0.010639303536064003 4.738322718198773
+u_b462 12 50625 controles de interacción verificados por bolas
+u_b462 16 88209 controles de interacción verificados por bolas
+u_b462 24 194481 controles de interacción verificados por bolas
+
+real	0m6.474s
+user	0m2.730s
+sys	0m0.118s

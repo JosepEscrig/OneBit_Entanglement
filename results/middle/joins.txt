@@ -1,0 +1,15 @@
+Check: joins
+Group: disks-index
+Exit code: 0
+
+Selector verificado en 3151 productos de puntos e intervalos abiertos, incluidas todas las fronteras.
+p .500 W1 W2 V O η λ Q 47/5000 187/10000 19/1000 9529/10000 0 243/250 7/250
+p .514 W1 W2 V O η λ Q 47/5000 187/10000 19/1000 9529/10000 0 243/250 7/250
+p .520 W1 W2 V O η λ Q 7/400 197/5000 42103/1630000 29903/32600 1024/29903 957/1000 11/250
+p .521 W1 W2 V O η λ Q 7/400 197/5000 41103/1630000 29923/32600 5376/149615 957/1000 11/250
+p .522 W1 W2 V O η λ Q 7/400 197/5000 40103/1630000 29943/32600 5632/149715 957/1000 11/250
+Vetos adicionales en productos de caras e interiores 169
+
+real	0m0.691s
+user	0m0.275s
+sys	0m0.030s

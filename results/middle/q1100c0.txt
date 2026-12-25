@@ -1,0 +1,10 @@
+Check: q1100c0
+Group: central-index
+Exit code: 0
+
+ventana C1600 1100 1600 unión completa, actas, nodos y pasadas 304 5932 33134
+Sólo lectura y unión de las actas.
+
+real	0m1.070s
+user	0m0.402s
+sys	0m0.069s

@@ -1,0 +1,38 @@
+{
+  "status": "COMPLETE_TREE_AND_RATIONAL_TAYLOR_AUDIT_PASS",
+  "target_q": [
+    "6/25",
+    "57/200"
+  ],
+  "target_p": [
+    "31/50",
+    "257/400"
+  ],
+  "records": 16854,
+  "counts": {
+    "SPLIT": 8018,
+    "PASS": 8019,
+    "REFINE": 817
+  },
+  "accepted_leaves": 8019,
+  "unresolved_nodes": 0,
+  "minimum_reported_lower_bound_exact": "8399509588346655/4951760157141521099596496896",
+  "minimum_reported_lower_bound_float": 1.6962674527425819e-12,
+  "minimum_exact_reassembled_lower_bound": "35230096664441177684521/20769187434139310514121985316880384",
+  "accepted_volume_exact": "1621295865853381/36028797018963968",
+  "root_volume_exact": "1621295865853381/36028797018963968",
+  "quadrature_counts": {
+    "512": 6280,
+    "1024": 1062,
+    "2048": 113,
+    "4096": 564
+  },
+  "hashes": {
+    "root": "5adc4ced42c5574f41d02ae6b58d5489c649bd204fabe0171afe55c0eaa13eff",
+    "tree": "73e494e1f689ef3e9ef7aafe3ff45f0c58ea5b1b25eb9356236426d5300e55fd",
+    "auditor": "3cfe4256c4d3ae1535753d45fbeeb06479cab05f783198a701f0e487271ccd5a",
+    "probe_source": "9965bae4b9fb1e0a20d69eee625a67e7bb95d4d8955d826bbfd4345b5c508da2",
+    "probe_binary": "25f9f6a1f8f9d1edb3c049125b7f252d64f9d774406ac390c22613cfb6f3cc85"
+  },
+  "scope": "Exact tree coverage and rational assembly of printed interval data; not an independent derivation of the analytic quadrature bounds."
+}

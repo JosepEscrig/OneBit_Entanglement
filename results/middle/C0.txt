@@ -1,0 +1,9 @@
+Check: C0
+Group: central-index
+Exit code: 0
+
+u_b462 C q [460,462]/10000 y θ [0,π/2], actas, nodos y pasadas 383 11662 58598
+
+real	0m0.345s
+user	0m0.135s
+sys	0m0.016s

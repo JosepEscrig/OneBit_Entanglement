@@ -1,0 +1,21 @@
+Check: mallas
+Group: controls
+Exit code: 0
+
+Perfil 1 t0 0.17026081490000003 signo 0.006851824436132784 pico 0.9510670142601565 activacion (np.float64(0.0033667878559776893), np.float64(0.0033673517428693114))
+Motor D
+ventana m,w 583377829/600000000 17488493/18750000 9+9 marginales y 243 coeficientes iguales
+Guardas Q=.16. Cotas de 1-r, h, 1-h 0.0017490947980835045 0.03477900534775086 0.01542619297032347
+tau > 0.149016 K menor que 3.294731441611682
+Perfil 1, intervalos P y estructura de la tabla de precios 0.0033667878559776893 0.0033673517428693114 (18, 200000, 7)
+Argumentos en polo, oblicua y ecuador. B, q y punteros de K y perfil correctos.
+ventana D m = 12 n,f = 144 192 controles por bolas 50625
+Argumentos en polo, oblicua y ecuador. B, q y punteros de K y perfil correctos.
+ventana D m = 16 n,f = 224 288 controles por bolas 88209
+Argumentos en polo, oblicua y ecuador. B, q y punteros de K y perfil correctos.
+ventana D m = 16 n,f = 480 384 controles por bolas 88209
+Suma de controles en D 227043
+
+real	0m23.666s
+user	0m8.598s
+sys	0m0.295s

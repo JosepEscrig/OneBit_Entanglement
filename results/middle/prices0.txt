@@ -1,0 +1,29 @@
+Check: prices0
+Group: central-index
+Exit code: 0
+
+Masa angular > 0,025. Proyección y resto cuadrático correctos
+Barridos 7500000 sin pasada de cierre. Verificadas las dos reservas
+Dos casquetes físicos de radio 2 microrradianes, sin barridos
+Radio físico reforzado de 200 microrradianes, sin barridos
+q=0.16 Q=0.16 etiquetas 7+43 error 1.11e-14 moneda en u=.127 y nudo 3 0.8029304 0.0187715
+q=0.18 Q=0.16 etiquetas 7+43 error 1.11e-15 moneda en u=.127 y nudo 3 0.7972493 0.0185684
+q=0.18 Q=0.18 etiquetas 7+23 error 4.44e-16 moneda en u=.127 y nudo 3 0.7612909 0.0025281
+q=0.214 Q=0.18 etiquetas 7+23 error 3.33e-16 moneda en u=.127 y nudo 3 0.7404085 0.0032124
+q=0.238 Q=0.198 etiquetas 7+23 error 3.33e-16 moneda en u=.127 y nudo 3 0.7283774 0.0000000
+q=0.18733333 Q=0.16 etiquetas 7+43 error 1.44e-15 moneda en u=.127 y nudo 3 0.7952278 0.0187168
+q=0.2 Q=0.1695 etiquetas 7+43 error 2.27e-15 moneda en u=.127 y nudo 3 0.7716614 0.0122398
+q=0.2312865 Q=0.19296488 etiquetas 7+23 error 7.22e-16 moneda en u=.127 y nudo 3 0.7247965 0.0000000
+Segunda reserva
+q=0.16 Q=0.16 etiquetas 7+43 error 2.78e-16 moneda en u=.127 y nudo 3 0.8033061 0.0178380
+q=0.18 Q=0.16 etiquetas 7+43 error 1.05e-15 moneda en u=.127 y nudo 3 0.7976232 0.0175846
+q=0.18 Q=0.18 etiquetas 7+23 error 4.41e-15 moneda en u=.127 y nudo 3 0.7612599 0.0018508
+q=0.214 Q=0.18 etiquetas 7+23 error 3.89e-16 moneda en u=.127 y nudo 3 0.7402705 0.0024928
+q=0.238 Q=0.198 etiquetas 7+23 error 7.72e-16 moneda en u=.127 y nudo 3 0.7285393 0.0000000
+q=0.18733333 Q=0.16 etiquetas 7+43 error 5e-16 moneda en u=.127 y nudo 3 0.7956020 0.0177104
+q=0.2 Q=0.1695 etiquetas 7+43 error 3.33e-16 moneda en u=.127 y nudo 3 0.7718834 0.0113413
+q=0.2312865 Q=0.19296488 etiquetas 7+23 error 2.22e-16 moneda en u=.127 y nudo 3 0.7250388 0.0000000
+
+real	0m1.245s
+user	0m0.504s
+sys	0m0.051s

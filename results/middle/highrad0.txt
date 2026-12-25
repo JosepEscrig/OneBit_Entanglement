@@ -1,0 +1,9 @@
+Check: highrad0
+Group: central-index
+Exit code: 0
+
+actas 4943
+
+real	0m9.128s
+user	0m3.724s
+sys	0m0.299s

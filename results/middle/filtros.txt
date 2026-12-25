@@ -1,0 +1,46 @@
+Check: filtros
+Group: controls
+Exit code: 0
+
+Familia continua W>=.05676, q<=.03507 3.67528436688437e-06
+763 q mínimo -0.0004 techo λ 0.02880658436213992 techo radio < 0.031870376
+764 q mínimo 0.020568125 techo λ 0.030927835051546393 techo radio < 0.033161126
+766 q mínimo 0.02891995 techo λ 0.03412616339193381 techo radio < 0.03429648
+767 q mínimo 0.0333577375 techo λ 0.03626943005181347 techo radio < 0.037439058
+768 q mínimo 0.034472603125 techo λ 0.03842159916926272 techo radio < 0.038521042
+769 q mínimo 0.03783445625 techo λ 0.04058272632674298 techo radio < 0.039299587
+770 q mínimo 0.03880990625 techo λ 0.04058272632674298 techo radio < 0.040309913
+Borde 774 0.03537 exceso bruto mínimo 2.818417557163007e-06
+Oblicuo 774 0.03603 exceso bruto mínimo 4.64671394159288e-06
+774 q mínimo 0.03603 techo λ 0.04493207941483804 techo radio < 0.04441328
+Borde K8 0.03703 exceso bruto mínimo 1.7662054851322219e-06
+Oblicuo K8 0.03771 exceso bruto mínimo 6.4755253295069915e-06
+K8 q mínimo 0.03771 techo λ 0.045041279130525656 techo radio < 0.045196447
+K16 q mínimo 0.0388 techo λ 0.04602510460251046 techo radio < 0.050204097
+K16-954 q mínimo 0.0435 techo λ 0.04821802935010482 techo radio < 0.050238078
+ley 763 764 766 767 768 769 770 774 776 K8 K16 K16-954
+763 A L L L L L L L L L L L
+764 P A L L L L L L L L L L
+766 P P A L L L L L L L L L
+767 P P P A L L L L L L L L
+768 P P P P A L L L L L L L
+769 P P P P P A R L L L L L
+770 P P P P P P A L L L L L
+774 V V V V T ? ? A A L L L
+K8 V V V V V ? ? ? ? A L L
+K16 C C C C C C ? ? ? ? A L
+K16-954 C C C C C C C C C ? ? A
+u_b462 F F F F F F F F F F F N
+Totales {'A': 12, 'L': 61, 'P': 21, 'R': 1, 'V': 9, 'T': 1, '?': 12, 'C': 15, 'F': 11, 'N': 1}
+Mínimo de bandas enteras bajo estos filtros 7 [['763', '764', '766', '767', '768', '774', 'K16-954'], ['763', '764', '766', '767', '768', 'K8', 'K16-954']]
+Estado de prueba q 0.001 candidatas ['763']
+Estado de prueba q 0.02885 candidatas ['764']
+Estado de prueba q 0.031 candidatas ['766']
+Estado de prueba q 0.0343 candidatas ['767']
+Estado de prueba q 0.0363 candidatas ['768', '774']
+Estado de prueba q 0.0445 candidatas ['K16', 'K16-954', 'K8']
+Mínimo necesario incluso con fronteras libres 6
+
+real	0m0.424s
+user	0m0.136s
+sys	0m0.056s

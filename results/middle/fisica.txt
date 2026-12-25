@@ -1,0 +1,18 @@
+Check: fisica
+Group: controls
+Exit code: 0
+
+Límite necesario q > .0459269758, pisos L,J y pendientes de 812 confirmados
+Perfil 36 peso 355000 t* 2613081/31250000 P entre 0.012036061490418587 0.012037375643399047 pico 0.9144155007705689 signo hasta 0.07898180074295044
+AL(1)+q 0.9144234610938157 saldo absoluto 7.960323246791535e-06 pico 0.9144155007705689
+j 17 piezas 48 masa menor o igual a 0.00048
+j 18 piezas 13 masa menor o igual a 0.00013
+j 19 piezas 5 masa menor o igual a 5e-05
+j 20 piezas 2 masa menor o igual a 2e-05
+j 21 piezas 0 masa menor o igual a 0.0
+Reserva triangular > 0.16302055280830335
+Pisos h,1-h 0.015360687907843335 0.024180001590769704 TV 9.222332109592766e-07
+
+real	0m7.516s
+user	0m2.944s
+sys	0m0.376s

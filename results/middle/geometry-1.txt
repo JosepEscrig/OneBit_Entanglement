@@ -1,0 +1,170 @@
+Check: geometry-1
+Group: disks-1
+Exit code: 0
+
+Integridad 61
+Extensión a 0,515
+geometria764.py
+Escala, anillos, integral, capacidad, normalización 1 [1, 6, 12, 18, 24, 29, 34, 38, 42, 45, 47, 49, 50] 2.5686516472990437 2.60252536380919 0.11573818748577464
+Pares posibles, pérdida máxima de prioridad 298 0.08594533052432937
+Escala, anillos, integral, capacidad, normalización 2 [1, 5, 12, 17, 22, 26, 28, 29] 3.6486962682805397 3.697305408766601 0.10470536240848097
+Colas de medio J 0.00677938148304007 0.000368046202599622 3.8361474148655825e-05
+margenes764.py
+Tasa de casquete y total, partes por diez millones 326641 1157897
+Margen en D para y >= 12 y t >= .14, por unidad de t 0.0050799025905394445
+Signos, proyección y franjas restantes comprobados
+directos764.py
+Frontera por bandas. Altura de inicio, holguras sin saturar 4010 [5.506813497297812e-05, 0.0008379077767543275]
+Frontera por bandas. Altura de inicio, holguras sin saturar 4010 [4.47821405761829e-05, 0.0008379077767543275]
+Cajas directas en masa y diferencia simétrica, margen 12247 0.00010005108051670028
+complementos764.py
+Alturas y mínimo del minorante común 20000 0.001141359
+Cajas en M y semidiferencia simétrica, margen normalizado 1028 0.00018199619667916663
+ecuador764.py
+Pico del perfil, cota por intervalos 0.23893639895487193
+Tasa de casquete y total, partes por diez millones 326641 1157897
+Cotas Z,H, celdas por copia y mínimo D 142 1000 1920000 0.6672904
+Búsqueda 10 -3 4788 6672000
+Reparto válido, pasos, grupos y holguras enteras N y D 12 911233 854223 (0, 429) (538013361028, 0)
+Cotas Z,H, celdas por copia y mínimo D 223 990 1920000 0.6672147
+Búsqueda 10 -5 4764 6784000
+Reparto válido, pasos, grupos y holguras enteras N y D 13 924895 869638 (0, 434) (293481183482, 0)
+Cotas Z,H, celdas por copia y mínimo D 280 975 1920000 0.6671612
+Búsqueda 10 -6 4752 6852000
+Reparto válido, pasos, grupos y holguras enteras N y D 13 941815 885994 (0, 438) (362095670255, 0)
+Cotas Z,H, celdas por copia y mínimo D 328 960 1920000 0.6671161
+Búsqueda 10 -6 4752 6852000
+Reparto válido, pasos, grupos y holguras enteras N y D 13 959939 904387 (0, 440) (448872888334, 0)
+Cotas Z,H, celdas por copia y mínimo D 380 945 1920000 0.6670671
+Búsqueda 10 -7 4752 6880000
+Reparto válido, pasos, grupos y holguras enteras N y D 14 983688 928403 (0, 443) (281152369060, 0)
+Cotas Z,H, celdas por copia y mínimo D 436 925 1920000 0.6670141
+Búsqueda 10 -7 4752 6856000
+Reparto válido, pasos, grupos y holguras enteras N y D 14 1021117 960494 (0, 446) (406569404234, 0)
+Cotas Z,H, celdas por copia y mínimo D 494 900 1920000 0.6669591
+Búsqueda 10 -7 4752 6848000
+Reparto válido, pasos, grupos y holguras enteras N y D 14 1069369 999461 (0, 449) (602038478240, 0)
+Cotas Z,H, celdas por copia y mínimo D 573 870 1920000 0.6668839
+Búsqueda 10 -8 4740 6908000
+Reparto válido, pasos, grupos y holguras enteras N y D 15 1140742 1066200 (0, 452) (552162112519, 0)
+Cotas Z,H, celdas por copia y mínimo D 650 820 1920000 0.6668103
+Búsqueda 10 -8 4740 6920000
+Reparto válido, pasos, grupos y holguras enteras N y D 14 1236910 1167751 (0, 455) (974635180065, 0)
+Cotas Z,H, celdas por copia y mínimo D 777 760 1920000 0.6666881
+Búsqueda 10 -12 4716 7024000
+Reparto válido, pasos, grupos y holguras enteras N y D 16 1497667 1425905 (0, 460) (1331621243672, 0)
+Cotas Z,H, celdas por copia y mínimo D 917 630 1920000 0.6665528
+Búsqueda 10 -15 4680 7176000
+Reparto válido, pasos, grupos y holguras enteras N y D 19 1798726 1743267 (0, 465) (144995341603, 0)
+Cotas Z,H, celdas por copia y mínimo D 954 400 3000000 0.6666509
+Búsqueda 10 -13 5928 6908000
+Reparto válido, pasos, grupos y holguras enteras N y D 14 2817903 2728140 (0, 582) (202994424224, 0)
+Cotas Z,H, celdas por copia y mínimo D 980 300 3000000 0.666626
+Búsqueda 10 -14 5928 6916000
+Reparto válido, pasos, grupos y holguras enteras N y D 15 2822218 2779175 (0, 583) (902400936616, 0)
+Cotas Z,H, celdas por copia y mínimo D 995 200 3000000 0.6666117
+Búsqueda 10 -15 5964 6788000
+Reparto válido, pasos, grupos y holguras enteras N y D 16 2889692 2799307 (0, 584) (204096717691, 0)
+Cotas Z,H, celdas por copia y mínimo D 1000 100 7200000 0.6667876
+Búsqueda 10 -15 7116 6920000
+Reparto válido, pasos, grupos y holguras enteras N y D 15 6875476 6713659 (0, 701) (413857726841, 0)
+Análisis de 0,52
+latitud764.py
+Demanda polar 1.0 1.4500778387843496
+Demanda polar 1.5199999999999998 1.849611825094399
+Demanda polar 1.6099999999999999 1.8656201813851296
+Marca común libre de prioridad hasta .26, W mínimo 0.03196596659926837
+1.52 .870 W bounds 0.007120183512313332 0.030184928009295117 0.03084857269194458 0.04546353057412858
+Pendientes no admisibles, por debajo de 1,61 1.0049218811278902
+1.61 .870 W bounds 0.007120183512313332 0.031742426734257555 0.03181731376892369 0.04783092863607149
+Anillos equiespaciados. Cajas excluidas por pendiente inicial, masa y pendiente con marcos [0, 16, 6]
+Cotas tras integrar la cuota negativa. Dos cortes y máximo W 0.020802136338167167 0.06776452128612312 0.05170234210526316
+Escala, radio medio, centros máximos y peso inferior 1 0.08315819725896907 216 0.01782174325159547
+Escala, radio medio, centros máximos y peso inferior 2 0.13866014350751563 78 0.03515449184729344
+Masa necesaria mayor que 0.052976235098888914
+oferta764.py
+Centros en .52 279 86 pares a revisar 215
+Escala, bandas, retención mínima, cota de peso, disponible 1 1 1.0 0.01377629245362687 .014
+Escala, bandas, retención mínima, cota de peso, disponible 2 40 0.8981994343900941 0.0353079589623085 .0356
+nucleo764.py
+Polinomios de ambas ramas ordinarias verificados con fracciones. Factor mínimo acotado por 0.40701371996887264
+continua764.py
+Pico de la marca continua y valor 0.8767906689849163 1.0085682838470917
+Marca en .515, escala, masa y capacidad 1 2.589690599319729 2.60252
+Marca en .515, escala, masa y capacidad 2 3.6722052483269656 3.69730
+Integrales ponderadas del perfil 0.6919181548124043 0.10526098103600573
+Centros en .52 279 86 pares a revisar 215
+Marca geométrica continua en .52, escala, peso suficiente y peso reservado 1 0.013922830728105304 .014
+Marca geométrica continua en .52, escala, peso suficiente y peso reservado 2 0.03542608944604789 .0356
+Pruebas auxiliares y contraste numérico
+parada764.py
+Exponente, decisiones certificadas en el ejemplo 4 259
+Exponente, decisiones certificadas en el ejemplo 9 320
+Exponente, decisiones certificadas en el ejemplo 14 320
+Exponente, decisiones certificadas en el ejemplo 19 320
+Decisiones con fracciones y subconjunto saturado 1219 465
+radio764.py
+Ley continua, casos de inversión y error máximo de las comparaciones 120 1.554312234475219e-14
+prioridad764.py
+Marginales de los ejes comprobadas en 42 cortes
+Escala, pares con solape y mayor suma en puntos medios 1 661 0.8973471041445871
+Escala, pares con solape y mayor suma en puntos medios 2 213 0.8646682505783796
+Vecinos, casos con doble candidatura contando ambas prioridades y moneda máxima 298 592 0.519752185739601
+Retención, comparación angular independiente 0.9140546694756763 0.9140487499999997
+Pentágono, pruebas y activaciones 12000 2735
+momentos764.py
+Identidad entera, 125 vectores. Nueve comparaciones de filas, error máximo 2.9976021664879227e-15
+160 iteraciones para p=0,515. Diferencia máxima entre potenciales 1.9317880628477724e-14
+simplificar764.py
+Mediana de cinco. Normalización 1 y segundo momento 1/7
+Admisión geométrica, escala, p y diferencia 1 0.6863199799074868 0.0
+Admisión geométrica, escala, p y diferencia 2 0.6318020179027002 1.1102230246251565e-16
+Diferencias de las expresiones de w reescalada y F(0) 2.7844393457598926e-13 2.220446049250313e-16
+arcos764.py
+Arcos frente a círculos de puntos medios, casos y máximo 1296 7.17875325282058e-05
+contraste764.py
+Rampa y transformada hemisférica, máximo 3.1086244689504383e-15
+Inversa y lente en unidades d0, 48 pruebas, máximos [6.12656477e-11 2.02271977e-10]
+Tablas de Born tras cancelaciones, ceros y error máximo 336 272 2.1538326677728037e-14
+Densidad de propuesta, escala, integral y error 1 2.5896905993197263 1.7763568394002505e-15
+Densidad de propuesta, escala, integral y error 2 3.3536120989287332 8.881784197001252e-16
+Localización directa frente a búsqueda exhaustiva, 4000 casos. Paridades verificadas 396
+Ensayos con elegibilidad, centrales y máxima moneda observada 927 283 0.9843182931970498
+moneda764.py
+Cuadratura finita de ejemplo, masa de las cuotas, error de iteración 1.0000764446253876 0.008611665773560703
+Primeras cuatro partidas aproximadas (Alice, bit, Bob) [(1, 1, 1), (-1, 1, -1), (1, 1, 1), (-1, 1, -1)]
+interfaz764.py
+Ejecución de resolución finita .5 [1, 0, 0] 120
+Ejecución de resolución finita .5 [0, 0, 1] 120
+Ejecución de resolución finita .5 [0, 0, -1] 120
+Ejecución de resolución finita .5 [0.2, 0.6, 0.7] 120
+Ejecución de resolución finita .501 [1, 0, 0] 120
+Ejecución de resolución finita .501 [0, 0, 1] 120
+Ejecución de resolución finita .501 [0, 0, -1] 120
+Ejecución de resolución finita .501 [0.2, 0.6, 0.7] 120
+Ejecución de resolución finita .512 [1, 0, 0] 120
+Ejecución de resolución finita .512 [0, 0, 1] 120
+Ejecución de resolución finita .512 [0, 0, -1] 120
+Ejecución de resolución finita .512 [0.2, 0.6, 0.7] 120
+Ejecución de resolución finita .514 [1, 0, 0] 120
+Ejecución de resolución finita .514 [0, 0, 1] 120
+Ejecución de resolución finita .514 [0, 0, -1] 120
+Ejecución de resolución finita .514 [0.2, 0.6, 0.7] 120
+Ejecución de resolución finita .5145 [1, 0, 0] 120
+Ejecución de resolución finita .5145 [0, 0, 1] 120
+Ejecución de resolución finita .5145 [0, 0, -1] 120
+Ejecución de resolución finita .5145 [0.2, 0.6, 0.7] 120
+Ejecución de resolución finita .515 [1, 0, 0] 120
+Ejecución de resolución finita .515 [0, 0, 1] 120
+Ejecución de resolución finita .515 [0, 0, -1] 120
+Ejecución de resolución finita .515 [0.2, 0.6, 0.7] 120
+Objetivo fuera del intervalo de uso La ronda 764 cubre el intervalo de 0,50 a 0,515
+Controles terminados
+
+real	6m35.630s
+user	5m41.399s
+sys	0m15.982s
+
+real	6m35.658s
+user	5m41.411s
+sys	0m15.995s

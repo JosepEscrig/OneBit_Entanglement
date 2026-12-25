@@ -1,0 +1,10 @@
+Check: q11000
+Group: central-index
+Exit code: 0
+
+Cobertura completa 105 bloques 29837 actas 300633 nodos 1672954 pasadas
+Mallas y cantidades [((144, 192, 12, 4, 160, 80, 0), 26725), ((224, 288, 16, 4, 160, 80, 0), 3088), ((480, 384, 16, 3, 200, 95, 1), 24)]
+
+real	0m16.749s
+user	0m7.477s
+sys	0m0.029s

@@ -1,0 +1,12 @@
+Check: giro
+Group: controls
+Exit code: 0
+
+u_b462 celdas 81 lados 4 pesos a evaluar como máximo 3
+Contrastes en doble 1620
+u_a75 celdas 81 lados 3 pesos a evaluar como máximo 2
+Contrastes en doble 1620
+
+real	0m0.391s
+user	0m0.163s
+sys	0m0.004s

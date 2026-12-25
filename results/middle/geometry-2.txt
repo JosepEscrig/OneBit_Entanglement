@@ -1,0 +1,169 @@
+Check: geometry-2
+Group: disks-2
+Exit code: 0
+
+Archivos comprobados 124
+Registro de las 23 franjas presente, mínimo entero en D 1107613211
+Comprobando geometria766.py
+Pico de la marca continua y valor 0.8767906689849163 1.0085682838470917
+Integrales ponderadas del perfil 0.6919181548124043 0.10526098103600573
+Caras, puntos por cara y distancia transversal mínima fuera 20 19 0.12132166610133355
+Pares de vecinos y clases 405 7
+Cola a partir de .30 0.0009094188890304307
+Cola a partir de .45 6.417080250937376e-05
+Marca geométrica continua en .517, escala, peso suficiente y peso reservado 1 0.009240607091992061 .00925
+Marca geométrica continua en .517, escala, peso suficiente y peso reservado 2 0.019763927762628003 .01980
+Comprobando margenes766.py
+Tasa de casquete y total, partes por diez millones 256894 995423
+Cota N a partir de .19 0.0102110605169315
+Margen en D para y >= 12 y t >= .14, por unidad de t 0.0397995365079989
+Signos, proyección y franjas restantes comprobados
+Comprobando signos766.py
+Pendiente neta hasta y=1.25 0.05345219274102527
+Pico del perfil, cota por intervalos 0.23893639895487193
+Cargos máximos de las rampas 0.353576 0.3446115
+Segunda proyección negativa con u positivo 0.0954549
+Lado negativo del contacto 0.0117483
+Comprobando directos766.py
+Frontera por bandas. Altura de inicio, holguras sin saturar 4149 [5.4082606578708426e-05, 0.0005458941714928464]
+Frontera por bandas. Altura de inicio, holguras sin saturar 4149 [5.02889191062966e-05, 0.0005458941714928464]
+Cajas directas en masa y diferencia simétrica, margen 4057 0.00010040749214837905
+Comprobando complementos766.py
+Alturas y mínimo del minorante común 20000 0.000171819
+Cajas en M y semidiferencia simétrica, margen normalizado 638 0.00017442848496798324
+Comprobando r765/r764/nucleo764.py
+Polinomios de ambas ramas ordinarias verificados con fracciones. Factor mínimo acotado por 0.40701371996887264
+Comprobando r765/r764/continua764.py
+Pico de la marca continua y valor 0.8767906689849163 1.0085682838470917
+Marca en .515, escala, masa y capacidad 1 2.589690599319729 2.60252
+Marca en .515, escala, masa y capacidad 2 3.6722052483269656 3.69730
+Integrales ponderadas del perfil 0.6919181548124043 0.10526098103600573
+Centros en .52 279 86 pares a revisar 215
+Marca geométrica continua en .52, escala, peso suficiente y peso reservado 1 0.013922830728105304 .014
+Marca geométrica continua en .52, escala, peso suficiente y peso reservado 2 0.03542608944604789 .0356
+Comprobando r765/meta/signos765.py
+Pendiente neta hasta y=1.25 0.001745837629122382
+Pico del perfil, cota por intervalos 0.23893639895487193
+Cargos máximos de las rampas 0.3756208 0.3849093
+Segunda proyección negativa con u positivo 0.0716871
+Lado negativo del contacto 0.1964258
+Comprobando r765/meta/puntual.py
+Pico del perfil, cota por intervalos 0.23893639895487193
+D antes de normalizar, margen por unidad de ell hasta y=3 0.4496172 (2500, 38)
+Cota de colas .33 0.004008136615964819
+Cota de colas .8 2.0477360567235846e-05
+Cota de colas .94 1.1263061594523693e-05
+Suelo complementario sin normalizar .92 .03 0.00035999999999999997 19999
+Suelo complementario sin normalizar .92 .04 0.00035999999999999997 19999
+Suelo complementario sin normalizar .953 .04 2.4292927823977743e-05 19589
+Comprobando r765/meta/conjuntos.py
+Factor menor que 1.94. Núcleo menor que 2.30.
+Mínimo antes de .905 y margen frente al coste de cola 0.03568491210439918 0.00038689398329548645
+Comprobando forzadas766.py
+Amplitudes necesarias para gamma=0 y gamma=1 0.31881999818088 0.3306653963338012
+Techo de gamma en el límite polar con amplitud 1/3 1.2252298289250987
+Colas y descuentos comprobados
+Pico del perfil, cota por intervalos 0.23893639895487193
+Cajas de y y c, holgura antes de normalizar, índices 7800000 0.0022753 (1, 0)
+Comprobando contraste766.py
+Control de la ley continua, integrales, sorteos y diferencia 62 1240 3.9968028886505635e-15
+Lecturas locales frente al recorrido completo, activaciones con contacto y máximo 1200 [55, 42] 0.9880856892097514
+Localización por cara en dos orientaciones, 584 direcciones
+Interfaz, 216 partidas con resolución finita y seis valores de p
+Comprobando momentos766.py
+Identidad entera, 125 vectores. Nueve comparaciones de filas, error máximo 2.9976021664879227e-15
+160 iteraciones para p=0,517. Diferencia máxima entre potenciales 2.864375403532904e-14
+Comprobando ecuador766.py
+Pico del perfil, cota por intervalos 0.23893639895487193
+Tasa de casquete y total, partes por diez millones 256894 995423
+Cotas Z,H, celdas por copia y mínimo D 100 1000 3000000 0.6458247 0.6384863317757009
+Búsqueda 10 -7 5940 6660000
+Reparto válido, pasos, grupos y holguras enteras N y D 16 1233961 1145141 (0, 534) (10408113532, 0)
+Cotas Z,H, celdas por copia y mínimo D 142 995 3000000 0.645786 0.6376814685314686
+Búsqueda 10 -8 5940 6664000
+Reparto válido, pasos, grupos y holguras enteras N y D 18 1240029 1150754 (0, 538) (4371781388, 0)
+Cotas Z,H, celdas por copia y mínimo D 173 990 3000000 0.6457574 0.6375283314020858
+Búsqueda 10 -9 5952 6616000
+Reparto válido, pasos, grupos y holguras enteras N y D 20 1246578 1156692 (0, 540) (2668447922, 0)
+Cotas Z,H, celdas por copia y mínimo D 199 985 3000000 0.6457334 0.6368306581986143
+Búsqueda 10 -9 5940 6668000
+Búsqueda 20 -1 5988 6456000
+Reparto válido, pasos, grupos y holguras enteras N y D 21 1254050 1163509 (0, 543) (2535270819, 0)
+Cotas Z,H, celdas por copia y mínimo D 223 980 3000000 0.6457113 0.6369833524684271
+Búsqueda 10 -10 5988 6472000
+Búsqueda 20 -1 5988 6456000
+Reparto válido, pasos, grupos y holguras enteras N y D 22 1260174 1169787 (0, 545) (2162969903, 0)
+Cotas Z,H, celdas por copia y mínimo D 244 975 3000000 0.6456917 0.6371450399087799
+Búsqueda 10 -9 5916 6760000
+Búsqueda 20 -1 5988 6456000
+Reparto válido, pasos, grupos y holguras enteras N y D 22 1264596 1177416 (0, 546) (2343993364, 0)
+Cotas Z,H, celdas por copia y mínimo D 263 970 3000000 0.6456741 0.6372598173515982
+Búsqueda 10 -9 5916 6760000
+Búsqueda 20 -1 5988 6456000
+Reparto válido, pasos, grupos y holguras enteras N y D 22 1272333 1183554 (0, 548) (2925881163, 0)
+Cotas Z,H, celdas por copia y mínimo D 280 965 3000000 0.6456584 0.6374350737797957
+Búsqueda 10 -10 5964 6564000
+Búsqueda 20 -1 5988 6456000
+Reparto válido, pasos, grupos y holguras enteras N y D 21 1278500 1190961 (0, 549) (4629296581, 0)
+Cotas Z,H, celdas por copia y mínimo D 313 960 3000000 0.6456278 0.6375279411764706
+Búsqueda 10 -11 5904 6808000
+Búsqueda 20 -3 5976 6492000
+Reparto válido, pasos, grupos y holguras enteras N y D 28 1291650 1205460 (0, 552) (1107613211, 0)
+Cotas Z,H, celdas por copia y mínimo D 342 950 3000000 0.6456007 0.639173046875
+Búsqueda 10 -11 5904 6808000
+Búsqueda 20 -2 5976 6492000
+Reparto válido, pasos, grupos y holguras enteras N y D 25 1305854 1221036 (0, 554) (2698766753, 0)
+Cotas Z,H, celdas por copia y mínimo D 368 940 3000000 0.6455765 0.6406570088300221
+Búsqueda 10 -11 5904 6808000
+Búsqueda 20 -2 5988 6472000
+Reparto válido, pasos, grupos y holguras enteras N y D 23 1321292 1236523 (0, 556) (5839470028, 0)
+Cotas Z,H, celdas por copia y mínimo D 392 930 3000000 0.6455542 0.6423176695842451
+Búsqueda 10 -11 5904 6808000
+Búsqueda 20 -1 5988 6452000
+Reparto válido, pasos, grupos y holguras enteras N y D 21 1336286 1253143 (0, 557) (13156150851, 0)
+Cotas Z,H, celdas por copia y mínimo D 426 920 3000000 0.6455223 0.6434918918918919
+Búsqueda 10 -12 5904 6804000
+Búsqueda 20 -2 5988 6472000
+Reparto válido, pasos, grupos y holguras enteras N y D 23 1359122 1277908 (0, 560) (9017086416, 0)
+Cotas Z,H, celdas por copia y mínimo D 466 905 3000000 0.6454849 0.6455876326963906
+Búsqueda 10 -12 5892 6848000
+Búsqueda 20 -2 5988 6452000
+Reparto válido, pasos, grupos y holguras enteras N y D 24 1394622 1312104 (0, 562) (9109669067, 0)
+Cotas Z,H, celdas por copia y mínimo D 511 885 3000000 0.6454427 0.6489355208333333
+Búsqueda 10 -12 5892 6852000
+Búsqueda 20 -2 5988 6472000
+Reparto válido, pasos, grupos y holguras enteras N y D 23 1434592 1357017 (0, 565) (12997177156, 0)
+Cotas Z,H, celdas por copia y mínimo D 573 860 3000000 0.6453843 0.654112891809909
+Búsqueda 10 -13 5880 6896000
+Búsqueda 20 -2 5976 6492000
+Reparto válido, pasos, grupos y holguras enteras N y D 25 1531414 1445385 (0, 568) (6992600724, 0)
+Cotas Z,H, celdas por copia y mínimo D 650 820 3000000 0.6453116 0.669438023369036
+Búsqueda 10 -13 5892 6864100
+Búsqueda 20 -1 5988 6453100
+Reparto válido, pasos, grupos y holguras enteras N y D 22 1832438 1677169 (0, 569) (14918656201, 0)
+Cotas Z,H, celdas por copia y mínimo D 777 760 3000000 0.6451904 0.655311481741573
+Búsqueda 10 -14 5868 6933200
+Reparto válido, pasos, grupos y holguras enteras N y D 20 2209901 2055910 (0, 575) (193030062493, 0)
+Cotas Z,H, celdas por copia y mínimo D 917 630 3000000 0.6450567 0.6332995150862069
+Búsqueda 10 -15 5868 6945000
+Reparto válido, pasos, grupos y holguras enteras N y D 17 2986591 2833502 (0, 581) (215485302416, 0)
+Cotas Z,H, celdas por copia y mínimo D 954 400 3000000 0.6450233 0.709064793303724
+Búsqueda 10 -15 5928 6700500
+Reparto válido, pasos, grupos y holguras enteras N y D 15 2985596 2836237 (0, 583) (1791224231458, 0)
+Cotas Z,H, celdas por copia y mínimo D 980 300 3000000 0.6449987 0.7501841956967213
+Búsqueda 10 -16 5916 6758600
+Reparto válido, pasos, grupos y holguras enteras N y D 16 2990169 2838908 (0, 584) (799434719401, 0)
+Cotas Z,H, celdas por copia y mínimo D 995 200 3000000 0.6449847 0.7887383891574585
+Búsqueda 10 -16 5916 6745300
+Reparto válido, pasos, grupos y holguras enteras N y D 17 2992222 2840118 (0, 585) (115605805779, 0)
+Cotas Z,H, celdas por copia y mínimo D 1000 100 7200000 0.6451378 0.8084487623762376
+Búsqueda 10 -17 7152 6591400
+Reparto válido, pasos, grupos y holguras enteras N y D 16 7170069 6816205 (0, 702) (472214791442, 0)
+
+real	9m48.441s
+user	8m21.617s
+sys	0m13.756s
+
+real	9m48.478s
+user	8m21.630s
+sys	0m13.776s

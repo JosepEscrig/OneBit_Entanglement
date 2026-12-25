@@ -1,0 +1,16 @@
+Check: join0
+Group: disks-index
+Exit code: 0
+
+Sesgos, constantes de cuadratura y acotación del núcleo correctos.
+Confirmados 25 cuadros de precios y 78952 cajas espectrales.
+Cuatro puentes de masa con 18 bandas por grupo.
+Unión de máscaras, techo 249 /1000 y producto máximo 454216956 /10^10.
+Cajas en M y semidiferencia simétrica, margen normalizado 6197 0.00010053067253742892
+Caso, cota, filas, saldo entero, déficit total 0 357364963 392 0 0 0
+Caso, cota, filas, saldo entero, déficit total 1 357364963 364 0 0 0
+Empalme parcial verificado. Restan los cortes interiores.
+
+real	0m5.888s
+user	0m2.277s
+sys	0m0.301s

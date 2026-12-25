@@ -1,0 +1,9 @@
+Normalización 59867/60 áreas 118587/59867 36927/59867 24087/59867 delta 1147/59867
+A(.62) [0.54992994517802119230245749368059058774219761142217522 +/- 2.76e-54]
+Global, n y m 160 60 cota de Lambda 5562169763983/12369505812480 0.44966790495147707
+Local, n m W, extremo 200 40 240 0 cota de S/b 33766951133/13946060800000 0.002421253687134363 en w 1/20
+Local, n m W, extremo 200 40 240 1 cota de S/b 28546885455303/8493570457600000 0.0033609994286630546 en w 239/240
+Certificado en p=.810. A < .54993, Lambda < .44967, S/b > .0024.
+Paseos, factores menores que 1.54, holguras .0048 y .017.
+Coste público medio, menos de 2550 evaluaciones y 6441 propuestas de lente.
+Desde q=.76, sin paseos. Para q<1 en este tramo, menos de .799 evaluaciones y 3.011 propuestas en media.

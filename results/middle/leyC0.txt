@@ -1,0 +1,10 @@
+Check: leyC0
+Group: central-index
+Exit code: 0
+
+u_b462 C75x 570 750 unión completa, actas, nodos y pasadas 304 6324 30639
+Sólo lectura y unión de las actas.
+
+real	0m0.289s
+user	0m0.089s
+sys	0m0.040s

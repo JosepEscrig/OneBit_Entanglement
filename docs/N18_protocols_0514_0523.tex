@@ -1,0 +1,641 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,booktabs,xcolor,microtype,fancyhdr}
+\usepackage[left=21mm,right=21mm,top=22mm,bottom=22mm,headheight=16pt]{geometry}
+\definecolor{navy}{HTML}{18374D}
+\definecolor{ink}{HTML}{18374D}
+\definecolor{teal}{HTML}{006C67}
+\definecolor{ice}{HTML}{ECF6F4}
+\definecolor{slate}{HTML}{486270}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\bfseries\color{teal}N18\quad / \quad Protocol supplement}
+\fancyhead[R]{\sffamily\small\color{slate}One-bit simulation of projective measurements}
+\fancyfoot[L]{\sffamily\small\color{slate}Josep Escrig\quad / \quad 26 December 2026}
+\fancyfoot[R]{\sffamily\small\color{teal}Table 1\quad / \quad Rows 2--8\qquad\bfseries\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5.5pt}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\sect}[2]{\par{\sffamily\small\bfseries\color{teal}\MakeUppercase{#1}\par}\vspace{1pt}{\LARGE\bfseries\color{navy}#2\par}\vspace{3pt}}
+\newcommand{\sub}[1]{\par\smallskip{\sffamily\bfseries\large\color{teal}#1\par}\nobreak}
+\newcommand{\boxnote}[1]{\par\smallskip\begingroup\setlength\fboxsep{9pt}\colorbox{ice}{\parbox{\dimexpr\linewidth-2\fboxsep}{#1}}\endgroup\par\smallskip}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ind}{\mathbf1}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\rd}{\,\mathrm d}
+\newcommand{\nh}{\mathcal N}
+\newcommand{\ar}{\operatorname{ang}}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\clip}{\operatorname{clip}}
+\newcommand{\lap}{\mathcal L}
+\newcommand{\st}{\mathsf}
+\newcommand{\pr}{\operatorname{Pr}}
+\newcommand{\oo}{\mathcal O}
+\newcommand{\T}{\mathsf T}
+\raggedbottom
+\linespread{1.08}
+\emergencystretch=1.5em
+\pdfinfo{/Title (One-bit protocols for 0.514 < p < 0.523) /Author (Josep Escrig)}
+\begin{document}
+\sect{01 \quad Scope and choice of law}{One-bit protocols for \(0.514<p<0.523\)}
+{\large\bfseries Josep Escrig}\quad{\small ORCID 0000-0002-0918-8148}\\
+{\small Distributed Artificial Intelligence Research Group, i2CAT Foundation, Barcelona, Spain}
+
+This supplement specifies the seven cases in rows 2--8 of Table 1 of \emph{One bit suffices to simulate all local projective measurements on any pure two-qubit state}. It collects the rules and all centre coordinates in one place. The error estimates and cut certificates remain separate proof obligations. The scope of the numerical assumptions in the manuscript is unchanged.
+
+\sub{Task and coordinates}
+The known state is \(\sqrt p\,|00\rangle+\sqrt{1-p}\,|11\rangle\). Alice and Bob receive unit Bloch vectors \(a,b\), respectively. Define \(q=2p-1\), \(s=\sqrt{1-q^2}\), \(T=\operatorname{diag}(s,-s,1)\). The target for \(\alpha,\beta\in\{-1,+1\}\) is
+\[
+ \pr(\alpha,\beta\mid a,b)=
+ \tfrac14(1+\alpha q a_z+\beta q b_z+\alpha\beta\, b\cdot Ta).
+\]
+Alice computes
+\[
+ k=\|Ta\|,\quad n=Ta/k,\quad Z=|n_z|,\quad H=\sqrt{1-Z^2},\quad
+ \ell=qH,\qquad c_\alpha=\frac{Ta+\alpha q e_z}{1+\alpha q a_z}.
+\]
+She can first replace \(a\) by \(-a\) when \(a_z<0\), reversing her final output in that case. All subsequent formulas use the resulting input. Bob never needs \(a\) or \(n\).
+
+\sub{Which law to draw before the settings arrive}
+Use the unique row containing \(p\). All finite decimal parameters are exact. \(Q\) is the upper design value of \(q\) in the row. The physical value \(q\) is used even when a design bound uses \(Q\).
+\begin{center}\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}rlrrrrrrr@{}}
+\toprule
+Row & Interval in \(p\)& \(Q\)&\(W_1\)&\(W_2\)&\(V\)&\(\eta\)&\(\lambda\)&\(a_0\)\\
+\midrule
+2&$(.514,.515]$&$.030$&$.0096$&$.0209$&$.0145$&$.018$&$.970$&$1/3$\\
+3&$(.515,.517]$&$.034$&$.00925$&$.01980$&$.01065$&$.024$&$.967$&$.323$\\
+4&$(.517,.518]$&$.036$&$.0112$&$.0234$&$.01305$&$.028$&$.965$&$.323$\\
+5&$(.518,.519)$&$.038$&$.011275$&$.024725$&$.01365$&$.029$&$.963$&$.323$\\
+6&$[.519,.522]$&$.044$&$.01750$&$.03940$&$V(q)$&$\eta(q)$&$.957$&$.320$\\
+7&$(.522,.5225]$&$.045$&$.01750$&$.04018$&$V(q)$&$\eta(q)$&$.9569$&$.320$\\
+8&$(.5225,.523)$&$.046$&$.01285$&$.04391$&$V(q)$&$\eta(q)$&$.956$&$.323$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Put \(W=W_1+W_2\) and \(O=1-W-V\). For the last three rows use
+\[
+       V(q)=\tfrac23(W+.00025-75q/163),\qquad
+       \eta(q)=128q/(163O).
+\]
+\boxnote{\textbf{One shared draw and one message.} Draw the ordinary pair with probability \(O\), the frame with disks of scale \(j\) with probability \(W_j\) for \(j=1,2\), or the pentagon with probability \(V\). The shared seed determines two response functions for Bob. Alice sends only their index, 0 or 1. No branch, scale or region index is sent.}
+
+\newpage
+\sect{02 \quad The two offers}{The shared seed and Bob's outputs}
+Let \(\nu\) be area divided by \(2\pi\) on the northern hemisphere. Write \(\nh(x)\) for the northern representative of \(\{\pm x\}\), \(S_x(v)=\sgn(x\cdot v)\), \([w]_+=\max(w,0)\), and \(\clip(w)=\min(1,[w]_+)\). Use \(+1\) for zero signs and a fixed lexicographic convention on the equator. All random draws are independent unless a coupling is specified.
+\begin{center}\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Row & \(r\)&\(\Delta\)&\(u_5\)&\(\beta_5\)&\(\sigma\)&\(c\)&\(g_0\)\\
+\midrule
+2&$.38$&$.60$&$.953$&$.16$&$0$&$0$&$3.750$\\
+3&$.38$&$.60$&$.950$&$.166$&$0$&$0$&$3.750$\\
+4&$.38$&$.60$&$.950$&$.165$&$0$&$0$&$3.750$\\
+5&$.38$&$.60$&$.950$&$.165$&$0$&$0$&$3.750$\\
+6&$.47$&$.45$&$.930$&$.186$&$0$&$0$&$3.752$\\
+7&$.47$&$\Delta(Z)$&$.930$&$.186$&$8$&$0$&$3.752$\\
+8&$.38$&$.45$&$.930$&$.186$&$16$&$1/8$&$3.752$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In row 7, \(\Delta(Z)=.375\) if \(Z<.30\) and \(.45\) otherwise. Only Alice's test uses \(\Delta\). The coefficient \(g_0\) is used in the mark density on page 5.
+
+\sub{Ordinary pair}
+Draw two northern vectors \(x,y\) with density \(K\) relative to \(\nu\otimes\nu\). Write \(z=x_z,\ w=y_z\) and \(\phi\) for their relative azimuth. With \(P_0=\tfrac{15}{8}(1-(x\cdot y)^2)^2\), use
+\[
+ \begin{aligned}
+ f(z)&=\sgn(z-.55)\min\{(z-.55)^2,[z-.10]_+,1-z\},\quad h(z)=\ind_{[.10,.80]}(z),\\
+ K(x,y)&=P_0[1+\eta(z-w)-c\,h(z)h(w)(A\cos(2\phi)-B)]+\sigma f(z)f(w).
+ \end{aligned}
+\]
+Here \(A,B\) are the uniform azimuthal means of \(P_0,P_0\cos(2\phi)\) at fixed heights. Explicitly, with \(m=zw,\ g=(1-z^2)(1-w^2),\ l=1-m^2\),
+\[
+ A=\tfrac{15}{8}(l^2-lg+2m^2g+3g^2/8),\qquad B=\tfrac{15}{16}g(-l+2m^2+g/2).
+\]
+The term containing \(\phi\) vanishes at a pole. One sampler proposes independent \(\nu\)-vectors and accepts with probability \(K/3\), repeating before play until acceptance. Bob returns \(S_x(b)\) for 0 and \(-S_y(b)\) for 1. Alice's selection is on pages 8--9.
+
+\sub{Both frame branches}
+Draw the ordered orthonormal frame \(X,Y\) from a Haar rotation. Bit 0 always gives \(S_{\nh(X)}(b)\). Put \(d=\sqrt{1-r^2}\) and
+\[
+ P_5(v)=\sgn\Re\big[(Y\cdot v+\mathrm i X\cdot v)^5\big].
+\]
+For bit 1 in the pentagon branch return \(P_5(b)\). In a disk branch compute the two signs \(S_{rY+dX}(b)\) and \(S_{rY-dX}(b)\). Return the common sign on agreement. On disagreement apply the radial rule on page 6, using the same shared disk data regardless of how Alice selected bit 1.
+
+\newpage
+\sect{03 \quad Alice's frame decisions}{Central tests, exclusions and windows}
+Write \(t=|X\cdot n|,\ u=|Y\cdot n|\) and, for \(H>0\), \(A_\perp=|X_z-n_z(X\cdot n)|/H\). At \(H=0\) apply no exclusions and skip disk activation. The central test for frame type \(i=2\) (pair) or \(5\) (pentagon) first requires
+\[
+ u>m_i t+(q/k)(|Y_z|+e_i|X_z|),\qquad
+ (m_2,e_2)=((d+\Delta)/r,d/r),\quad (m_5,e_5)=(5,\tan(2\pi/5)).
+\]
+Discard this central success if an exclusion below applies. These exclusions never remove a pentagon window or a disk candidate.
+
+\sub{Rows 2--5}
+There are no exclusions.
+
+\sub{Row 6}
+For both types exclude when \(H\ge.5,\ u\le12\ell,\ A_\perp\ge.90\) all hold. Also define
+\[
+ U(q)=\begin{cases}.245&q<.0426,\\ .300&.0426\le q<.043,\\ .400&q\ge.043,\end{cases}
+ \quad
+ \begin{aligned}
+ I_2&=\ind\{q\ge.042,\ Z\le U(q),\ (Z\ge.05\ \text{or}\ q\ge.0432)\},\\
+ I_5&=\ind\{q\ge.0436,\ Z\le.25\}.
+ \end{aligned}
+\]
+Independently of the preceding exclusion, exclude the central success when
+\[
+ I_i=1,\quad t\le.0446,\quad A_\perp\ge u_i^*,\quad u\le v_i^*,\qquad
+ (u_2^*,v_2^*)=(.77,.26),\quad (u_5^*,v_5^*)=(.75,.39).
+\]
+
+\sub{Rows 7 and 8}
+At \(Z\ge.30\) use only the common exclusion \(H\ge.5,\ u\le12\ell,\ A_\perp\ge.90\). This includes \(Z=.30\). For \(Z<.30\) set \(L_2^*(t)=.20+2t,\ L_5^*(t)=.30+3t\). Exclude exactly when \(u\le12\ell\) and at least one of the following holds.
+\[
+ A_\perp\ge.93,\qquad t\ge.10,\qquad
+ \big(u\le L_i^*(t)\big)\ \land\
+ \big(A_\perp\ge.75\ \lor\ (A_\perp\ge.60\ \land\ t\ge.05)\big).
+\]
+
+\sub{Outputs and fallback}
+\textbf{Pair.} If the central test survives, send 1 and return \(S_Y(n)\). Otherwise try the disk activation on page 6. If it fails, send 0 and use the label rule of page 8 on \((\nh(X),+1)\).
+
+\textbf{Pentagon.} Put \(\theta_j=2\pi j/5\), \(Y_j=Y\cos\theta_j+X\sin\theta_j\), \(X_j=X\cos\theta_j-Y\sin\theta_j\) for \(0\le j<5\). Send 1 and return \(P_5(n)\) if the central test survives or any one of the five windows satisfies
+\[
+      |n\cdot Y_j|\ge u_5,\qquad |n\cdot X_j|\le\beta_5 .
+\]
+Include \(j=0\) even if the central test failed. Otherwise send 0 and use the same fallback label rule as in the pair branch.
+
+\newpage
+\sect{04 \quad Geometry}{The two scale designs in each row}
+In branch \(W_j\), apply one independent Haar rotation to the entire design for \(j\). Denote the resulting oriented centres by \(y_i,\ 1\le i\le N_j\). Distances between axes are projective, \(D(x,y)=\arccos|x\cdot y|\). All angles are in radians. The nominal separation is \(2h_j\). The radial numbers \(L_j,S_j\) are sines of angular radii. The admission margin is \(\delta_j\). The other two columns enter the mark law.
+\begin{center}\small\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}rrrrrrrrr@{}}
+\toprule
+Row&\(j\)&\(N_j\)&\(h_j\)&\(\epsilon_j\)&\(\delta_j\)&\(L_j\)&\(S_j\)&\(D_{0j}\)\\
+\midrule
+2&1&395&.06265&.01456&.0661&.05880&.06600&.00086\\
+2&2&140&.10450&.122&.122&.09840&.10920&.00086\\
+\addlinespace[2.8pt]
+3&1&395&.06265&.0165&.0664&.05882&.06630&.00028\\
+3&2&136&.10870&.1386&.1386&.10166&.11526&.00109\\
+\addlinespace[2.8pt]
+4&1&334&.068&.0174&.072&.06408&.07146&.00031\\
+4&2&119&.11770&.147&.147&.11088&.12384&.00121\\
+\addlinespace[2.8pt]
+5&1&331&.07177&.0184&.0756&.06764&.07543&.00034\\
+5&2&115&.121&.1553&.151&.114&.12692&.00135\\
+\addlinespace[2.8pt]
+6&1&241&.083991&--&.0876&.07832&.08734&.00045\\
+6&2&88&.137247&.182&.175&.13112&.142384&.00179\\
+\addlinespace[2.8pt]
+7&1&241&.083991&--&.0876&.07832&.08734&.00047\\
+7&2&88&.137247&.185&.1785&.13342&.14015&.00186\\
+\addlinespace[2.8pt]
+8&1&296&.075623&--&.0771&.0741&.0769&.000485\\
+8&2&73&.151848&.190&.1825&.1481&.1543&.00195\\
+\bottomrule
+\end{tabular}
+\end{center}
+Each count identifies a design. A dash denotes an unused parameter. Fix an enumeration before rotation. Independently of the geometry, share nine uniform bits. Their binary inner products with \(1,\ldots,N_j,511\) give the pairwise independent signs \(s_1,\ldots,s_{N_j},s_*\), with even parity giving \(+1\).
+
+\sub{Latitude rings}
+For \(N=395,140,334\) start with \(e_z\). In that order the triples \((\text{step},\text{last ring},h)\) are
+\[
+ (.12567,12,.06265),\quad (.20946,7,.10450),\quad (.13661,11,.068).
+\]
+At colatitude \(\theta=i\,\text{step}\) for \(i=1,\ldots,\text{last ring}\), place \(\lfloor\pi/\arcsin(\sin h/\sin\theta)\rfloor\) points at equal azimuths starting at zero.
+
+\sub{The 136-axis design}
+Use the normalized cyclic permutations of \((0,\pm1,\pm(1+\sqrt5)/2)\). On each triangular face of this icosahedron take its vertices and the normalized sum \(F\) of its vertices. Add both trisection points of each edge and each vertex-to-\(F\) arc, and the first trisection from each edge midpoint to \(F\). Use short great-circle arcs throughout. From \(x\) toward \(y\) the first trisection is the normalization of \(2\cos(\arccos(x\cdot y)/3)x+y\). Remove duplicates and identify antipodes.
+
+\sub{All other designs}
+For the 119-axis list start with \(e_x,e_y,e_z\). Otherwise start with \(e_z\). For each triple in the appendix, normalize it and add its rotations about \(e_z\) by \(2\pi i/k\), \(0\le i<k\), using the indicated rotation count \(k\). Then rotate the complete design as specified above.
+
+\newpage
+\sect{05 \quad Shared randomness}{The mark at each centre}
+In a selected disk branch \(j\), let \(y_i\) be a rotated centre, \(z=|(y_i)_z|\), and
+\[
+ b_i=(j\lambda q)^2(1-z^2)/4,\qquad z_i=b_i u_i .
+\]
+The shared mark \(u_i\) has density \(F(u)/I\), \(I=\int_0^\infty F(u)\rd u\), with parameters calculated for this centre. The same mark is used on both sides. For a definite coupling, use the same uniform quantile at every centre. Only the marginal at a single centre enters activation, since the priority test ignores neighbours' marks and Bob's remaining signs average to zero. Page 7 also gives the shared rejection sampler. In the following formulas \(D_0=D_{0j}\), and
+\[
+ g(v)=\sqrt{1-v}\,(g_0-10.64v+11.52v^2)\quad(0\le v\le1),
+\]
+with zero extension. Write \(v_*\) for the maximizer of \(v g(v)\) on \([0,1]\). Equivalently take the root in \((.875,.880)\) of
+\[
+ 2g_0-(3g_0+42.56)v+122.32v^2-80.64v^3=0 .
+\]
+\sub{Row 2}
+Set \(l=(1-D_0)(1-\epsilon_j)^2,\ b_*=(1+\epsilon_j)^2\) and
+\[
+       F(u)=\max_{l\le t\le b_*} t\,g(tu),\qquad 0\le u\le1/l .
+\]
+Use zero outside this interval. Both scales use a common mark across their respective designs. Multiplying \(F\) and \(I\) by the same positive constant has no effect.
+
+\sub{Rows 3--8}
+Use \(\zeta=1\) for scale 1 and \(\zeta=z\) for scale 2, only in the mark density. The factor \(b_i\) always uses the true \(z\). Set \(C_-=C_+=1\) at scale 1. At scale 2 use \(\epsilon=\epsilon_2\) and
+\[
+ \begin{aligned}
+ Z_+&=\min\{1,z+\epsilon(1-z^2)/(1-\epsilon z)\},\\
+ Z_-&=Z_+\quad\text{in rows 3--4},\qquad
+ Z_-=\max\{0,z-.06(1-z^2)\}\quad\text{in rows 5--8},\\
+ C_-&=\frac{3-\kappa(1-Z_-^2)}{1+QZ_-}-2,\qquad
+ C_+=\frac{3}{1-QZ_+}-2 .
+ \end{aligned}
+\]
+Here \(\kappa=.008\) in rows 3--5 and \(.013\) in rows 6--8. For both scales set
+\[
+ A=C_-\sqrt{1-D_0},\quad B=C_+/\sqrt{1-D_0},\quad
+ D=j\lambda Q\zeta/2,\quad E=D/\sqrt{1-D_0}.
+\]
+For \(0<u\le(A-D)^{-2}\) let \(\widehat v\) be \(v_*\) clipped to the interval
+\[
+ \left[\frac{A^2u}{(1+D\sqrt u)^2},\frac{B^2u}{(1-E\sqrt u)^2}\right],
+ \qquad F(u)=\widehat v\,g(\widehat v)/u .
+\]
+Take the right limit at zero and set \(F=0\) beyond this support. The letters \(A,B,D,E\) on this page refer only to this mark law.
+
+\newpage
+\sect{06 \quad Disk branch}{How Alice activates a disk and Bob reads it}
+\sub{Bob on disagreement}
+For \(v_i=\|y_i\times b\|\) set \(\chi(v)=v/(1+\sqrt{1-v^2})\) and
+\[
+ w_i=\clip\left(\frac{\log\chi(S_j)-\log\chi(v_i)}
+                         {\log\chi(S_j)-\log\chi(L_j)}\right),\qquad w_i=1\ \text{at }v_i=0 .
+\]
+Use a single uniform draw to choose centre \(i\) with probability \(w_i\). Assign disjoint intervals of these lengths in index order, even where supports overlap. The remainder gives \(s_* S_{e_z}(b)\). For centre \(i\) return \(s_i S_{y_i}(b)\), reversing this sign if \(v_i^2\le z_i\). The design bounds ensure \(\sum_i w_i\le1\). Bob ignores the priority coin and Alice ignores the draw used for this choice.
+
+\sub{Alice after a failed central test}
+For \(\ell>0\) put \(\tau_j=j\lambda\ell\), \(d_j=a_0\ell\tau_j/\pi\), \(s_\tau=(1-\sqrt{1-\tau^2})/2\), and \(\gamma_\alpha=\arccos(n\cdot c_\alpha)\). The target axes for each label are
+\[
+ m_{\alpha1}=n,\qquad
+ m_{\alpha2}=\left(\sqrt{1-4\sin^2\gamma_\alpha}+2\cos\gamma_\alpha\right)c_\alpha-2n .
+\]
+Orient \(y_i\) towards \(m_{\alpha j}\), writing \(y'=o_i y_i\) with \(o_i=\sgn(y_i\cdot m_{\alpha j})\). A candidate must satisfy all three tests
+\[
+ z_i<s_{\tau_j},\qquad \arccos(y'\cdot m_{\alpha j})\le\arcsin\sqrt{z_i},
+ \qquad d|y_i\cdot X|>r|y_i\cdot Y|+\delta_j .
+\]
+The last test has probability
+\[
+ p_{*j}=\frac2\pi\left(
+ \arctan\frac{\sqrt{d^2-\delta_j^2}}{r}
+ -\delta_j\arccos\frac{r\delta_j}{d\sqrt{1-\delta_j^2}}\right).
+\]
+On scale 1 the targets coincide. Use the one candidate for label \(\alpha=o_i s_i\) and set \(\omega=1\). On scale 2 apply the priority rule on page 7 before reading signs. The surviving candidate must satisfy \(\alpha=o_i s_i\). On either scale activate with probability
+\[
+       \boxed{\quad\frac{2\pi d_j w_{\tau_j}(z_i)b_i I}
+          {N_j W_j p_{*j}\,\omega\,F(u_i)} .\quad}
+\]
+Use \(F,I\) at that centre. Send 1 and output \(\alpha\) on activation. If no eligible candidate remains or the coin fails, send 0 and use the fallback label rule. At \(\ell=0\) go directly to fallback. For the weight in this formula use
+\[
+ \begin{gathered}
+ P(v)=(1-v)^2(1-v/2+1.8v^2),\qquad
+ \lap_\tau(v)=\frac{\sqrt{1-v}}\tau P(4v(1-v)/\tau^2),\\
+ w_\tau(z)=\frac2\pi\int_z^{s_\tau}\frac{\lap_\tau''(v)}{\sqrt{v-z}}\rd v
+ \quad(0<z<s_\tau), \qquad w_\tau=0\quad\text{otherwise}.
+ \end{gathered}
+\]
+The outer choice weights \(w_i\) and the function \(w_\tau\) serve different purposes.
+
+\newpage
+\sect{07 \quad Disk branch}{Priority between labels on scale two}
+Draw a fair priority label, independently of everything else. Keep its candidate if present. For the other label \(\alpha\), look from its oriented centre \(y'\) towards \(m_{-\alpha,2}\) along the short great circle. Apply the test below even when the priority label has no candidate. Use the actual height \(z=|y'_z|\).
+\[
+ C(D,t;R)=\arccos\left(\max\left\{-1,\min\left\{1,
+     \frac{\cos R-\cos D\cos t}{\sin D\sin t}\right\}\right\}\right).
+\]
+This is the azimuthal half-width of a neighbour at projective distance \(D\) when the test point is at distance \(t\) from \(y'\). Orient each neighbour towards \(y'\).
+
+\textbf{Row 2.} Use \(R=.030,\ T_0=.2095\). Reject the nonpriority candidate if a different centre is within projective distance \(R\) of the test point at \(t=T_0\). Put \(C_*(D)=C(D,T_0;R)\) for \(D\le T_0+R\) and zero otherwise.
+
+\textbf{Rows 3--8.} Use \(\epsilon=\epsilon_2\) and
+\[
+ \begin{gathered}
+ H_+=\begin{cases}1& z\le\epsilon,\\
+ \min\{1,\sqrt{1-z^2}/(1-\epsilon z)\}& z>\epsilon,\end{cases}\qquad
+ R=\tfrac12\arcsin(2\lambda QH_+),\\
+ T_0=R+\sum_{i=1}^2\sum_{\pm}\arcsin\frac{iQH_+}{1\pm Q}.
+ \end{gathered}
+\]
+Test the whole arc \(0<t\le T_0\) for a different centre within distance \(R\). For \(D\le T_0+R\) put \(C_*(D)=C(D,\min\{T_0,\arccos(\cos D/\cos R)\};R)\). Use zero for more distant neighbours or \(R=0\). Equivalently reject if the tangent bearing lies in one of these angular intervals.
+
+\textbf{Survival factor.} With \(D_{ik}=\arccos|y_i\cdot y_k|\), average over the full design, keeping \(z\) fixed in every term.
+\[
+             \omega=1-\frac1{\pi N_2}\sum_{i<k} C_*(D_{ik}).
+\]
+The fair priority, uniform residual rotation and disjoint exclusion arcs give this factor. The rule detects every actual conflict. No neighbour's mark or sign is read.
+
+\sub{Equivalent shared sampler for rows 3--8}
+Use the constants on page 5, \(s_*'=\sqrt{v_*}\), \(l=v_* /(B+Es_*')^2,\ h=v_* /(A-Ds_*')^2\). Put \(J(v)=1-E\sqrt v/(B+Es_*')\) up to \(v_*\), and \(J(v)=1+D\sqrt v/(A-D)\) above it. Use a common uniform stream restarted at each centre. Choose between the following proposals with masses \(v_*g(v_*)\log(h/l)\) and \(\int_0^1gJ\).
+
+The first draws \(\log u\) uniformly from \([\log l,\log h]\) and always accepts. The second draws \(v\) with density proportional to \(gJ\). Use \((C,F_*)=(B,E)\) up to \(v_*\), or \((A,-D)\) above it. Set \(u=v/(C+F_*\sqrt v)^2\) and accept with probability \(C/[(C+F_*\sqrt v)J(v)]\). Restart on rejection. If the masses sum to \(M\), the success probability is \(I/M\). Thus a single independent private proposal, followed on success by the activation coin with \(M\) replacing \(I\), gives exactly the combined probability on page 6.
+
+\newpage
+\sect{08 \quad The axis rule}{What each orientation must supply}
+The formulas on this page refer to a fixed \(a\). They specify Alice's label probabilities on every axis and the target densities used to select the ordinary bit. Let \(A_2\) be the surviving central pair event, and \(A_5\) the union of the surviving central pentagon event and all five windows. Neither event includes disk activation.
+
+\sub{Frame terms}
+Use the two vertices \(Z_{2i}=rY\pm dX\) with weights \(\rho_{2i}=1/2\), and the five vertices \(Z_{5i}=Y_i\) with weights \(\rho_{5i}=1\). Put \(D_h(v)=\sum_i\rho_{hi} S_{Z_{hi}}(v)\) for \(h=2,5\). On \(A_2\), \(D_2(n)=S_Y(n)\). Almost surely \(D_5(v)=P_5(v)\) at each fixed \(v\). Define
+\[
+ U_h(\xi)=\sum_i\rho_{hi}\,\E[\ind_{A_h}D_h(n)\mid Z_{hi}=\xi],\qquad U=WU_2+VU_5 .
+\]
+Each expectation uses uniform rotation about the fixed vertex. Define the fallback density directly by conditioning on the folded first axis
+\[
+ P_X(\xi)=\sum_{j=1}^2 W_j\pr(\text{bit }0\mid W_j,\nh(X)=\xi)
+       +V\pr(\text{bit }0\mid V,\nh(X)=\xi).
+\]
+Here conditioning on \(W_j\) or \(V\) means using that branch. Choose \(X=\pm\xi\) fairly and \(Y\) uniformly on its perpendicular circle, and average all remaining draws on pages 3--7. Only the event of sending 0 is needed. This definition includes failed disk activations and does not depend on the label subsequently drawn.
+
+\sub{Disk terms}
+For \(t>0\) define the following functions and extend them oddly, taking zero at the origin. In the second line an inactive summand is zero.
+\[
+ \begin{aligned}
+ G(t)&=-\frac2\pi\left.\frac{\rd}{\rd u}\int_0^{\min(u,1)}
+              \frac{\sqrt v\,P(v)}{\sqrt{u-v}}\rd v\right|_{u=t^2},\\
+ V_j^*(t)&=\frac{\ind_{t>L_j}}{\sqrt{t^2-L_j^2}}-
+            \frac{\ind_{t>S_j}}{\sqrt{t^2-S_j^2}},\qquad
+ B_j^*=\log(\chi(S_j)/\chi(L_j)).
+ \end{aligned}
+\]
+For \(\ell>0\) let \(D_{\alpha j}(\xi)=a_0\ell\,G(m_{\alpha j}\cdot\xi/\tau_j)\). With \(\rd\Omega\) ordinary spherical area, define
+\[
+ \rd\Gamma_{\alpha j}=\tfrac12 d_j w_{\tau_j}(z)
+       \ind_{\arccos(y'\cdot m_{\alpha j})\le\arcsin\sqrt z}\rd z\rd\Omega(y'),
+ \quad
+ J_\alpha(\xi)=2\sum_j(B_j^*)^{-1}\int V_j^*(y'\cdot\xi)\rd\Gamma_{\alpha j}.
+\]
+The ranges are \(0<z<s_{\tau_j}\) and \(y'\in S^2\). At \(\ell=0\) set all disk terms to zero.
+
+\boxnote{\textbf{Alice's label rule.} For a northern axis \(\xi\) with orientation \(o=\pm1\), draw \(\alpha\) with weights \([o h_\alpha(\xi)]_+\), using a fair draw if both vanish, where
+\[
+ h_\alpha(\xi)=q\xi_z+\alpha\,Ta\cdot\xi-
+ \alpha\left[\sum_jD_{\alpha j}(\xi)+\tfrac12(J_\alpha(\xi)+U(\xi))\right].
+\]
+This also applies to the folded first axis when a frame returns bit 0.}
+
+\newpage
+\sect{09 \quad The ordinary branch}{How Alice selects the bit}
+Use two copies of the northern hemisphere with the sum \(\mu\) of their probability areas. Write \(x^+\) for the first offer and \(y^-\) for the second. The target function \(d_*\) on the copies is given by
+\[
+ d_*(\xi^+)=D(\xi)=\frac{\sum_\alpha[h_\alpha(\xi)]_+-P_X(\xi)}{O},\qquad
+ d_*(\xi^-)=N(\xi)=\frac{\sum_\alpha[-h_\alpha(\xi)]_+}{O}.
+\]
+Let \(k_s\) have blocks \(K,K^\top\) between copies and zero on each diagonal block. An ordinary rule is a probability \(\pi(x,y)\) of sending 0 such that
+\[
+ \int K(x,y)\pi(x,y)\rd\nu(y)=D(x),\qquad
+ \int K(x,y)(1-\pi(x,y))\rd\nu(x)=N(y).
+\]
+The following integral rule specifies the comparison without supplying a separate table of such probabilities.
+
+\sub{Iterate for the fixed input}
+Draw Alice's private uniform \(U_0\) once. Begin with \(g_0(v)=0\) on the two copies, where \(g_i\) now denotes the potential. For \(i=0,1,\ldots\) form
+\[
+ \pi_i(v,w)=\clip(1/2+g_i(v)-g_i(w)),\qquad
+ e_i(v)=\int k_s(v,w)\pi_i(v,w)\rd\mu(w)-d_*(v),\quad
+ g_{i+1}=g_i-e_i/4 .
+\]
+At stage \(j=1,2,\ldots\) take \(i=16^j\). For \(v,z\) on the same copy define
+\(F_v(t,z)=[t-2|d_*(v)-d_*(z)|-R(v,z)]_+\) and \(B_v(t)=\int F_v(t,z)\rd\nu(z)\).
+For a row \(K_v\) of \(k_s\) restricted to the opposite copy use
+\[
+\begin{array}{c|ccc}
+ & R(v,z)& E_j & C\\\hline
+ \text{rows 2--6}&24\|v-z\|&10\cdot2^{-j}&4\\
+ \text{rows 7--8}&3\|K_v-K_z\|_{L^1(\nu)}&26\cdot2^{-j}&12
+\end{array}
+\]
+The norm in the first line is chordal distance. In either case compute
+\[
+ s_i=\int K(x,w)\min\{\pi_i(x^+,w^-),1-\pi_i(x^+,w^-)\}\rd\nu(w),
+ \qquad r_i=s_i|\pi_i(x^+,y^-)-U_0|/16 .
+\]
+If \(r_i=0\), continue to the next stage. Otherwise set \(L=\int K(z,y)F_{x^+}(r_i,z^+)\rd\nu(z)\) and \(t_i=2L/s_i\). Stop if all four inequalities hold.
+\[
+ |e_i(x^+)|<r_i,\qquad L>C E_j,\qquad |e_i(y^-)|<t_i,\qquad B_{y^-}(t_i)>2E_j .
+\]
+\boxnote{On stopping, send 0 if \(\pi_i(x^+,y^-)>U_0\) and use \((x,+1)\). Otherwise send 1 and use \((y,-1)\). Draw the label by page 8. Keep the same \(U_0\) throughout.}
+Use exact integrals, or refine certified enclosures in parallel. In round \(m\) give each of stages \(1,\ldots,m\) one more refinement step, so the enclosures of each defined test difference shrink to its value. Use the first stage certified to satisfy all tests, breaking ties by the lowest index. Almost-sure termination uses the strict cut and convergence estimates for the selected law. No finite iteration cap is part of the mathematical rule. Fix bit 0 and a fair label on exceptional nonterminating seeds of measure zero.
+
+\newpage
+\sect{10 \quad Scope of verification}{What a reviewer needs to check}
+\sub{From the selection rule to the four probabilities}
+The argument requires, for each fixed input of Alice, valid probabilities for all disk and frame rules, nonnegative \(K,D,N\), and the sign and mass conditions
+\[
+ \alpha(c_\alpha\cdot\xi)\,h_\alpha(\xi)\ge0\quad\text{almost everywhere},
+ \qquad \int(D+N)\rd\nu=1 .
+\]
+The central feasibility condition for the two offers is
+\[
+ \iint_{A\times B}K(x,y)\rd\nu(x)\rd\nu(y)
+                  \le\int_A D\rd\nu+\int_B N\rd\nu
+ \qquad\text{for all measurable }A,B .
+\]
+This condition guarantees a selector with the two required marginals. The stopping rule on page 9 additionally relies on the estimates for strict cuts and the iteration. For checking complementary cuts, the marginals of \(K\) are \(1\pm\eta(z-m(z))\) at the respective heights, with \(m(z)=(75-30z^2-5z^4)/128\). Both correction terms integrate to zero in either variable.
+
+Define \(\HH f(b)=\int f(\xi)S_\xi(b)\rd\nu(\xi)\). The frame and disk identities needed for reconstruction are as follows. The mass of a disk activation for label \(\alpha\) on scale \(j\) is \(\int\rd\Gamma_{\alpha j}\). Set
+\[
+ C=W\pr(A_2)+V\pr(A_5)+2\sum_j\int\rd\Gamma_{\alpha j}.
+\]
+The value is independent of \(\alpha\). For each label, the bit-1 frame branches together must supply mass \(C/2\) and signed Bob moment
+\(\alpha\HH[\sum_j D_{\alpha j}+(J_\alpha+U)/2](b)\).
+The ordinary offers and folded returns supply mass \(\int|h_\alpha|\rd\nu\) and moment \(\HH h_\alpha(b)\), by the two marginal equations and the positive-part label weights.
+
+The contact identity gives \(\int|h_\alpha|\rd\nu=\alpha\HH h_\alpha(c_\alpha)=(1+\alpha q a_z-C)/2\). Adding the contributions and using \(\int \xi S_\xi(b)\rd\nu=b/2\) leaves
+\[
+ \pr(\alpha)=\tfrac12(1+\alpha q a_z),\qquad
+ \E[\beta\ind_{\{\text{Alice}=\alpha\}}]=\tfrac12(q b_z+\alpha\, b\cdot Ta).
+\]
+These two quantities give the joint distribution on page 1. For a trivial local measurement run the binary rule with an arbitrary fixed direction on that side and replace its reported outcome by the deterministic one. Relabel projectors and omit zero projectors as needed.
+
+\sub{Distinguishing the specification from its certificates}
+The tables and the appendix fix the mathematical protocol. The computation checks inequalities for this law. Grid indices and intermediate trial laws do not enter a round. A reviewer can, for example, fix \(p=.520\), giving row 6 and \(q=.040\). The marks still use \(Q=.044\). Only the common central exclusion can apply. At \(p=.5225\) use row 7, including the high-\(Z\) rule at \(Z=.30\).
+
+\boxnote{This supplement gives the protocol conditional on the mathematical and numerical bounds of the accompanying manuscript. Reproducing a calculation does not by itself establish the validity of the error bounds. Independent review of those estimates remains open.}
+\newpage\sect{Appendix \quad / \quad Centre coordinates 1 of 4}{Rows 4 and 5, second scale}
+For 119 axes, start with the three coordinate axes. For 115, start with the pole. Normalize each integer triple before applying the rotations on page 4. Read down the left column first.
+\sub{119 axes \quad\textnormal{\small 29 triples, 4 rotations per triple}}
+{\centering\fontsize{9.6}{11.6}\selectfont\ttfamily\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}rrrr@{\hspace{20pt}}rrrr@{}}
+\toprule \# & X & Y & Z & \# & X & Y & Z\\ \midrule
+{\color{slate}1}&467&3966&9168&{\color{slate}16}&8927&3056&3311\\
+{\color{slate}2}&-914&2148&9724&{\color{slate}17}&3458&7823&5181\\
+{\color{slate}3}&-3126&2662&9118&{\color{slate}18}&1222&8537&5062\\
+{\color{slate}4}&-4541&-1769&8732&{\color{slate}19}&-6658&6738&3206\\
+{\color{slate}5}&-2199&-5249&8223&{\color{slate}20}&-8859&-1042&4520\\
+{\color{slate}6}&33&-5960&8029&{\color{slate}21}&-4876&-8096&3267\\
+{\color{slate}7}&4145&-4474&7925&{\color{slate}22}&-229&-9626&2698\\
+{\color{slate}8}&6252&2609&7356&{\color{slate}23}&4026&-9078&1175\\
+{\color{slate}9}&3843&6202&6839&{\color{slate}24}&9038&-2710&3313\\
+{\color{slate}10}&-665&7598&6467&{\color{slate}25}&4245&8978&1175\\
+{\color{slate}11}&-4655&6315&6201&{\color{slate}26}&-1789&9724&1498\\
+{\color{slate}12}&-7789&-2839&5593&{\color{slate}27}&-6047&7878&1175\\
+{\color{slate}13}&-5458&-6589&5176&{\color{slate}28}&-9724&2017&1175\\
+{\color{slate}14}&-1665&-7086&6857&{\color{slate}29}&-6236&-7729&1175\\
+{\color{slate}15}&4785&-7666&4282&&&&\\
+\bottomrule\end{tabular*}\par}
+\sub{115 axes \quad\textnormal{\small 38 triples, 3 rotations per triple}}
+{\centering\fontsize{9.6}{11.6}\selectfont\ttfamily\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}rrrr@{\hspace{20pt}}rrrr@{}}
+\toprule \# & X & Y & Z & \# & X & Y & Z\\ \midrule
+{\color{slate}1}&-41076&236100&970860&{\color{slate}20}&877963&156475&452434\\
+{\color{slate}2}&-67620&460242&885215&{\color{slate}21}&350566&821955&448880\\
+{\color{slate}3}&161552&387698&907519&{\color{slate}22}&837176&385515&387961\\
+{\color{slate}4}&186609&155860&969992&{\color{slate}23}&-356298&795823&489609\\
+{\color{slate}5}&404072&68421&912165&{\color{slate}24}&943823&236492&230804\\
+{\color{slate}6}&395672&305263&866174&{\color{slate}25}&118543&888407&443486\\
+{\color{slate}7}&323257&522287&789127&{\color{slate}26}&-128571&873428&469674\\
+{\color{slate}8}&599778&220244&769259&{\color{slate}27}&875792&456242&157581\\
+{\color{slate}9}&745931&300189&594537&{\color{slate}28}&-480753&829095&285444\\
+{\color{slate}10}&-283039&528559&800322&{\color{slate}29}&-267798&933187&239679\\
+{\color{slate}11}&97374&607466&788355&{\color{slate}30}&983546&180657&-679\\
+{\color{slate}12}&539774&447252&713168&{\color{slate}31}&260904&931529&253345\\
+{\color{slate}13}&481983&656591&580155&{\color{slate}32}&997083&-54135&53811\\
+{\color{slate}14}&-437124&628326&643529&{\color{slate}33}&478472&860095&176921\\
+{\color{slate}15}&-211700&715707&665542&{\color{slate}34}&673438&729338&120611\\
+{\color{slate}16}&20046&774546&632200&{\color{slate}35}&913624&399758&-74061\\
+{\color{slate}17}&673351&519888&525656&{\color{slate}36}&744371&593090&306848\\
+{\color{slate}18}&562878&739855&368488&{\color{slate}37}&-29934&962870&268302\\
+{\color{slate}19}&258105&718151&646251&{\color{slate}38}&792816&607395&-50147\\
+\bottomrule\end{tabular*}\par}
+\newpage\sect{Appendix \quad / \quad Centre coordinates 2 of 4}{Row 5, first scale}
+Start with the pole. The five rotations generate 330 further axes. Normalize each integer triple before applying the rotations on page 4. Read down the left column first.
+\sub{331 axes \quad\textnormal{\small 66 triples, 5 rotations per triple}}
+{\centering\fontsize{9.6}{11.6}\selectfont\ttfamily\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}rrrr@{\hspace{20pt}}rrrr@{}}
+\toprule \# & X & Y & Z & \# & X & Y & Z\\ \midrule
+{\color{slate}1}&142437&13291&989715&{\color{slate}34}&768931&367838&522916\\
+{\color{slate}2}&169623&172455&970303&{\color{slate}35}&261218&840319&475004\\
+{\color{slate}3}&16117&279081&960132&{\color{slate}36}&-357869&809842&464850\\
+{\color{slate}4}&-230255&284692&930555&{\color{slate}37}&-836452&286518&467178\\
+{\color{slate}5}&-366888&10222&930209&{\color{slate}38}&-808195&-441733&389477\\
+{\color{slate}6}&-302831&-268079&914564&{\color{slate}39}&-324905&-836899&440495\\
+{\color{slate}7}&-67978&-468613&880784&{\color{slate}40}&410072&-813525&412333\\
+{\color{slate}8}&309356&-357436&881214&{\color{slate}41}&850025&-368774&376117\\
+{\color{slate}9}&482883&-72326&872693&{\color{slate}42}&838231&380777&390356\\
+{\color{slate}10}&462002&314755&829146&{\color{slate}43}&274788&897753&344283\\
+{\color{slate}11}&89743&522009&848205&{\color{slate}44}&-351908&873476&336452\\
+{\color{slate}12}&-335760&472906&814632&{\color{slate}45}&-886904&316657&336347\\
+{\color{slate}13}&-572471&157736&804610&{\color{slate}46}&-887828&-340560&309483\\
+{\color{slate}14}&-506332&-324283&799042&{\color{slate}47}&-365012&-878184&309127\\
+{\color{slate}15}&-126878&-636201&761019&{\color{slate}48}&429248&-859402&277803\\
+{\color{slate}16}&290859&-576233&763778&{\color{slate}49}&897570&-369947&239807\\
+{\color{slate}17}&662376&-147292&734550&{\color{slate}50}&887759&382709&255768\\
+{\color{slate}18}&575651&337685&744712&{\color{slate}51}&411445&875404&253736\\
+{\color{slate}19}&231003&668914&706535&{\color{slate}52}&-390706&898383&200640\\
+{\color{slate}20}&-384434&624246&680093&{\color{slate}53}&-918649&341473&198699\\
+{\color{slate}21}&-672112&204503&711649&{\color{slate}54}&-920538&-351591&170275\\
+{\color{slate}22}&-690052&-347828&634700&{\color{slate}55}&-399704&-900411&171748\\
+{\color{slate}23}&-203306&-715102&668802&{\color{slate}56}&315006&-926359&206470\\
+{\color{slate}24}&342120&-667384&661477&{\color{slate}57}&920971&-377019&98329\\
+{\color{slate}25}&788310&-246252&563850&{\color{slate}58}&918168&378936&115653\\
+{\color{slate}26}&679318&354380&642605&{\color{slate}59}&427683&896856&112857\\
+{\color{slate}27}&240609&766097&595988&{\color{slate}60}&-318681&944015&85311\\
+{\color{slate}28}&-365916&726674&581421&{\color{slate}61}&-875168&463800&137735\\
+{\color{slate}29}&-761451&249017&598484&{\color{slate}62}&-929876&-366810&27966\\
+{\color{slate}30}&-756181&-399403&518331&{\color{slate}63}&-421642&-906262&30132\\
+{\color{slate}31}&-271524&-781598&561586&{\color{slate}64}&312992&-947554&64633\\
+{\color{slate}32}&386355&-749029&538224&{\color{slate}65}&878598&-477536&4989\\
+{\color{slate}33}&863863&-241556&442030&{\color{slate}66}&964821&256659&56981\\
+\bottomrule\end{tabular*}\par}
+\renewcommand{\arraystretch}{1.02}\linespread{1.00}\selectfont\newpage\sect{Appendix \quad / \quad Centre coordinates 3 of 4}{Rows 6 and 7, both scales}
+Start each list with the pole. Both rows use the same lists, with different mark laws. Normalize each integer triple before applying the rotations on page 4. Read down the left column first.
+\sub{241 axes \quad\textnormal{\small 48 triples, 5 rotations per triple}}
+{\centering\fontsize{9.3}{10.7}\selectfont\ttfamily\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}rrrr@{\hspace{20pt}}rrrr@{}}
+\toprule \# & X & Y & Z & \# & X & Y & Z\\ \midrule
+{\color{slate}1}&1670909&59602&9859235&{\color{slate}25}&8825292&-2435294&4022881\\
+{\color{slate}2}&2121054&1659707&9630499&{\color{slate}26}&7569071&4193934&5011993\\
+{\color{slate}3}&141606&3772885&9259875&{\color{slate}27}&2977317&8533607&4279385\\
+{\color{slate}4}&-2561519&2659981&9293176&{\color{slate}28}&-4362995&7505375&4963228\\
+{\color{slate}5}&-4260320&-201646&9044833&{\color{slate}29}&-8776627&2548716&4058925\\
+{\color{slate}6}&-3904422&-3063724&8681537&{\color{slate}30}&-8370941&-4554838&3029983\\
+{\color{slate}7}&106531&-5150733&8570799&{\color{slate}31}&-2413652&-8708375&4282347\\
+{\color{slate}8}&3394187&-3933401&8544463&{\color{slate}32}&4614395&-8273132&3203536\\
+{\color{slate}9}&6170276&-622145&7844784&{\color{slate}33}&9281758&-2800954&2450229\\
+{\color{slate}10}&4456277&3618006&8188506&{\color{slate}34}&8153986&4613817&3496456\\
+{\color{slate}11}&777161&6121768&7868925&{\color{slate}35}&2658285&9305298&2518916\\
+{\color{slate}12}&-3619973&5443799&7567089&{\color{slate}36}&-4570338&8220209&3397083\\
+{\color{slate}13}&-6428694&1092696&7581419&{\color{slate}37}&-9320279&2647382&2474626\\
+{\color{slate}14}&-5620523&-4508163&6934421&{\color{slate}38}&-8511996&-5049071&1432761\\
+{\color{slate}15}&-1839638&-6841338&7057749&{\color{slate}39}&-2641702&-9272734&2652887\\
+{\color{slate}16}&4087242&-6076149&6809910&{\color{slate}40}&4829914&-8613486&1574732\\
+{\color{slate}17}&7249500&-1324389&6759492&{\color{slate}41}&9643473&-2510290&837784\\
+{\color{slate}18}&6796306&3613727&6383666&{\color{slate}42}&8561856&4812105&1881028\\
+{\color{slate}19}&2782716&7710001&5728210&{\color{slate}43}&2545414&9648855&648435\\
+{\color{slate}20}&-4050560&6584979&6342792&{\color{slate}44}&-4670409&8668455&1745041\\
+{\color{slate}21}&-7949024&2522268&5518260&{\color{slate}45}&-9576802&2759003&820229\\
+{\color{slate}22}&-7721328&-3235112&5469474&{\color{slate}46}&-8751250&-4834234&-214019\\
+{\color{slate}23}&-2155803&-7887057&5757330&{\color{slate}47}&-2807731&-9544920&1005560\\
+{\color{slate}24}&4015837&-7852167&4713440&{\color{slate}48}&4977870&-8672467&-95575\\
+\bottomrule\end{tabular*}\par}
+\sub{88 axes \quad\textnormal{\small 29 triples, 3 rotations per triple}}
+{\centering\fontsize{9.3}{10.7}\selectfont\ttfamily\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}rrrr@{\hspace{20pt}}rrrr@{}}
+\toprule \# & X & Y & Z & \# & X & Y & Z\\ \midrule
+{\color{slate}1}&2505728&-1033865&9625614&{\color{slate}16}&-8390348&942247&5358566\\
+{\color{slate}2}&2188382&1684000&9611198&{\color{slate}17}&-4108346&-8919563&1887561\\
+{\color{slate}3}&-2794369&3676152&8870029&{\color{slate}18}&5387507&-7662519&3501511\\
+{\color{slate}4}&-4949091&2041046&8446338&{\color{slate}19}&9540144&-1772038&2417753\\
+{\color{slate}5}&-4311025&-3317412&8391057&{\color{slate}20}&7409803&5022737&4457233\\
+{\color{slate}6}&2837703&-3642808&8870028&{\color{slate}21}&-7724737&6336588&419633\\
+{\color{slate}7}&6421803&1979650&7405500&{\color{slate}22}&-7732054&-5298956&3483733\\
+{\color{slate}8}&3517060&5740786&7394164&{\color{slate}23}&-6306947&-7754805&-292267\\
+{\color{slate}9}&-1108876&8032019&5852954&{\color{slate}24}&-1697600&-9351987&3107812\\
+{\color{slate}10}&-6585599&-2539397&7083880&{\color{slate}25}&9904242&1096393&-838995\\
+{\color{slate}11}&-4087798&-5724051&7108105&{\color{slate}26}&-1133285&9900360&835783\\
+{\color{slate}12}&1010279&-7373563&6679065&{\color{slate}27}&-3082491&9037785&-2969291\\
+{\color{slate}13}&8238379&1830512&5364544&{\color{slate}28}&-8836067&4295323&1863898\\
+{\color{slate}14}&1558728&8578584&4896760&{\color{slate}29}&-1733286&-9576301&-2300039\\
+{\color{slate}15}&-3650770&7950894&4843053&&&&\\
+\bottomrule\end{tabular*}\par}
+\newpage\sect{Appendix \quad / \quad Centre coordinates 4 of 4}{Row 8, both scales}
+Start each list with the pole. The first list adds 295 axes and the second adds 72. Normalize each integer triple before applying the rotations on page 4. Read down the left column first.
+\sub{296 axes \quad\textnormal{\small 59 triples, 5 rotations per triple}}
+{\centering\fontsize{9.3}{10.7}\selectfont\ttfamily\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}rrrr@{\hspace{20pt}}rrrr@{}}
+\toprule \# & X & Y & Z & \# & X & Y & Z\\ \midrule
+{\color{slate}1}&338930&10785&940750&{\color{slate}31}&809192&207205&549794\\
+{\color{slate}2}&152347&189201&970048&{\color{slate}32}&654122&614320&441287\\
+{\color{slate}3}&7469&150486&988584&{\color{slate}33}&500769&816826&286401\\
+{\color{slate}4}&-56535&330720&942034&{\color{slate}34}&-97439&838345&536361\\
+{\color{slate}5}&-420686&160472&892901&{\color{slate}35}&-718212&446497&533678\\
+{\color{slate}6}&-373480&-98641&922379&{\color{slate}36}&-908146&-230960&349183\\
+{\color{slate}7}&-403295&-241353&882668&{\color{slate}37}&-805135&-471505&359778\\
+{\color{slate}8}&-157274&-440071&884083&{\color{slate}38}&-292892&-887289&356275\\
+{\color{slate}9}&234259&-512216&826291&{\color{slate}39}&526242&-736589&424860\\
+{\color{slate}10}&485319&-189083&853647&{\color{slate}40}&841730&-469802&266041\\
+{\color{slate}11}&587934&-89560&803936&{\color{slate}41}&964570&-224276&138941\\
+{\color{slate}12}&519013&222953&825177&{\color{slate}42}&813858&414596&407118\\
+{\color{slate}13}&36991&659601&750705&{\color{slate}43}&113766&939426&323322\\
+{\color{slate}14}&-346302&542396&765429&{\color{slate}44}&-533271&820852&204509\\
+{\color{slate}15}&-483162&516832&706710&{\color{slate}45}&-553969&830744&54615\\
+{\color{slate}16}&-592024&-19403&805687&{\color{slate}46}&-982516&10853&185860\\
+{\color{slate}17}&-534861&-409453&739102&{\color{slate}47}&-708841&-580544&400641\\
+{\color{slate}18}&-46841&-751917&657592&{\color{slate}48}&-424416&-865659&265528\\
+{\color{slate}19}&80066&-801666&592386&{\color{slate}49}&322279&-939778&113814\\
+{\color{slate}20}&485056&-471938&736204&{\color{slate}50}&875261&-468856&118708\\
+{\color{slate}21}&745566&120013&655536&{\color{slate}51}&991393&-128468&25215\\
+{\color{slate}22}&541556&452566&708450&{\color{slate}52}&917972&314484&241716\\
+{\color{slate}23}&478306&767203&427345&{\color{slate}53}&249929&933231&258100\\
+{\color{slate}24}&-465832&714949&521390&{\color{slate}54}&-317355&947585&37007\\
+{\color{slate}25}&-733366&202463&648985&{\color{slate}55}&-731168&647398&215102\\
+{\color{slate}26}&-777137&56292&626809&{\color{slate}56}&-978376&168543&119894\\
+{\color{slate}27}&-641094&-432323&634110&{\color{slate}57}&-716142&-697217&32084\\
+{\color{slate}28}&-169891&-795582&581537&{\color{slate}58}&-590098&-802007&92567\\
+{\color{slate}29}&187133&-847774&496246&{\color{slate}59}&468768&-865315&177443\\
+{\color{slate}30}&686448&-531165&496641&&&&\\
+\bottomrule\end{tabular*}\par}
+\sub{73 axes \quad\textnormal{\small 24 triples, 3 rotations per triple}}
+{\centering\fontsize{9.3}{10.7}\selectfont\ttfamily\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}rrrr@{\hspace{20pt}}rrrr@{}}
+\toprule \# & X & Y & Z & \# & X & Y & Z\\ \midrule
+{\color{slate}1}&305866&-3390&952069&{\color{slate}13}&152387&257314&954237\\
+{\color{slate}2}&440374&252085&861698&{\color{slate}14}&22368&893984&447540\\
+{\color{slate}3}&-27143&524020&851273&{\color{slate}15}&615890&674833&-406547\\
+{\color{slate}4}&616014&17183&787548&{\color{slate}16}&388281&774593&499242\\
+{\color{slate}5}&273015&500860&821341&{\color{slate}17}&-544729&784454&296485\\
+{\color{slate}6}&-158843&740541&652968&{\color{slate}18}&264253&926261&268720\\
+{\color{slate}7}&676156&292057&676399&{\color{slate}19}&548255&800010&243724\\
+{\color{slate}8}&821537&49913&567967&{\color{slate}20}&921401&363898&136373\\
+{\color{slate}9}&693508&592763&409487&{\color{slate}21}&770903&625759&118887\\
+{\color{slate}10}&142957&728343&670134&{\color{slate}22}&406357&913713&1932\\
+{\color{slate}11}&519886&550095&653539&{\color{slate}23}&-339506&933259&117320\\
+{\color{slate}12}&842253&329863&426380&{\color{slate}24}&-18656&987546&156221\\
+\bottomrule\end{tabular*}\par}
+\end{document}

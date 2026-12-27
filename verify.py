@@ -54,7 +54,7 @@ def supplement():
     directory = root / 'certificates'
     with (directory / 'files.tsv').open(encoding='utf-8', newline='') as f:
         inventory = list(csv.DictReader(f,delimiter='\t'))
-    require(len(inventory)==11432 and len({r['path'] for r in inventory})==len(inventory),
+    require(len(inventory)==11433 and len({r['path'] for r in inventory})==len(inventory),
             'Certificate inventory')
     names={r['archive'] for r in inventory}
     require(len(names)==28 and {p.name for p in directory.glob('*.zip')} == names,
